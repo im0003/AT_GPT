@@ -1,0 +1,25 @@
+const fs=require("fs");const s=fs.readFileSync("src/app.js","utf8");
+const a=s.indexOf("  // PRE-BEGIN"),b=s.indexOf("  // PRE-END");if(a<0||b<0)throw new Error("block");
+const store={};global.localStorage={getItem:k=>store[k]??null,setItem:(k,v)=>{store[k]=v}};
+const ue=(k,d)=>{try{const v=JSON.parse(store[k]);return v==null?d:v}catch{return d}},we=(k,v)=>{store[k]=JSON.stringify(v)};
+let now={dateStr:"2026-11-26",minutes:16*60,weekday:4};const bt=()=>now;
+const D0={days:{"2026-11-26":[{code:"AAAAAA",name:"가"}]}};
+const PfAv=a=>{a=a.filter(x=>x!=null);return a.length?+(a.reduce((x,y)=>x+y,0)/a.length).toFixed(2):null};
+const TradeDay=d=>d;
+let calls=0;const mk=(ds)=>{const r=[];for(const [d,from,to,base] of ds){for(let m=from;m<to;m++){const h=String(Math.floor(m/60)).padStart(2,"0"),mi=String(m%60).padStart(2,"0");r.push({ts:d+h+mi+"00",t:h+":"+mi,o:base,h:base+2,l:base-2,c:base+(m-from)*0.01,v:10})}}return r};
+const cl={candles:async(c)=>{calls++;if(c==="BBBBBB_NX")throw new Error("x");return mk([["20261125",12*60,20*60,1000],["20261126",8*60,16*60,1050]])}};
+const DkClient=()=>cl;
+const PreDbg=e=>console.log("ERR",e.message);const f=new Function("PreDbg","bt","ue","we","D0","DkClient","PfAv","TradeDay","localStorage",s.slice(a,b)+";return {PreRun,PreStat};")(PreDbg,bt,ue,we,D0,DkClient,PfAv,TradeDay,global.localStorage);
+(async()=>{
+await f.PreRun([{code:"BBBBBB",name:"나",qty:3},{code:"CCCCCC",name:"다",qty:0}]);
+let st=JSON.parse(store["atgpt.pre.v1"]);const d=st["2026-11-26"];
+if(!d||!d.AAAAAA||d.BBBBBB||d.CCCCCC)throw new Error("codes "+JSON.stringify(Object.keys(d||{})));
+if(d.AAAAAA.stage!==1||!d.AAAAAA.pre||d.AAAAAA.pre.n!==50||!(d.AAAAAA.pc>0)||d.AAAAAA.g==null)throw new Error("rec "+JSON.stringify(d.AAAAAA));
+if(d.AAAAAA.nx&&d.AAAAAA.nx.n!==30)throw new Error("nx "+JSON.stringify(d.AAAAAA.nx));
+const c1=calls;await f.PreRun([]);if(calls!==c1)throw new Error("refetched stage1");
+now={dateStr:"2026-11-26",minutes:20*60+5,weekday:4};await f.PreRun([]);if(JSON.parse(store["atgpt.pre.v1"])["2026-11-26"].AAAAAA.stage!==2)throw new Error("stage2");
+now={dateStr:"2026-11-26",minutes:8*60,weekday:4};const c2=calls;await f.PreRun([]);if(calls!==c2)throw new Error("early run");
+now={dateStr:"2026-11-28",minutes:16*60,weekday:6};await f.PreRun([]);if(calls!==c2)throw new Error("weekend");
+const ps=f.PreStat({rows:[{d:"2026-11-26",code:"AAAAAA",intra:2}]});if(ps.days!==1||ps.up+ps.dn!==1)throw new Error("stat "+JSON.stringify(ps));
+console.log("OK z208");
+})().catch(e=>{console.error(e);process.exit(1)});

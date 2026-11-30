@@ -1,0 +1,15 @@
+const fs=require("fs");const s=fs.readFileSync("src/app.js","utf8");
+const a=s.indexOf('  var ZoomKey ='),b=s.indexOf('  var DkKey =');
+if(a<0||b<0)throw new Error("zoom block");
+const st={};global.localStorage={getItem:k=>st[k]??null,setItem:(k,v)=>{st[k]=v},removeItem:k=>{delete st[k]}};
+global.document={documentElement:{style:{zoom:""}}};
+const f=new Function(s.slice(a,b)+";return {ZoomGet,ZoomSet};")();
+if(f.ZoomGet()!==100)throw new Error("default");
+if(f.ZoomSet(120)!==120||document.documentElement.style.zoom!=="1.2"||st["atgpt.zoom.v1"]!=="120")throw new Error("set 120");
+if(f.ZoomGet()!==120)throw new Error("get 120");
+if(f.ZoomSet(500)!==160)throw new Error("max clamp");
+if(f.ZoomSet(10)!==80)throw new Error("min clamp");
+if(f.ZoomSet(100)!==100||document.documentElement.style.zoom!==""||("atgpt.zoom.v1" in st))throw new Error("reset");
+st["atgpt.zoom.v1"]="999";if(f.ZoomGet()!==100)throw new Error("bad stored value");
+if(!s.includes("children: [(0, O.jsx)(ZoomBox, {}), (0, O.jsx)(DkBox, {}), !l?.hasCredentials"))throw new Error("not mounted");
+console.log("OK z203");

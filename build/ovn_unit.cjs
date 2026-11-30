@@ -1,0 +1,10 @@
+const fs=require("fs");const s=fs.readFileSync("src/app.js","utf8");
+const a=s.indexOf("ovn = (() => {"),b=s.indexOf("})(), f = { items: l.length,",a)+4;
+const code="let "+s.slice(a,b).replace(/^ovn = /,"ovn = ")+";return ovn;";
+const gE=[{id:"NVDA",label:"엔비디아",re:"엔비디아|NVIDIA|\\bNVDA\\b"},{id:"MU",label:"마이크론",re:"마이크론|Micron|\\bMU\\b"}];
+const d=[{id:"NVDA",tone:"good"}];
+const l=[{kind:"news",title:"Nvidia shares surge after Jensen Huang returns NVDA",src:"CNBC 주요",link:"http://x",ts:2},{kind:"news",title:"엔비디아 31% 폭등",src:"연합",ts:3},{kind:"news",title:"Micron outlook",src:"MW",ts:1},{kind:"dart",title:"x"}];
+const r=new Function("gE","d","l",code)(gE,d,l);
+console.log(JSON.stringify(r));
+if(r[0].id!=="NVDA"||r[0].n!==2||r[0].title!=="엔비디아 31% 폭등"||r[1].tone!=="info")throw new Error("fail");
+console.log("OK ovn");

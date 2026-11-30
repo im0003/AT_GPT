@@ -1,0 +1,13 @@
+const fs=require("fs");const s=fs.readFileSync("src/app.js","utf8");
+const m=/cov = !!\((.*)\);\n/.exec(s);if(!m)throw new Error("cov expr not found");
+const f=new Function("E","U","H","V0","return !!("+m[1]+")");
+const H=(a)=>a.slice().sort();
+if(f("",null,[], "20260524"))throw new Error("empty");
+if(f("20261124",{days:{}},H(["20261117","20261118","20261119","20261120","20261124"]),"20260524"))throw new Error("short must not be covered");
+if(!f("20261124",{days:{}},H(["20260430","20261124"]),"20260524"))throw new Error("full must be covered");
+if(f("20261124",{cur:"abc"},H(["20260430","20261124"]),"20260524"))throw new Error("cursor must not be covered");
+if(!f("20261124",{fullV:"20260524"},H(["20261001","20261124"]),"20260524"))throw new Error("fullV must be covered");
+if(f("20261124",{fullV:"20260524"},H(["20261001","20261124"]),"20251124"))throw new Error("longer period must refetch");
+if(!s.includes("fullV: !cov && !q && !D.current ? V : W.fullV"))throw new Error("fullV mark missing");
+if(!s.includes("let Pt = !q && cov && !W.cur"))throw new Error("Pt not using cov");
+console.log("OK z202");

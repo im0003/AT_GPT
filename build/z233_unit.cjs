@@ -1,0 +1,11 @@
+const fs=require("fs");const s=fs.readFileSync(__dirname+"/../src/app.js","utf8");
+const i=s.indexOf("var Ta = {"),j=s.indexOf("var _n = Ot(Kt()");
+const Ta=new Function(s.slice(i,j)+";return Ta")();
+const a=s.indexOf("function SgThemeCodes"),b=s.indexOf("function SgMed");
+const f=new Function("Ta","ZD",s.slice(a,b)+";return SgThemeCodes")(Ta,new Set(["005930","000660"]));
+const r=f(3),bad=[];
+if(r.length<40||r.length>48)bad.push("종목수 "+r.length);
+if(r.some(x=>x[0]==="005930"||x[0]==="000660"))bad.push("삼성/하이닉스 포함");
+if(new Set(r.map(x=>x[0])).size!==r.length)bad.push("중복");
+if(!s.includes("if (B) return;"))bad.push("중복 실행 방지 없음");
+console.log(bad.length?"실패 "+bad:"OK z233 · 대표주 "+r.length+"종목");process.exit(bad.length?1:0);

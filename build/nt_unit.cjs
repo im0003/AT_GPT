@@ -1,0 +1,10 @@
+const fs=require("fs");const s=fs.readFileSync("src/app.js","utf8");
+const a=s.indexOf("  function nT(t) {"),b=s.indexOf("  function aT(");
+const nT=new Function(s.slice(a,b)+";return nT;")();
+const mem=(x)=>x.map(([sym,chg])=>({sym,chg}));
+const t=[{name:"데이터센터 인프라",themeUs:{med:5,up:4,n:5,members:mem([["MU",19],["SNDK",8],["WDC",3],["X",-1]])},subs:[{name:"메모리",us:{med:12,up:5,n:5,members:mem([["MU",19],["SNDK",8],["WDC",3]])},stocks:[["000660","SK하이닉스"],["005930","삼성전자"]]},{name:"냉각",us:{med:1,up:1,n:2,members:mem([["VRT",1]])},stocks:[]}]}];
+const r=nT(t);
+console.log(JSON.stringify(r.top));
+if(r.top.length<1||r.top[0].mem[0].sym!=="MU"||r.top[0].kr[0]!=="SK하이닉스")throw new Error("fail");
+if(nT([]).top.length!==0)throw new Error("empty");
+console.log("OK nT");

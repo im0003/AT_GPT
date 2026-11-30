@@ -1,0 +1,16 @@
+const fs=require("fs");const src=fs.readFileSync(__dirname+"/../src/app.js","utf8");
+const i=src.indexOf("// SELEVAL-BEGIN"),j=src.indexOf("// SELEVAL-END");
+const api=new Function(src.slice(i,j)+"\nreturn {SvMetrics,SvStat,SvCompare,SvReport,SvMed,SvCfg};")();
+const bad=[];
+const mk=(o,hi,lo,n=200)=>{const r=[];for(let k=0;k<n;k++){const m=540+k;r.push({m,o:k?o:o,h:o,l:o,c:o,v:10});}r[10].h=hi;r[20].l=lo;return r;};
+const m=api.SvMetrics(mk(100,106,97));
+if(!m||Math.abs(m.up-6)>1e-9||Math.abs(m.dn+3)>1e-9||m.tHigh!==550)bad.push("metrics "+JSON.stringify(m));
+if(api.SvMetrics([])!==null)bad.push("empty");
+const mkItems=(n,up,dn,days)=>Array.from({length:n},(_,k)=>({date:"D"+(k%days),m:{up,dn,up5:up,dn5:dn,tHigh:600,pmUp:1,pmDn:-1}}));
+let c=api.SvCompare(mkItems(120,5,-2,8),mkItems(120,3,-2,8));
+if(!c.pass||c.same!==8)bad.push("pass "+JSON.stringify(c.same));
+c=api.SvCompare(mkItems(50,5,-2,8),mkItems(50,3,-2,8));
+if(c.pass||c.enough||!api.SvReport("t","a","b",c).includes("근거 없음"))bad.push("small sample");
+c=api.SvCompare(mkItems(120,3,-2,8),mkItems(120,5,-2,8));
+if(c.pass)bad.push("reverse must fail");
+if(bad.length){console.log("FAIL",bad);process.exit(1)}console.log("z238 ok");
