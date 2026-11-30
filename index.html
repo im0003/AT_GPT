@@ -15191,7 +15191,7 @@ Error generating stack: ` + a.message + `
   }
   function VaLines(v) {
     let o = [], bd = (d) => `${d.slice(4, 6)}/${d.slice(6)}`;
-    o.push("기준: notes/검증기준안_13번확장_2026-11-26 (결과를 본 뒤 바꾸지 않음) · 6월 이후 하락 구간에서 나온 결과로만 읽습니다. 앱 동작은 바꾸지 않습니다.");
+    o.push("기준: notes/note_validation_criteria_13_2026_11_26 (결과를 본 뒤 바꾸지 않음) · 6월 이후 하락 구간에서 나온 결과로만 읽습니다. 앱 동작은 바꾸지 않습니다.");
     if (v.few) { o.push(`표본 부족: 6/1 이후 사건 날짜가 ${v.nDays}일(7일 미만)이라 검증하지 않았습니다.`); return o; }
     o.push(`사건 ${v.nDrop + v.nRise}건(눌림 ${v.nDrop} · 상승 ${v.nRise}) · 날짜 ${v.nDays}일(${bd(v.from)}~${bd(v.to)}) · 학습 앞 ${v.nTr}일(~${bd(v.cut)}) / 검증 뒤 ${v.nDays - v.nTr}일 · 평소 기준(20일) 계산된 건 ${v.nNorm}건`);
     o.push(`장세: 같은 날 종목 평균 등락률 중앙값 ${v.med == null ? "—" : v.med.toFixed(2) + "%"} 기준 센 날 ${v.nStrong}일 · 약한 날 ${v.nWeak}일 (계산된 날 ${v.mkDays}일, 코스피 기록은 5일뿐이라 대신 쓴 값)`);
