@@ -1,0 +1,41 @@
+name: AT_GPT data collection
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 0-6 * * 1-5'
+    - cron: '20 23 * * 0-4'
+permissions:
+  contents: write
+concurrency:
+  group: atgpt-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Collect US markets and Korea indices
+        run: node scripts/collect-us.mjs
+      - name: Collect news RSS
+        run: node scripts/collect-news.mjs
+      - name: Export statistics (safe skip until official API is configured)
+        env:
+          KOREA_TRADE_API_KEY: ${{ secrets.KOREA_TRADE_API_KEY }}
+        run: node scripts/collect-export.mjs
+      - name: Validate JSON
+        run: node -e "for(const f of ['us.json','news.json'])JSON.parse(require('fs').readFileSync(f,'utf8'))"
+      - name: Commit refreshed data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add us.json news.json export.json 2>/dev/null || git add us.json news.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh AT_GPT market and news data'
+            git push
+          else
+            echo 'No data changes'
+          fi
