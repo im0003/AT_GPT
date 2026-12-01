@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+const feeds=[
+['국내 증시','https://news.google.com/rss/search?q=%ED%95%9C%EA%B5%AD+%EC%A6%9D%EC%8B%9C+%EC%A3%BC%EC%8B%9D&hl=ko&gl=KR&ceid=KR:ko','news'],
+['반도체','https://news.google.com/rss/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+OR+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+OR+%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4&hl=ko&gl=KR&ceid=KR:ko','news'],
+['시장 공시·이슈','https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+%EC%BD%94%EC%8A%A4%EB%8B%A5+%EA%B3%B5%EC%8B%9C&hl=ko&gl=KR&ceid=KR:ko','news'],
+['미국 시장','https://news.google.com/rss/search?q=US+stock+market+technology+semiconductor&hl=en-US&gl=US&ceid=US:en','overseas']];
+const dec=s=>s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+const tag=(s,n)=>dec((s.match(new RegExp('<'+n+'[^>]*>([\\s\\S]*?)</'+n+'>','i'))||[])[1]||'').trim();
+const items=[],status=[];for(const [name,url,kind] of feeds){try{const r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0 AT_GPT/1.0'},signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error(`HTTP ${r.status}`);const xml=await r.text(),blocks=xml.match(/<item[ >][\s\S]*?<\/item>/gi)||[];let n=0;for(const b of blocks){const title=tag(b,'title').replace(/<[^>]+>/g,'').trim(),link=tag(b,'link'),d=Date.parse(tag(b,'pubDate'))||Date.now();if(title&&/^https?:\/\//i.test(link)){items.push({title,link,pubDate:new Date(d).toISOString(),source:tag(b,'source')||name,kind});n++;}}status.push({name,ok:true,n});}catch(e){status.push({name,ok:false,error:String(e.message||e)});}}
+const unique=[...new Map(items.sort((a,b)=>Date.parse(b.pubDate)-Date.parse(a.pubDate)).map(x=>[x.link,x])).values()].slice(0,120),old=await fs.readFile('news.json','utf8').then(JSON.parse).catch(()=>null);if(!unique.length)throw Error('No valid RSS items; previous file preserved');
+const data={version:1,updatedAt:new Date().toISOString(),items:unique,counts:{news:unique.filter(x=>x.kind==='news').length,dart:0,overseas:unique.filter(x=>x.kind==='overseas').length},feeds:status};await fs.writeFile('news.json',JSON.stringify(data,null,2)+'\n');console.log(`news.json: ${unique.length} articles; feeds ${status.filter(x=>x.ok).length}/${feeds.length}`);
