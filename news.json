@@ -1,75 +1,838 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:49:46.661Z",
+  "updatedAt": "2026-12-08T08:19:30.483Z",
   "items": [
     {
-      "title": "중동·아프리카 스마트폰 3대 중 1대는 삼성전자…점유율 상승 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OS1RRVXZlVWltOTFkTVd2VjRnNGt3X3liVWVWbUxXb3lzSGF5MjFYQUl2TzZDXzJZRkFMSU9FSTRGZklEblFmTU5hcXVuSlJ5TzMtZkdzYlFyalnSAWBBVV95cUxNVmU1R25YRnZlYm9oYzZBb0ZVMER2a3I5OExkeTJiVlJPeFJLdFFocDh2b01Bc3E5UTJ1SXpJVF9aR0FrMHp4eUtXUnl6eFprbWpkUVl4TkUyQVpMQlFTS3E?oc=5",
-      "pubDate": "2026-12-07T07:37:05.000Z",
-      "source": "연합뉴스",
+      "title": "SK하이닉스, 협력사 '돈줄' 넓힌다…반도체 생태계 경쟁력 키우기 - www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREY3UFhJQ0pMWndBdjM0NWxLVXVsU0hOVW85V2F6MXNCaHR1RlNTTms2YllQUUMzckRVczFaT0gyLUNrZEpYSklBZ3BGSEhFUk12eHZkeWdkZWtmQ3RnT3JCYjZFelVL?oc=5",
+      "pubDate": "2026-12-08T08:07:13.000Z",
+      "source": "www.ebn.co.kr",
       "kind": "news"
     },
     {
-      "title": "삼성전자, 하만 넘어선 초대형 인수…AI 인프라 영토 확장 - 대한데일리",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MUpOUnJxaVpXbkJ6YnpxTmpqbVA0bk84MjNIYTBYazFZVmx1bjgwN3p0ZGlMN3plYTQ1UkdybmwtVU5CdDF5VS1HTTBpNC1yQm43X3llV3FpOWxndWE1VERDLTBaVGNyLVdV?oc=5",
-      "pubDate": "2026-12-07T07:34:37.000Z",
-      "source": "대한데일리",
+      "title": "삼성전자, 내년 보급형 '마이크로 RGB TV' 2종 추가 검토 - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HY2lONjRIVXpEalpWTEdDakp5WGRPbkpQYUVYOWtJMTB3X2d3YUdFOUE0Y29VUUYyajlxLTRCYjNIbm5yQ19yQkFoWUNibHJ3cjFjWDVR?oc=5",
+      "pubDate": "2026-12-08T08:05:50.000Z",
+      "source": "지디넷코리아",
       "kind": "news"
     },
     {
-      "title": "삼성전자, 美 데이터센터 냉각업체 인수설에 \"확정된 사항 없다\" - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ETUtnaHhncF94Z3Z5bVhZOFp6VURXTFNnTVNNdTFFNHdIbHJoU2Y4dU9ySWMzRHNVYk1XZlZkel8zaVpFNUJBd1lGQQ?oc=5",
-      "pubDate": "2026-12-07T07:33:48.000Z",
-      "source": "아이뉴스24",
+      "title": "삼성전자·SK하이닉스, 사흘 만에 동반 반등…AI 불확실성 여전 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qMmdGNXFSWGh5ZHFieGc4aXc3R1M4OVBUQlZpREE5eWNMcURYV2FQOXVXSC1nYTg5VkNBTnVJSkNMdzBMbGdiMno0UXdYT3A4ai03LTRRX3ZnSXZrT2pVX2Y5N3pBUXlZdG96QmQ3NjHSAXRBVV95cUxPR0VaYTV2T29vTFctQXQ1Vlo4dllZbDJScF9pel9HMk84ZFhDV3ZIZ3VMaEx2azBFUGZaUUFuUGxGNEE1OHhtS3d3MXVERnRvTU42NExzdi0xS1RtWHZoU1Y4Ql9nV3c4eEVWTG1hZjZZekZBeA?oc=5",
+      "pubDate": "2026-12-08T08:02:52.000Z",
+      "source": "산경투데이",
       "kind": "news"
     },
     {
-      "title": "BofA “글로벌 메모리 수요 2030년까지 강세”…SK하이닉스 최선호주 - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxMWk4LVZMazlCWE02U09wZmx6LVo5Q193OXpPY3VqeVJucXpIU0dYWnpLbm5yRkV6YWtxZkZMTV84b0ttenl3aWN2SUtneG5xZkRIWkJtY3l5ejQ2UWplUnVaQ2dIek8wSU04ZXJmYWI?oc=5",
-      "pubDate": "2026-12-07T07:24:00.000Z",
-      "source": "Investing.com 한국어",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 인수 협상 보도에 Modexus 주가 50% 넘게 급등 - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aWC01eGx6Y3Fyb1dTaXVRSnIzUGh4ODBBUWZyZWpZbmtXN2hsa2w4b08xNDYtZ0VGVnJSVzJPbDdZcVhYYUhhNmo5cEtEVWhaWVI3U243M05CRF9sLVJDSDZGZmFXZ0dTcFk4WExJUDU?oc=5",
-      "pubDate": "2026-12-07T07:21:00.000Z",
-      "source": "Investing.com 한국어",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 평택·온양, SK하이닉스 용인…반도체 메가투자 본궤도에 '실전 양산' 조직 정비 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSazhVVXF3THpBNFE5QWp0TjlyUXVmQUxsblMyOHlock92VjJSY1N2NWcxbTVpdkM5RDZPUWtxQ3VmR2Zsc3pZZTRObGQwMnlvX0Y3R2x6VXVKam1xZ2U5RdIBeEFVX3lxTE1vMU9FNDdzcGJMdlRQT0RRZi14WUg3UVRtUThmdHFRX0ZoNHBwNGJBTTZPbnQzOHk4QndROUZYaUJEdHRwdUdGMnNrRE9tSV9DY2ZTNDZhM1cxdjZ0V2x2WlpzMlRFbEFpNDJUMnY2NFVPUjhYaHhjbw?oc=5",
-      "pubDate": "2026-12-07T07:19:52.000Z",
+      "title": "SK하이닉스, 中충칭공장 매각설 4개월 만에 부인…\"지분 매각 계획 없어\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41M0JSN2o1YTBxOGlyZzdSdU1LX1ZUclJEY3FsRWRqVjVVb0k3bVRUNWZsSDVYWTBKaWtMZnh3TmRjVjlQTEFUc0pLeXU5Vm1yMUF2bHFUYU9qa2lyQWJtb9IBeEFVX3lxTE0yQlAwWmxfallYamhBTnhWSjRqYmhMU0REYWt3N1oyOVg3emk0bUdZX2NmOEJrcU9jVFlJRjhVVk03Z1N5VmkwT3l3UXEtTmdPVEtlbzl1VW4yRmJ0UUZGay1mT19wbFJQNXVKbVdRLU53NXZsNGktcQ?oc=5",
+      "pubDate": "2026-12-08T08:01:32.000Z",
       "source": "뉴시스",
       "kind": "news"
     },
     {
-      "title": "수요없는 ‘오버스펙’…SK하이닉스, 24GB D램 생산 멈추는 이유 - 인사이트코리아",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcmFvVTRudzZXVFFzWDMwN0xqZkVfQmJYb2tQd0kzODh5S0hXd3M0dE1mSkgzdnZ5OE9LZlN2STU2aXdRUEpTajhqYS1sbXFyLTBTZFAwNTcwaFhJUlNscWlRUEV6em1RTzFUOU42ZGE1OVXSAXdBVV95cUxOakdjZ0JKNkVncXk4MXNOOXJqY0xDbm5MTDdqQTFhSDFqWlRfaXZobmNqWDNGOUVDSU9sT1g1d0p5c0xtLVZBclRnYkd3c1ItSU1zUDJiejNZOWc4aDJYOHprZEJCZ2NsWjJfS0pVdkMxcnZvbm1UNA?oc=5",
-      "pubDate": "2026-12-07T07:05:52.000Z",
-      "source": "인사이트코리아",
+      "title": "SK하이닉스, 中 충칭공장 지분 매각설 일축…\"매각 계획 없다\" - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mVWdaNkVxNzBhQmw1d2lQNXAxTTBNUlBUTWo5aUVfMFVrcFlYNFNtb09BbFBZNTlpWkRsbjhheDdsNHYzemhIMjVrOE9IVUFuZFV1Y0NOejQ4dFAy?oc=5",
+      "pubDate": "2026-12-08T07:59:00.000Z",
+      "source": "뉴스핌",
       "kind": "news"
     },
     {
-      "title": "AI 투심 불안에 삼성전자·SK하이닉스 1%대 하락 - 스페셜타임스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14MnVyUkZsM1FmRlp1azVyWnlyTVFiMDdRTHExT3BSX1Y3OE85X1NtOTVnNUx6WFNjV05LMTFyNGZsZS1zdXVaWkV6aHNQMkRIa1FsTno4X1Q3clNFX1BfZGRaUHYtZllwU3JvR0FYN3RabzA?oc=5",
-      "pubDate": "2026-12-07T07:04:04.000Z",
+      "title": "SK하이닉스 \"중국 충칭법인 지분 매각 계획 없다\" - PRESS9",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IamtlSmZjQUExTGZLMXFPa1I0ZG5zbXhaODEtTXBQbDFteHVtRVd6eGs1WTMzZTNUZmxvX1VzdkRlLXNJNEdSazYzVkNaUzFEellYWDZMV2ZBTGtFQU5heGE3Wi0?oc=5",
+      "pubDate": "2026-12-08T07:58:46.000Z",
+      "source": "PRESS9",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 보안투자 684억원…삼성전자와 격차 커져 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FUVRSaUh4elN2NzhOblpxQ0UyM2ZGcElCcXUzX2ZIWlVCMm1wNGduSktsSmFUQ2pMdjhvRDNhX0dyUTR6WjRxdW01LUJlZDY3Rk5xYUdHLXBTUUtvRjRPNzd0Y2JGSEU?oc=5",
+      "pubDate": "2026-12-08T07:57:05.000Z",
+      "source": "자본시장뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융 지원 강화…반도체 생태계 상생 확대 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcjFCZDZaWkwxTUNQajNYM3FwQ0xCSV9pTlZUNUdmRGVGdmZPZVpJMm1ES1FaX0RMRmlVbXN5TjNzX0Yxc0RkaWVGTmoybHhRY0tFd0hCQUs1RVMtal9maUs1N0Q?oc=5",
+      "pubDate": "2026-12-08T07:51:12.000Z",
+      "source": "뉴스1",
+      "kind": "news"
+    },
+    {
+      "title": "같은 삼성전자 부장인데 성과급이 6억 차이?..고과 시즌 '초긴장' - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XX0M4b1JSMG9tUUZ3VG5UbDdEdGV3dFhrUFBvdlBHUVQ5N1owNzQ3UldPNWtQTF9NV05SRVhocldaWU5xelhNeUR1c1Fsdnp1Sm9pRkdnOVlYbmVWOHJrVmhqVmNPZnA5aG1vNdIBckFVX3lxTE9VMkx2MWxfYWNkYVQ5TzFyREZNQk5LWWktenZfODRHSzdremU4TnB5NnN4WThwb3F4c05YY2Y1ZEhlY2ExXzJoZ1plcU1HRFFGajduZXMwR2QwWHM2eWNWRjhJb01XTG1meUUyUkRDMl9zZw?oc=5",
+      "pubDate": "2026-12-08T07:50:00.000Z",
+      "source": "머니투데이",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 \"中충칭공장 지분 매각 계획 없어\" - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4ZkNUclQtZkR4UkRVU2tqa1dwQVROaGNFQW1Lbnd6azI5LTc2SEprQVBjbW1uVFVac1FvbzVTbzJlbTVaU0EwMXRCbkJXOTdpUUZMM0NJVm8xZ1JXWlRjLU84eXVkSWRWNG1BLXkyMGs?oc=5",
+      "pubDate": "2026-12-08T07:48:48.000Z",
+      "source": "연합인포맥스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 충칭법인 지분 매각 계획 없어…패키지 사업 경쟁력 강화 방안 검토 - 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTUNDZTRKdk40NE16Y1lVOFlSVTd2eWdDbEFScENNb2Ywck1vOXZ6N0RIZkdNMVVfaHpHZFNCU1p2WnJ5bENzaEVRb2xiTlBtTDB6Y1J1V3huanI3YmFZR1VtaW1CSGluYVlnRQ?oc=5",
+      "pubDate": "2026-12-08T07:42:39.000Z",
+      "source": "파이낸스투데이",
+      "kind": "news"
+    },
+    {
+      "title": "화성시, 삼성전자·ASML과 반도체 발전전략 모색 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3THJaMGtXdHFqRXBqZGtHaW00RXRvWXhLLUlNbnV3QlZwR2pPYzVHZWdWSEJNSVVNaEp3UUNhSlF2N1VfNkNYX2FIQl9CS1VkWklwOHE3di1SX1V0N3ZLRHQxenc?oc=5",
+      "pubDate": "2026-12-08T07:34:34.000Z",
+      "source": "서울경제TV",
+      "kind": "news"
+    },
+    {
+      "title": "하이닉스보다 여기가 더 좋다고?…'꿈의 직장' 1위 뒤집혔다 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQTIxeEQxY0tuZVdBTXdRdjkzWG9DVzZWT2Z3QjNZZUpfOGQtSDhiTGFjU0V1NGxjYTh1YkNRMHRCaERhWUtDdXoxVXQxNWhmMTRWZXZ0RXJOZw?oc=5",
+      "pubDate": "2026-12-08T07:27:00.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 소부장 협력사 금융지원 확대...납품대금지원펀드 등 운영 - 파이낸셜투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80SGFBNUZNN1hRbkM0eF81VXhuTmRteEdDQnRjeFNfd1o0bmlpM1BwVkNSdTMyQlhPNEZjUnc5UW52dl9RaXZ6UWxjX1BvTkdkaENxRUF2RTdCbndYV1dQR01UVUtCX19nYkHSAW5BVV95cUxNZXc3THN2VEdPLTBJZjZ2R19XZFB4UzFIcVVEaEFXX2lZR1dUVGdqeU91ajdIcjZnWDN5N09qSHh5Zy13dzJNempOeE1feDdyOS1LeE5naGhDT1A4LWxoUjJSdzE1eG9kYTRpUndkUQ?oc=5",
+      "pubDate": "2026-12-08T07:24:26.000Z",
+      "source": "파이낸셜투데이",
+      "kind": "news"
+    },
+    {
+      "title": "AI 투자 전망 흔들려도 HBM은 버팀목…삼성전자·SK하이닉스 반등 이어갈까 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBadmZMbzRzSU5OUmdrZkxZSXVTRDJ0RllEZ0txWUZncUo3X0lNU3IxejlmVExRbWJjVDJ2NzZTeGh4ZC0zbUpQbDVxRjRIZzNOUUQ4VnRwaHI4NDEtRktYTVF4LUplVnZ3SVdkd1Zxd1JFNknSAXdBVV95cUxORzhXSlc5YjBZTnhkdkRJMkVueWJ1NGh3S3lUV29Gb2g0SnpNZFpVM0lMUERWeV92OC0tN2xPY080QTUySlJnalhGMkRlWHo0U0ZtZnRNa2ZyUTZWYTlNMzZyVjZuQzdOUWdhdldzVE82YkZfQXVGVQ?oc=5",
+      "pubDate": "2026-12-08T07:14:59.000Z",
+      "source": "핀포인트뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "퍼플엘리펀트, 삼성전자 임직원과 장애인식개선 교육 ‘Play With Me’ 진행 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EWlc4SGN2UG9UbkZDVnZIaU80VGxxZjhuRWtDdmVibW1KQVg3NldkRmVtdURnQWlCclVKdmtnV2pDWjF4VkxPWnp2RnJxZGpOSDdqdjdrR19ya2pXLUVjOWF4a3kxOEdvazN5RHR2STlHbWk4S2fSAWZBVV95cUxPaWZYRHZ6Y3FNQUgybFdjaFdvLTF2QWlPOS1IWV9rZlRMQ3lzbHltUTR0V3pZa19CemJ3RFI5QlEyUU4ybWdHS1RiYXJkY3FZZVNBUjA0MEtOV005MXBSTWFYS3htMHc?oc=5",
+      "pubDate": "2026-12-08T07:14:50.000Z",
+      "source": "동아일보",
+      "kind": "news"
+    },
+    {
+      "title": "걷기보다 손재주…삼성전자, 다음 달 CES서 자체 휴머노이드 첫선 - 마켓잉크",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDa0hITU5Ucy1teUoxSTA0VndlaEk1YUZPdTNZeXRTdVplb08wRU5QbmZuZk1jM2R2VWN5SUlKelE5dkZwWERkRVplTTJ4VENxMUpVR1NURXpad0xTWlUzRVVCYXpBUEdiSktSWU1oWQ?oc=5",
+      "pubDate": "2026-12-08T07:09:12.000Z",
+      "source": "마켓잉크",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 금융 지원으로 소부장 협력사와의 상생협력 실현 - 한국NGO신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93RHJVd2J5b1FvbE5wS3ZGaVZRdkFaN0xiNW8tbXlOd1Q3RzBfX2JYNjRyb2U3RFdKbFBXNklfdURCVjBMeVJVdVRwbXJneEluZUN1QVlpNk9QTzIyYlFsY0ZFbjRyYjBK?oc=5",
+      "pubDate": "2026-12-08T07:06:03.000Z",
+      "source": "한국NGO신문",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 0.8%·SK하이닉스 2.9% 상승…3거래일 만에 반등 마감 - 스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44cklKR2ktSk9HVzcxbERxMWtPR0VvMUtqOWY3QWN0MW16enc1Y25LRXQ4RWIxMnFfUGM4djRPendqM1VuLWtaZEEyVV9Tb19ieWZ3RWhRQ2tPVWg4S0s0NDNhUEExbU1GdmlKM29CMXVPZVU?oc=5",
+      "pubDate": "2026-12-08T07:02:18.000Z",
       "source": "스페셜타임스",
       "kind": "news"
     },
     {
-      "title": "[특징주] AI 투심 불안에 삼전닉스, 각각 1%대 하락…2거래일 연속↓(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cmRlQkJKa2h5ZDU5bHd5WHpWb2pwN1hNVUlnRVVtVG1qcHV5UmlzSTlzTEp0S29vTS05Q2J5ZXh5THFHVFY2TFBNejI3UHdqaEhGU2lyMWw3T1nSAWBBVV95cUxPd3dlTV9VVndpV1lQc0NXSVZOcFVPLWEtVmpWdkw2QUZMdHYwN3c2UmFsOW0zQy1hd1dUd09RcGFWdFViZ1VtUXV5QTgzSmRDbkNVaXZtdC14T3R6UTkta0U?oc=5",
-      "pubDate": "2026-12-07T07:01:26.000Z",
+      "title": "[특징주] 삼전 0.8%, 하이닉스 2.9% 강세…3거래일만 상승 마감(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VVE5lR1N4NTlDWU82VjBtdzBRV1Z6ZUhiM0tlLUxkaVJVUUxHVFVTZGd1S3d0STBKTXhqaGF3ZW5Bb1BxX3hLdlk3UGw0UEU0THl3UnpubFlJYXfSAWBBVV95cUxOWkl1N1p0WnNucF9uRXRub2V1N09ZeXZLb1hBR2ZQUmpKVV9TZ3BwaG5ORl9udzZaVjhYVU1BRy1OcGZxRHdUaldzbXJZSnNUUnllSkhQN3JqOU5VRWphcHA?oc=5",
+      "pubDate": "2026-12-08T06:58:09.000Z",
       "source": "연합뉴스",
       "kind": "news"
     },
     {
-      "title": "전남광주특별시, 주은기 전 삼성전자 부사장 등 '반도체 전문가' 영입 - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZjhkeXdZSGJtcEI3Z3d3LXJwUW1QZklLcXRva294S2pPV18wRVotV0Q1NTg5UUIyM1NCb0xaQXhCN29Cc0JyWkZDRQ?oc=5",
-      "pubDate": "2026-12-07T07:00:49.000Z",
+      "title": "[상생경영] 금리 낮추고 한도 높이고…SK하이닉스가 틔운 협력사 '자금 숨통' - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WVUloenJPMXhjT1cyTmxEdlA1dVJpQ0txMWFybXBpd0NHZm1wbEVSVFhTUWxncXBHOWJuNTN3anBYRkxlWXZwUFlXV2NyZ0JUakwyeG5idkI2TnJock9KSUFMTThsMENaWElJdHUyY0NscjIx?oc=5",
+      "pubDate": "2026-12-08T06:57:36.000Z",
+      "source": "파이낸셜포스트",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 삼성 월렛 연간 결제 금액 100조 원 돌파 - 글로벌뉴스통신GNA",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2WmJPaUZaMWJ2dHowQkxvb1dzZm9wbTFNZkVvbF9wb0IxdnpLek5YRE1CaGxPVGliWU9WM1FacGlNa2ZkZGVQaDBqTGpTTTl2RXZhdXB0Ylg4ZHdDVi02bmNYZF8yenlwQy12RGVtQUF0OG5w?oc=5",
+      "pubDate": "2026-12-08T06:56:52.000Z",
+      "source": "글로벌뉴스통신GNA",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 모덱서스 인수 보도, 시총 2배 150억 달러로 냉각 회사를 사는 이유… 삼성전자 주가에는 무엇이 남나 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmNQNU5tWHdrbGRnbUlHNkF4VFZHbm52M0twNGlfYnRKUjJCUjFGVUZ3MXZaNTM2MG1pMzJGeXJQV1NJd0RETFgyNFJvaVVSQUNhUk9NZG9aOUdVV29LWXBaVWxEVlYza0pUaXFOcEhaXzBiWWJjMWtRa194Y2w1SnMtblZ0NE40Sm5jUUI4VVBUU3pj?oc=5",
+      "pubDate": "2026-12-08T06:55:00.000Z",
+      "source": "네이버 프리미엄콘텐츠",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 10일 AI 글라스 출격 … 메타 독주에 도전장 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vR3Y4RWVlQzRpcW44bFR6eGc1TTI5aWtvcnBBaWR6Q0ZQSUVvcmNwVlozQ1VTNm5SSVh1Mkk1OVBzamhlTVloYjJpQXpxbUZHcGxTQWdTcnNmbjJMbEtRYmxYMFcwSVQyVngtMG95eWY0WmxXRUFZUWc2QdIBgAFBVV95cUxPX2pRcERBTFJ2RVdrX1BiS2I0MzliaG1yR3RhMUw4eFc0LVVXMzYweVdSX0s4SHJZR3dpWGh0M0Z0S1VxdVJZNmxZdTFPUnFHR2piSFRvN1VyWmM4QmlFODVPT1VIUVBKNFBrU3FPT2ZsTUIwRW1LeVV0MUlsb25jVQ?oc=5",
+      "pubDate": "2026-12-08T06:44:00.000Z",
+      "source": "뉴데일리 경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자는 주주환원, 하이닉스는 가격 매력 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNnhmVjA2bjJ6c1Y0MnMxa3NOMmktNlJoRnFIMWFhR2pIWE13cHlFaW5xTHF1UmV4ZmVqT1JGWGp1YzlTYUluZG5pS2hPNGJOTm44cHZ6UzNGdw?oc=5",
+      "pubDate": "2026-12-08T06:42:28.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "AI 에이전트 확산에 기업용 SSD 매출 48%↑…삼성·SK 선두 유지 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43UDFpdDlkQkNpeGl3bmItRW5iQTY0T1dHM2o4T2cxbVZ4QmVZei1kUng2UzhMcjJSY0g1cmZiRDZkU3k3V3IwYVpKQTNtcDlUdWJ5T19SRlJ1OVI4?oc=5",
+      "pubDate": "2026-12-08T06:32:00.000Z",
+      "source": "뉴스핌",
+      "kind": "news"
+    },
+    {
+      "title": "목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금] - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1acTh6c0o3bUpGQm9kZy1YZW5RbjlrbjBCby1SSHA4dmdCclhKbmhpTjZONWhrVFNKMVF2dFZKcDBibW9Ib1FmWlhkR3ZEYnF6UXc?oc=5",
+      "pubDate": "2026-12-08T06:31:57.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 납품대금 지원까지 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oSFpPUHJzX1VpZXlWWjA4Mzc1a2ptdU81bVZHTlNXTGdoUFhPN1VaM1dKQ1V6Xzc4ZVRNeHVjVEhGR0JpcnNtdGhpNHFmSTRpbzVtYmxVcDVVZw?oc=5",
+      "pubDate": "2026-12-08T06:23:51.000Z",
+      "source": "파이낸셜뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융 지원 겅화…저리대출에 수출 보증까지 - 중소기업신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWU1zMUFsNXRkbDRWTkZpaHlIRW1NYzNEWnlyUmxaUi15bmg1Y01Eal9sY283Rkk1NEkwREFVQzV1VmJnbnFyQUhmVVVQUVByRU1yWGtNWjdjenVyUDFDMldDYTBsVUFmOWpkVQ?oc=5",
+      "pubDate": "2026-12-08T06:20:05.000Z",
+      "source": "중소기업신문",
+      "kind": "news"
+    },
+    {
+      "title": "용인교육지원청, SK하이닉스 용인FAB 방문…산학협력 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUYVVXRWdtUTlmeHlqQWl4MGh2bVY2Q0hLVUNaT2RRT0VVb2tRd0FiOW1rMlNQNlphUlh0Ny1LMWVOYW9wNDRURV83X2VVdDZQbjVGanNjek42WU1FUVNYeNIBeEFVX3lxTE5LQVBPODdHQmg0YnRvaFI0SE1lQUlyOWxlNEROY2Q0VzZYRHY3MnZaTnUtZHMzZnB5MEllcUd5SkNYMW9JTEthY2tIWHFFejdNV3hpX0tEX1JUaFlIX3VhbFR0R0JNRy1DVUZBUW1PWThJZWdHVEN6Nw?oc=5",
+      "pubDate": "2026-12-08T06:15:34.000Z",
+      "source": "뉴시스",
+      "kind": "news"
+    },
+    {
+      "title": "상하이 시장 만난 오세훈, SK하이닉스 등 진출 기업 지원 요청(종합) - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QY0treFlFZGxUcGx4djFkT1AweVMzMzV0OGxzYVBydEcwTTAtYTBITlFiRjFXSVFVUFdSWW93WVNZQnhPdDdPN2cwNVFMYWgxbzZIWEs5X0R5U1NHbmtxdNIBeEFVX3lxTE52ZmpreGNIck5ZcC1Fc2VkaU9EWG5HRTJOdXJ1em8zcWNWWWFUb2d2ZmFCQjdNbjlkdDZqWkhFQ0o0LXRZeG5pUGNGRHEtUkRveWRRTHhzN0d2Nm9IS3JqMXBnZDNBWWI3SFpkRU5yQXRPQ1hGQzNfTw?oc=5",
+      "pubDate": "2026-12-08T06:05:53.000Z",
+      "source": "뉴시스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, 탄소배출권 매입 부담 덜었다…무상할당 35% 늘어 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40OGpyOXhQZElXMEpNT0hKeGJPbW9wU3N0OXJnZ2VHTjBIay1nNUdWUkF0ZGdGY1k0aTUycHNMS2lxVzRwQmhyV2dpSDRucEZncFF4dw?oc=5",
+      "pubDate": "2026-12-08T06:05:00.000Z",
+      "source": "이투데이",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 ‘삼성 월렛’ 연간 결제 금액 100조원 돌파… 국내 간편결제 시장 최초 - 경인뷰",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xMUVITFFpWWFqWFViM2pKSUNNQm9CcWRQZUxQLVhzM1YyWEc2OGVfZ3VFa3VSeVhlTnhReVdwa2k2Ul9IdkltaUIzcUVYaWw3Y3hUSFRHeWtJMkhHQ0lkQWlB?oc=5",
+      "pubDate": "2026-12-08T05:53:38.000Z",
+      "source": "경인뷰",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 방류수 반발에 종교계도 가세…10일 안성서 시국미사 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvUERTSGpOQjc4emdLOEJaOTRZc3BRVk9GTFcwX2IzQnNIdmRzeUU1LS00VzZ4OXVWNDlDcUZaWmt1dW9hblZnMGpWbmg3WVpyRkRmUEo3eWppRTMta3J1edIBeEFVX3lxTE1FZEVCanFRUy1SRzR0RTFOaXRFZUZnbHlQeEt6WVFESUJZSExZT3Z0SjRiTEpzN0FmZmJOeHMwNFJ6TnNLU05tUHJIVlQ3NXExOUh2MjJQclNmam1xYnZXbnN4YjhRRXU0N3hOS2p1UURVOUJJRmdqNQ?oc=5",
+      "pubDate": "2026-12-08T05:50:47.000Z",
+      "source": "뉴시스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융 지원 3축 가동…금리·한도·속도 - 라이센스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yeW1MQkZTcDRSNktUNEpsNklhZXVoOXFsRXJHT1dKRFlpcFZ5Nmp4RmppaF9yUlhjYi11cTVjZlhZZjRqQzBhWjRKSW1kNDdpSjBuS2NVVlpnNU1LT2Q4SEgtQTE3RjYxSXFZ?oc=5",
+      "pubDate": "2026-12-08T05:50:46.000Z",
+      "source": "라이센스뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 기후부, SK하이닉스 불소누출 내년 초 재점검…안전관리 지침도 마련 - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SS2R4czhpaGhZbVlzeDdEYi1IdjQtY0wtaDFjWGRMRmdxa1FpU29uYTk0dmRjOVlUZFRTcnZKY3ZBX2lQZUUyeGgwdDdfbzI2ajRDQTc0aHB4YzVJMkh5LUh4dw?oc=5",
+      "pubDate": "2026-12-08T05:47:01.000Z",
+      "source": "쿠키뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융지원 확대…수출 공급망에 2조 지원 - 팝콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdjU3QnlEYm1NLUp3R215TmxUeXlZaDJ3eERSUDV3Sk4yMTdKOFV1bjkyaWp0MW5VUUhxQlhaM3A5bUVES3FRX0puSHR0Y2lIQnRMMDQtV2c3VTVHZ0Ftc0ttTGd5TXNXYlpTSjF2MNIBckFVX3lxTE1jOVgtSmdfTUx2V0RFcDFsNWdWcDNUWWd6aXNoWlVobjBqN0o2aXdIQmlSbGE5T2VieGVXSTQwTHhXMW9Tb25MSFBaekk2T2JjNXUybU11MHBBWlI5WnFZNDNvQS1ZRzZoaVFSeEJOUTg3UQ?oc=5",
+      "pubDate": "2026-12-08T05:44:53.000Z",
+      "source": "팝콘뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 의존 속 매출처 다변화 과제 - 톱데일리",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QRlNOcnhDSWszN2ZzWk5lWENwTU5rZzVwc3dsX2tJVDhnc1NIaFZQcUJaYmRzcE1rMDB5NWo1MS1CT3FqTmUwdDd4UF9JWkU?oc=5",
+      "pubDate": "2026-12-08T05:31:00.000Z",
+      "source": "톱데일리",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dmJ6Z1J3dWxmRjVHaFlqbkhVQkwxVm43VDVoREVjNmUyLWxKMjRnYThiVkQ3UWN4SnhfTG5SOU9iNlZuc1V4Nk4xZ3B1Q3VsQ0dCY1h3OVprc3pWOEdvNEFxeHh0Zw?oc=5",
+      "pubDate": "2026-12-08T05:21:20.000Z",
+      "source": "제민일보",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 거래관계 넘어 금융 지원…반도체 정책펀드 800억원 약정 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bEgyUEVuU1JmXy00UC03RDM4T3ppQm1HN1BIaUVlR2ZKRHRqTUtCSHFJbzlYQm82YlRPd2xwTTd5SW5BWGl0b1lFYy1aWEtZMVEwYVJqclBILWp1ZHJtVWVrTGo?oc=5",
+      "pubDate": "2026-12-08T05:20:40.000Z",
+      "source": "매일일보",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 수출 보증·납품대금 펀드 지원 확대 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KMVpqaXBGVksxZ211TkRJelQyT19SbHdEWUxTZjVJVk9paTVfajZNMVBzNGFxTlBxQ1ZrOUUyeVZMUi1DdDhxTFEwUjFLWGtSaExmSXRMcEhaVElhUl9IR2tiTThpRjVlRktMT0kydk_SAXRBVV95cUxPaV9XbVZIcFR4VVdjakI2bnQ5QzdPWEEyWHA2RzdvQU1sZnJJanM2eDRaZ1dmRVFuX0lJR2lDOFBteEtVa1M2dEVfdUF4cXpwNzNhaE1xNWRDUFBreGg0X3V0WVdfMzhnZDNjZEl4VEd1SFItUA?oc=5",
+      "pubDate": "2026-12-08T05:18:54.000Z",
+      "source": "IT조선",
+      "kind": "news"
+    },
+    {
+      "title": "中 매체 \"SK하이닉스 美공장 계획 철회, 대중국 통제 부작용\" - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxblB4RHVxU1ZQN0N3akVCcU5FSXVJOEZUUjFHbzZTNGl2VXIydHBMY1V2cjBERTB3bmhUYXFERUxLd2Y1UGNqaGFzRlRvMmlIVEt2QXJNQ2dZbktEa2R0X9IBeEFVX3lxTFA2cTRLSlE0TTJzT21HSUVDaWxVUTZlTTBPaHJDeEpqb2ZMUG5SVzZ6Vm84cjRhQnNJQnEyOXp0bE9YaFBVT0RERjY2d3JpSnE3UFBDMkVvRGFSN0RYLWFKZXNCLTBSdXc0Z1hZV1lRUFZvRWJpM3hEdg?oc=5",
+      "pubDate": "2026-12-08T05:14:55.000Z",
+      "source": "뉴시스",
+      "kind": "news"
+    },
+    {
+      "title": "용인교육지원청, SK하이닉스와 ‘벽깨기’로 반도체 교육의 미래를 열다 - 일간투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiNDhhOUV2em1xRFRjWjdCY2pRNUh2aXI1aXpYaHRHaEZPWjNTM0ZXcWlnclV3d09Fc1NTLWZOOG12eV9PM1dWU1YzRnBKYkhJVzF3ZUdIbTJRc3E1b2xxRVZhNmFyOWhVUnkw?oc=5",
+      "pubDate": "2026-12-08T05:14:54.000Z",
+      "source": "일간투데이",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융지원 확대…저금리·무이자 대출에 보증료 전액 지원 - 메디컬투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FR2k4TjRiVEhQcE1QSmxUSHZjTmZZbTNxNTRIR0gyU3UwZklYUXBiNTRLcEN2ZHQtbEhDNXFZS1R6c2plRkVGTDdWeTVQcEhlMlZEX3hzbUhrb3dpUVNWdHFudGxtX2JmUHpPbg?oc=5",
+      "pubDate": "2026-12-08T05:11:16.000Z",
+      "source": "메디컬투데이",
+      "kind": "news"
+    },
+    {
+      "title": "\"삼성전자 목표주가 44만→23만원\"…메모리값 정점 찍었다는 글로벌 IB - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sbF95LWJoWU1aSi1mTTBOMDZlWjlvMmFGeHpGcFZLSWUyT3FObzlQR0hQb1h2VUIyVUJZMWk4SGNzbG1BUU9PZ0RvWmpEUmJSeVd1VXFLRkFadw?oc=5",
+      "pubDate": "2026-12-08T05:07:34.000Z",
+      "source": "파이낸셜뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 삼성전자·SK하이닉스, D램 담합 소송 답변서 제출…\"독자적 경영 판단\" - 뉴스저널리즘",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51MjVpYWl3dFQ2VFZDUVpJTGg5SVNRTjk5WWZsN2tPWFp1Q1FLdkpSMGpDVmRKYUhHdjJOc3M5MUtRdkJNV21BVWotRjFUMl9Eb251VG9YaXE0RjRuY2R2eGJ3R21QZVFBYlFj?oc=5",
+      "pubDate": "2026-12-08T05:05:00.000Z",
+      "source": "뉴스저널리즘",
+      "kind": "news"
+    },
+    {
+      "title": "[삼성전자 소각의 셈법]㊦ 1월 이사회만 보는 삼성생명…보통주 소각되면 또 '조 단위' 블록딜 - 블로터",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45LUo3TXliVk5ET3E3Qlh6ZWxmWkg3cEt0Qjk3bmFkSjdiZWZWOWJjYlNmLWNNQ3VPSGN5aWNidkE4b05DNzh3cDNfZ2JoZ3RkaFlrVUVnb2FkZERoZDhuejdfcnFSbU000gFsQVVfeXFMT3NUcVZaWUQtYjh6bjBSb2Rta1ZMSU42dXdKVGNFdXBDYWJrS21yMERoWUpOb0h5N01xOVlic25adWZvakdncDVnbU93c3RGUTdPZEt0VWlDS0RleTZFY1ZTSlU0c3M5ZTBQLXpZ?oc=5",
+      "pubDate": "2026-12-08T05:03:34.000Z",
+      "source": "블로터",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 자금난 해소 나선다…2조원 수출금융 지원 - 테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMaVAxcWw0S2dzYzJoS1pUWjVQZTN4Z1k3ODUtZk1pSldDOUloZjNMb1lKYkNMUmhndEVPOF8yVVFHeUdGcTNDNTM2WkZoNEMxUW03SW04a09sMU9DU0xfVHhvRWFuMGZF?oc=5",
+      "pubDate": "2026-12-08T05:00:00.000Z",
+      "source": "테크월드",
+      "kind": "news"
+    },
+    {
+      "title": "CXMT, HBM3E 양산 추격⋯삼성전자•SK하이닉스, ‘HBM4E’ 초격차 시험대 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PeW9kTTgtNWx1S2FBTjhjdjY0dmFCLU11WFlIZUV3UFZZRENZU09DbVBsUjYzd0lfSE5YMWl3MUkwdVAzNEt2TzhhV1FFeWVQVS0zbjNoTVYtZw?oc=5",
+      "pubDate": "2026-12-08T04:47:00.000Z",
+      "source": "브릿지경제",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 경쟁력 강화 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0cDlFYlNoaGpvMlRsVlZFM1NsY3ZDUF9scUhacVVBNmZVT1RzN3JWU2NsNWhwdDhGQ2hWUkwtbEx3dU9oVDM3UEhjb0EweExOdG1qZEQ2NnpIcmhqc1hON0wyTFY?oc=5",
+      "pubDate": "2026-12-08T04:40:09.000Z",
+      "source": "서울경제TV",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 소부장 금융 지원 확대… 반도체 정책펀드 758억원 출자 - 디지털포스트",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CUG9OOFZoMUd0WGVSaVJqZXJHU2tVVi1FdjlKamdWNkZjTFVnSUktV3lGRHN5VE1velhHcDdwbGdmcXlrZzR2ZHlOcmFULWU4UzExUERaREJKckkxRm4tY3VhTjBhV1F2SnBz?oc=5",
+      "pubDate": "2026-12-08T04:40:00.000Z",
+      "source": "디지털포스트",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 ‘삼성 월렛’, 국내 간편결제 최초 연간 결제액 100조 돌파 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9reHUtUnFyZE95UmpVMjY2b1lmamVmS0cxSUY4UnZCQ3YxNUtUb0tZN2RzM01ka3VWRy1YNDBlektvYkZVcWFzWWJnN0xUT2o1Y2M0MUhJUWtwWDkzVFBsUTRMYTQ?oc=5",
+      "pubDate": "2026-12-08T04:39:30.000Z",
+      "source": "서울경제TV",
+      "kind": "news"
+    },
+    {
+      "title": "\"'해킹 공포' 퍼지는데\"···SK하이닉스, 정보보호 투자 '제자리' - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Zl9Qc0YzQmEyRE9SalFvUENnWEhRLTkyNkFoUFlxbHlac1R2MnZ1cF9Xem5ZRmFqTEJpV0t1MEdVV1Y4amNmeUlaN0RCZUxBUHMxcURmMUtmLXZmZVhRY0ZYYWNMNF9BblE?oc=5",
+      "pubDate": "2026-12-08T04:00:00.000Z",
+      "source": "서울파이낸스",
+      "kind": "news"
+    },
+    {
+      "title": "메모리 값 꺾여도 삼성·SK하이닉스 지갑 연다…2029년 설비투자 242조 원 돌파 전망 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTE13bUV0dnlJREMyX0VGSDQ3S2xQa1IybVBpMmJvelJBU3lEaXRyTnZ0X1VabTU3dDNITGctVjJfTnRVNFpteEdXeUNqUjlyTU95STlUS0pkQmpRVnZFSTRtVGN0Zmg0anRNZFQ4aHRZRGxlakhZR2VYempfWUxEV05n?oc=5",
+      "pubDate": "2026-12-08T03:58:44.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "“메모리값 곧 정점”...번스타인, 삼성전자 목표가 절반 하향 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wUDdPeXM1T1pFbTNtQ2VvSFliemFaaXRIVzBXYlMxOGsxVGtsd2RZMUZFY1BZWWNTcmY5cllqdmhQTmZ5ZV9zU2FLS3pvem1jU3fSAVNBVV95cUxQQjR2WnJkdWxWWkVsektHT2hTXzlkZnZsQXh2Z2VJRU5jb2hBSG85RVk0bXp2aExkRV9mbHA2TUMyV0duWTQwQXF6VzNKM2dCZFZaZw?oc=5",
+      "pubDate": "2026-12-08T03:15:49.000Z",
+      "source": "서울경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·LG전자, 어드밴스드 TV 출하 확대…보급형·초고가서 각각 성장 - NSP통신",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HZFFtVjZJUWxMVm9kRDVBZTMwTVJMXzRNWURXVlAwTm5YNHE3TTBtT3JEakI4aVppdy05cVVBVXkxT2k4ZDRUaGRMN0JfY0VvMUtIamk3elRwaGxXUnlEVw?oc=5",
+      "pubDate": "2026-12-08T03:04:07.000Z",
+      "source": "NSP통신",
+      "kind": "news"
+    },
+    {
+      "title": "글로벌 IB 목표가 하향에도 삼성전자 담았다…SK하이닉스는 순매도 1위 [주식초고수는 지금] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wZ2ZpcEIzckZWQlVaT1VtUEc1R2VsTHM1ekpxdEd1ZTRlLVNRTEJILXktb2lOeHZwQ21uLUphZHBiT05YczhwM2drWmFTWXN0NHfSAVNBVV95cUxOSDhoZHliMmpqNEZGNnVvUGJSMUtNU2FXRVZkc1JkeXhYdVkwNEFlb3lLOFNIQl9xZFE2OUhXNnE0eWJOTkhGV3h5MUVSaEs3LURKUQ?oc=5",
+      "pubDate": "2026-12-08T02:51:00.000Z",
+      "source": "서울경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재' - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
+      "pubDate": "2026-12-08T02:31:00.000Z",
+      "source": "뉴스핌",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 소부장 협력사 금융 지원 강화…반도체 공급망 동반성장 가속 - Korea IT Times",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yenlmenMtbnpCTVhkSnU0Q3Y0TVZ5aTBQUk1lRXVXTm1WV3NNTDlLWmpsS3M3RXJJQjVLU2dXTzlhbi1MU2N2ajFMN25adml2SDhnd1ZqWEs2bDFka0taQ0RLOXo0dzdfWVItbW40bw?oc=5",
+      "pubDate": "2026-12-08T02:28:16.000Z",
+      "source": "Korea IT Times",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 가동 목전…환경 카드 꺼낸 안성시 - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPdmVXOE5aSDI5VTNYb01yN0dVMzV2MWNaMXE1M0RYSUFBTDRjTFQ4c0tRMEZnaWNkQmMzczliRVltbjhiV3lkMHpXd1hhOWlzQzRz0gFYQVVfeXFMTUVHWnV5TFhlYnZRMEprMHk4V0ZXZ1I2RGRZVEw1Z1FUX2k4cWFQakIyNXN1Nlk3ZGNIUXRmeXk2cGVhN2E4ZWIyZ0F6YjlvbkJJelItb1NTRw?oc=5",
+      "pubDate": "2026-12-08T02:28:00.000Z",
+      "source": "SBS Biz",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, DDR5 기판값 올해만 두 번째 15% 인상…스마트폰 원가도 압박 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeHF4Vlg0ZGtXTURXSzMxSFhZS1h0VGZpMW5icnJwZS1kNVVtMERuZ2JRNThIdGZwQVkwcGRUM19CMHhXbjJkZmdpRUVsd3haUFMydUpHVzc1ZGJicnl6Z1JFXzY0RnVaSWdRZkdYQktpaVJKT3lRVTM0aWRCSDZfdC13?oc=5",
+      "pubDate": "2026-12-08T02:18:40.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "[데스크칼럼] 주머니에서 돈이 나가는 한국 주식시장 - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OMkdDRUFNX2lDLVExOGdpNDZTR19TTVNwNklJSmlBeHYzc09Lb3JoalFTOTBFcHc4eUNIZjlQbG1YMUxjdzNFbGJCbk1kM3dJNFpQMnRR?oc=5",
+      "pubDate": "2026-12-08T02:08:08.000Z",
+      "source": "헤럴드경제",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 소부장 협력사 자금난 해소 나서…AI 메모리 공급망 내실 강화 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pUmd4M3RVc3dEemg2eGNrMDVNakc0OFFfeTNIc2lPODZoR1RJcFQxdEhvSG1YMHowZTE0MVZ5dWxJUG43eXhBczhGMDhFTk8tTWVzSWVpLXFFS3pJaFZocl9ra0tFMVRC?oc=5",
+      "pubDate": "2026-12-08T02:06:21.000Z",
+      "source": "녹색경제신문",
+      "kind": "news"
+    },
+    {
+      "title": "마이크론 하향, '메모리 가격 정점론' vs 2027 공급 부족론… SK하이닉스·삼성전자는 이미 고점 대비 −57%·−48% - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1l0Y1dsa0tPUUc5RlFFTjlrTW5hRWxnZzdERjFvXzdkdTFib2Y5LXNZMFh2ekVjMjRtV21UNVc0NERvLWNwU0dZV3dpUl8xM3NaRmNxZDZDUjNuY3o1NWZPZEVTOHZ5TkZiZEszMm8yX0pkbDByNXNuZTZ1N2pwT08yWXBabUdOMWF3VlNpN0Qybi0x?oc=5",
+      "pubDate": "2026-12-08T01:53:00.000Z",
+      "source": "네이버 프리미엄콘텐츠",
+      "kind": "news"
+    },
+    {
+      "title": "“삼성전자 다음은 HD현대중공업”…블룸버그의 선택, 주가도 오를까 [이슈+] - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jUUFmWW04ajQtUDF2RkFFY1ZjLWdLVXVaWV9SVEVrcWlyTm53bEc0LVB2VHZhdWV4LXJfSWd4QzNzWU5LbzdRZ181c3hGS29nZWxnM19PV0F3TlU?oc=5",
+      "pubDate": "2026-12-08T01:51:03.000Z",
+      "source": "에너지경제신문",
+      "kind": "news"
+    },
+    {
+      "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+      "pubDate": "2026-12-08T01:47:51.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "“SK하이닉스 -50% 물렸다”는 서동주…존 리 “50% 할인된 것” - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTDhVTFV3dHI2SHVoQ3kxNWRuWEl3NkJDY01CTEtHNHozRTBlbndGS0drZlJNYl9xY01lRldXUUtsNTFKQ0NOYTZVMmlKZTBRdTZ3aG5NNThCWFBtdlVXai1LUXo?oc=5",
+      "pubDate": "2026-12-08T01:47:28.000Z",
+      "source": "디지털데일리",
+      "kind": "news"
+    },
+    {
+      "title": "中 CXMT, HBM3E 양산···초기 수율 삼성전자·SK하이닉스보다 높다 - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EZTJLNkdmRUx6OGhnU0VnX25WNHBVQ0JjWl9hQTNwTGlMZUQ1YWwyNVdOVFdLcldTMWJhZHpsLXpFR24wRWJJeVhDUnJBUjZ2aWVOUFBqY0NldDRta3BFY0F3S2NBM2c4aEE?oc=5",
+      "pubDate": "2026-12-08T01:47:14.000Z",
+      "source": "서울파이낸스",
+      "kind": "news"
+    },
+    {
+      "title": "\"마이크론 수익성 방어에서 삼성전자 SK하이닉스보다 불리\" 평가, D램 가격 상승세 둔화 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iaGhZbmV1OFNjY3hwNlJMTmo5d0VpcUFWWmFKWmt0MjdTZmlERWg0MXc3QUhQTHBPVFlfOEp0ZS1vSlNLYW5ldVFNLThHbmtVVGdnb05kckMxY3hYYXpmSDB1QkoyWWh1eHE1bXJDZ2pzWE0?oc=5",
+      "pubDate": "2026-12-08T01:46:16.000Z",
+      "source": "비즈니스포스트",
+      "kind": "news"
+    },
+    {
+      "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
+      "pubDate": "2026-12-08T01:35:36.000Z",
+      "source": "연합뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "멕시코 대법원 '이중 부가세' 만장일치 인정…삼성전자 6360억 원 세금 소송도 판례 영향권 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmpjUGpVNmgwcG9qWWhhbTNwcnpCM3dyc1Y0UjByY2Jfc2VIdzQ1cDJPeHhCWWR6U0tadU5TZlJGbHF1YzI5b1l2UG5KSFNrOTNub0VpbEdPWmxsc2tLRUhNT05EM3pTMzNrODNrQlVlLWRUbWhoaVVxdHhkUlhEYWx3?oc=5",
+      "pubDate": "2026-12-08T01:29:36.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스 동반 약세… 코스피 5150선 후퇴 - M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWTkJrcVVPMDdLS2E0Ni1EOWZPWkhFM19LeXlKaVhSVXJCeVowV0ZDaFR5T19MazBOWXdkaGhTemZBeG9hOUJ6YXE1cEhCQlhQWjg1VEc2OVd2OTN2cXdSUVhGTE54dGM?oc=5",
+      "pubDate": "2026-12-08T01:28:39.000Z",
+      "source": "M이코노미뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사에 저리 대출·보증 지원 … 반도체 공급망 금융 안전망 강화 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pN1pWMkhOb3ZPMUVQMlIwbENSTE1oQjVRY19BckRaakd6RnBqWmxaSFNwTktZaG84ZlFvQUFPMHRSUENKWWYxZGJpQTMzRTYwdXVJN3RoZGRNbWZvcVBKZDJyTXJUVWN5Sk5tcG44eVRJQkRyUXh3WmI0Z9IBgAFBVV95cUxPcWdCYXBBR1JSd1hqdEtFR3VMb1dqVGt3dFRfa3ZBa0twQ1gzdjJHRnFWYzFwdWo5WWFVWFRjcV9SM1R6WmlnOWtJcHlJRWxOS2VUUW5LM1pBVEctWGRVR2JTRExackNfNFktdXQ1RDlrdVI4NllSUDVnTmdtSlpwZg?oc=5",
+      "pubDate": "2026-12-08T01:20:00.000Z",
+      "source": "뉴데일리 경제",
+      "kind": "news"
+    },
+    {
+      "title": "미 주식 23시간 거래 개막…실시간 시세 없이도 주문 체결 - 대한데일리",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qenZXcURHOHU4OXlGV0ZaTVFwTGFiUl9GcVplcU1sR3VLbGRzZlF5b2RtZ1JxaXEzbm1NX0VJdTVCNmdhYmYwNzBveXY0UEJjMWRQQkRUNEFqMjJyY2tzSFpTQ2RnbmhlZW9J?oc=5",
+      "pubDate": "2026-12-08T01:19:45.000Z",
+      "source": "대한데일리",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 자금 부담 낮춘다⋯저금리 대출·납품대금 지원 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMMnpsWjJ4QWFydTVnT0hvLUNqSmRYc1NIZXBqeklCNmYwM3kzT0R0ajlONzJUaEtRT3l5UGVtdlROeFljMzFoYjBCYw?oc=5",
+      "pubDate": "2026-12-08T01:19:09.000Z",
       "source": "아이뉴스24",
+      "kind": "news"
+    },
+    {
+      "title": "키움증권 \"신세계 목표주가 하향, 국내 증시 급락에 백화점 구매력 하락\" - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWDMwckZMUXl1d1lhbFZJdnJzV1lfX24yUFpyVGpNSTJpcmRCNVhxSDZ6UmVvc0I3aFRWalN2eFRIWWVxTk1Ic25pOWF0ZG55QXBEQ0tQNFRKXy1WVG9NcHhHV0dvTkkwTlZPdm5YVjM2R1U?oc=5",
+      "pubDate": "2026-12-08T01:17:57.000Z",
+      "source": "비즈니스포스트",
+      "kind": "news"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "pubDate": "2026-12-08T01:17:52.000Z",
+      "source": "Reuters",
+      "kind": "overseas"
+    },
+    {
+      "title": "코스피, 미국 AI주 급락 여파에 하락…삼성전자·SK하이닉스 약세 - 전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WODJkUGM2OS1KSmJsZ0tZYnIyaDZMdTJhLTN0VjBkaWFQN2F6Q2pMXzczWS04djdZV2F6Z3J6cU5ZbE9DdnM0TWdjY0ZkajJIbW9pcVpDSVhyTkZaamNzSExlZzBmWE5DMDFxN1lURQ?oc=5",
+      "pubDate": "2026-12-08T01:17:09.000Z",
+      "source": "전남일보|진일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 '삼성 월렛', 연간 결제 금액 100조 원 돌파···국내 간편 결제 서비스 최초 - 한국NGO신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZC1uVW01YWg3eWVIS3RXQnBCdExEM3lkSmxqOXB2VExINm9xU2F5dEZRNEJTUEJZTjBrSVN1RTdPTjZ0OUxZR1ZMeXFiSmthMWJYN2RCbGU4V2lxWWZ6cXg0SXB6cndO?oc=5",
+      "pubDate": "2026-12-08T01:15:13.000Z",
+      "source": "한국NGO신문",
+      "kind": "news"
+    },
+    {
+      "title": "\"저리 대출부터 수출보증까지\"…SK하이닉스, 협력사 금융지원 확대 - 뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZWi1PTnN0RkM0UFRVUjkwS0pxWXgwekU3NEtfSXVZSXFUYmZmQVVoNW1RMXV1VlZWOU9EeDNBM3RPaUlfZmlxc2dhR2pVanJYREkxcl9XQ1NIRUxCYWxxZVlWTURvbmRUVnZLejdvd9IBc0FVX3lxTE95RjFUV2xkYTcxQ3AwNVAtTEE5b3BZUlY5NmVjb25CdEJLRi1BMlh3cGowbzg5U3BkaWtXcF9iMWtYUjVNYmV3NzRldDdTNGdQNndBVFI1QzJ4X0d0RHROOG0wVnpzZUdkSkNZUTg4bUtxTGs?oc=5",
+      "pubDate": "2026-12-08T01:03:11.000Z",
+      "source": "뉴스웍스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·엔비디아·화웨이 총출동…인천서 6G 통신 선보인다 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90OVdVVnN3Y0Z5X1JDZG5VRW1qTGp2bVFBeE5UMWhMblFpMFlHUlduSkluM0luV2FlVUREWFVyV3RpcDRXTVlSSXA1SFp5OS1iT3NUZ0d2TnJVV0s0SFo4OWdJZVZ2c1dkUHRiSmZDVGw?oc=5",
+      "pubDate": "2026-12-08T01:00:15.000Z",
+      "source": "연합인포맥스",
+      "kind": "news"
+    },
+    {
+      "title": "[특징주] 삼성전자·SK하이닉스, 美 기술주 급락.. 동반 '약세' - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTU81QVFHTlFMM0R6MFRsRkhiUkNwYlNMdE40LTZTMm05YjNBejZ6NDJKUTlCOGZRTThJdHNKSlhZdFU5Y0Jaa0ZjM0JoU3plX0F1MGVFWHVTNXNGSTJBUk5Ya3RGNGlLOE1Fdmg0aWtWTDEzdTZQLVlTNjFGUzFEVUZ3SQ?oc=5",
+      "pubDate": "2026-12-08T00:58:09.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 20조원대 美 냉각업체 인수설에 \"확정된 사항 없어\" - 딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ0NkTm1DQXl0dk9NZTBSWDFPZmVvVDR1R2daZkQwS1FuLVNhb2dBcWNwTUNLOER1LTZlQVRONjAtNld6Sm9aVDJxM0szeG8?oc=5",
+      "pubDate": "2026-12-08T00:58:07.000Z",
+      "source": "딜사이트",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자는 보급형·LG전자는 초고가로 프리미엄TV 성장 견인 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wQlJ3UnFwRkxncElzQ1dsREwyMGtPSS1mZHNadkFVMnhRNVJmcWFhYlJWVW56SUwyYkF6eTF2Vlo4SUQxZDhCMThiLXNOOFlyU0E?oc=5",
+      "pubDate": "2026-12-08T00:47:35.000Z",
+      "source": "매일경제 마켓",
+      "kind": "news"
+    },
+    {
+      "title": "메모리 고점론·AI 불확실성에 삼성전자·SK하이닉스 장 초반 약세 - https://www.2news.co.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIalJhX25oUm1UOE4zS3pILUpnYUh3cTk3TXJmY1p4QllwbTVxNjlxdG5YM29Pek1qQlJobmxfWTNMa0p6aGxnZGNzc25CSWIwb0l2N19naXBQVF9TT2hDUmtSY0Z3S1Rh?oc=5",
+      "pubDate": "2026-12-08T00:44:00.000Z",
+      "source": "https://www.2news.co.kr/",
+      "kind": "news"
+    },
+    {
+      "title": "[핀셋+] [SK하이닉스] 설비 구매약정 61조→42조…투자 축소 아닌 집행 - 딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CcEFhZlRYTno4emZydXkzWC11cVBNSzZjSHNEczQ5R1JCdWdadzd4WlZ6YUNqM1VWLUtrRXM1Z3ZVZW1pYnBHaXAzNDg3eTQ?oc=5",
+      "pubDate": "2026-12-08T00:40:20.000Z",
+      "source": "딜사이트",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 2조 보증까지 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWE5aTEZHY0dnVTVGNXR3aHFSaWNuVGhBSHV2TkdKWEZ1R0hxQTZsTDdNbVdDeEhqRE5ZNmNYeWZOZ0ExdkY5QkpqLTc0WmpjT3FZYTlTT1R1T3RoX2Jsd01ZbW9TTmdwQ1EwRUJmTlVXdm0yWjdFTUU2dFZaYzZqU2poRFg?oc=5",
+      "pubDate": "2026-12-08T00:34:48.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 자금난 해소 총력…‘2조 수출보증·1000억 대금펀드’ 가동 - 경인방송 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OYlY5UWdKaVZBako2Y2FneFJ4eG9ROXNRY3VGTmFMZGl6RXNEUmtyenp4d2xOUF95c1d2dVFUTU1ZdGcxR0s4RVFZUDJSRFFJLWtEX3VLaTVXWGlJRFNxNjZTck7SAWhBVV95cUxOa0trRXBUa1FYN1RzSWdjMDZmNGpTdDI1MTN1Y0dCWVdRR0lyQ2s4QWxMQnkwR21fV25vZU13dnVkbjVQVVRlMVdKbjVLaHFvbGxmRzNzb0VjMVExNVlGajFzd3FLUld1Xw?oc=5",
+      "pubDate": "2026-12-08T00:34:46.000Z",
+      "source": "경인방송 뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 소부장 협력사 금융 지원 확대…공급망 강화 - 이지경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwWVVvQXRHNklhLXNWSlJtRTBvU0ZycEpEel9pNDNYWGpNUzRGLWkxdUhqUzBOYm1xc2FETGo4Q2pPdEw2WFAwRXNPMW1PdmUxQ19GQVduWmdCSERJVnprQ3gxSmdld01FZkFSVFp3?oc=5",
+      "pubDate": "2026-12-08T00:33:35.000Z",
+      "source": "이지경제",
+      "kind": "news"
+    },
+    {
+      "title": "번스타인, 삼성전자·SK하이닉스 목표가 40% 이상 하향…“메모리값 내년 정점” - 쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqbFVOSDBCWVpReXQ4N1FBR3JJNUdUekxlUVlKUEJQTVBTNmRWU1FEYkd6em85QXVFaWtxZm1vUDAyM0s3Y1JBNkNPNWFORlQzZUpvTFJzbGx0cm9NRGF6dUtIRQ?oc=5",
+      "pubDate": "2026-12-08T00:27:08.000Z",
+      "source": "쿠키뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "코스피, 美 AI주 급락 여파로 하락 출발…삼성전자·SK하이닉스 약세 - 스페셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMHYxWDhBb3ktaC1ablBoMzdJTFRzUkg0UmpfSVlDQi1lSkN0R3UtRkdlc08ycGxySDRLUk9GbTA3ekVMckthalFLLWRDaFkzeFRTNllON1NzU25qY0FqdGRhZk1neTNRZ2g5b3VIVVhYYWs?oc=5",
+      "pubDate": "2026-12-08T00:26:16.000Z",
+      "source": "스페셜타임스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 협력사 금융 지원 확대…반도체 공급망 강화 - 더트래커",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQb2JzaEpMRFd3YVduVTdCRDRuaUpOemd6WklrbXMzczF0VmhscGFkV3RfRmxYOWpyVkZtV0ZYSlNHSGg2NURyNS1CSmw2S3hxWXpQY1RMSmE?oc=5",
+      "pubDate": "2026-12-08T00:12:08.000Z",
+      "source": "더트래커",
+      "kind": "news"
+    },
+    {
+      "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법 - SK hynix",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb0V5cnZQWFNnSF9vOVRBOUlHZmkzc3lyckFqRV9sUC0xbzJYTkN5X1hodko5T25mVE8xblgybHJuWThDNlJqQXFGRGdRSU5jdmx4aWFDU1kzZw?oc=5",
+      "pubDate": "2026-12-08T00:00:12.000Z",
+      "source": "SK hynix",
+      "kind": "news"
+    },
+    {
+      "title": "[핀셋+] [SK하이닉스] 두 고객서 매출 59조…안현 사장 \"발주서 받기 전 설계부터\" - 딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13SkFLZHdrQlVOY3NWN2p2WTZzMHVaOWxXcmd5Y1FGM3JhUUFsZXN3SUVRalRfRlFwUENFcnVKdnQxaldKQW1pTjJSQ3B0N1U?oc=5",
+      "pubDate": "2026-12-07T23:42:05.000Z",
+      "source": "딜사이트",
+      "kind": "news"
+    },
+    {
+      "title": "“5조 가까이 사더니 벌써 변심?” 외국인, 삼전닉스 이틀 새 1.5조 팔았다 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yUVFYTFFEWFZCU2d0ZG1lYXNpekpEMnh4U3B2cm9rb0J5RHFtTlBhcnNoVlpKMUlhTk45Q3EwTkV2WG9feGQ2eTgwRHRXMG15enc?oc=5",
+      "pubDate": "2026-12-07T23:40:43.000Z",
+      "source": "매일경제 마켓",
+      "kind": "news"
+    },
+    {
+      "title": "번스타인, 마이크론·삼성전자·SK하이닉스 보수적 분석...D램 12개월 내 정점 - 증권일보",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YSjlUa1NDQ01SR09Uc01YNEJjRFdkMmo2QkpoMjltUWExQV9hQzFVRnk0bWZOVDNxN0xDZ2ZMYS1hem9CSG5jbFhiQU4zOXNkSXk3QTlhb29YMnR6cEhMNQ?oc=5",
+      "pubDate": "2026-12-07T23:31:05.000Z",
+      "source": "증권일보",
+      "kind": "news"
+    },
+    {
+      "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
+      "pubDate": "2026-12-07T23:27:00.000Z",
+      "source": "Chosunbiz",
+      "kind": "news"
+    },
+    {
+      "title": "미 반도체 이틀 새 10% 빠졌다…삼성전자·SK하이닉스, 오늘 외국인 매도 시험대 - https://www.newscenterkorea.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16d19HcVBmVkZCQ042ejNsbGlvMjNzWE1ZNVZzeHNGY1JkWktCZHlXa3JfejNIYnNqZzhVakJyd3pvenZtYW9LeTB3djl4M20zT195dXRzaFc4MmRuVUlxMGF3VGdBM00wXzBCYWJ0c1BYZw?oc=5",
+      "pubDate": "2026-12-07T22:17:40.000Z",
+      "source": "https://www.newscenterkorea.com/",
+      "kind": "news"
+    },
+    {
+      "title": "Markets News, Dec. 7, 2026: Stock Indexes Slide as Nvidia Leads AI Rout; Tesla Shares Tumble After SpaceX Merger Talks End - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHNuaU1RTS1nRmczLVU0c1pKS3hscDd0N055dkQyQ0RHMEF6azJSY0hUbFU4cDRWNXc5cEM1amZ4cjBGd3dZaVp5b1lXMVQ3aDB1TEhpZE82MlVtTGFYaGNSSGNKdTRxNGRTYVhxZlBldUdRaUJxVmNuS0dqUXlKbFJNZWJqX182RU9kOWxjTTdJbTFwZ2xiNjJR?oc=5",
+      "pubDate": "2026-12-07T22:12:40.000Z",
+      "source": "Investopedia",
+      "kind": "overseas"
+    },
+    {
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
+      "pubDate": "2026-12-07T22:00:02.000Z",
+      "source": "The Motley Fool",
+      "kind": "overseas"
+    },
+    {
+      "title": "中 YMTC, 낸드 물량서 'SK하이닉스' 앞지르나…'청주 19조'로 맞선다 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qa1N3T3c3N2pWSlJRNmMwZEpRUmQyMVhqOXJhb3RWVm1MYm5xLTFDMkdURndYdFhXMjNZS20wZlQwZEdEOVhjeDB6OA?oc=5",
+      "pubDate": "2026-12-07T22:00:00.000Z",
+      "source": "아이뉴스24",
+      "kind": "news"
+    },
+    {
+      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% - AP News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5",
+      "pubDate": "2026-12-07T21:54:00.000Z",
+      "source": "AP News",
+      "kind": "overseas"
+    },
+    {
+      "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유 - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZXpVR0FtLUw4Zi1sb2xHMXRZcy1LTnktbjZEOE9PYW0zWUdFV0xfaHh4Rm1ZNmV0NjNvTnFiYVhaVlFpZ0I2dEt2U0Exd1NyN2NpclBGb3BScDhRYXc?oc=5",
+      "pubDate": "2026-12-07T21:49:00.000Z",
+      "source": "YTN",
+      "kind": "news"
+    },
+    {
+      "title": "코스피·코스닥 전 거래일(7일) 주요공시는...다이나믹솔루션 \"흥성엔지니어링 주식 77억원에 취득\" - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrOHFwSnFNQlpnM193MDRwUmI3ZzdDaHlQR2d4RWZwSnltbW5fbkRtdmpNOWRDamQ2QzdpbDJ2ZkNmcS1tZ0lUMjA2WjBMN2dKWVN4NlQ4MFdGVHE0RkF0Qnh6dGZmNVpROU5PelRQZjhGY2s?oc=5",
+      "pubDate": "2026-12-07T21:40:37.000Z",
+      "source": "핀포인트뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "[심층분석] 반도체 시장서 존재감 더 커지는 삼성전자, 내년 변수는? - 굿모닝경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tWTRwRGRiSTlMaG5kcThadUkyTVdDSTZnSW0tTWxWajIyOUd3UVRjbmtnaXU0NU9nRFdhbE8xNnp4aUYzcTAwMkJpNF90NG1iSkNPRFAwVmhpX1ptenBqVHFEdVdFYWw4TWxEcQ?oc=5",
+      "pubDate": "2026-12-07T21:30:00.000Z",
+      "source": "굿모닝경제",
+      "kind": "news"
+    },
+    {
+      "title": "[코스피·코스닥 전 거래일(7일) 주요공시] - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEMzRaTUdYdlE3YzktcV9mR2lINFZVVjNWM0l3S2xvLXd4QXctd1lVb3Y4UDdxZUs1RXFqLVJrTDZqVDhwOEpiVlllQ1AyT0ZDU1d3b0lrVW5mUnfSAWBBVV95cUxNQW94eWVBd28wYWRtYnBxNTF3YXE2bmp0Wjh5d1A4Mmg3RVNHQ2oydW0zMzFDOGZjb1lXWmNjSzNJUGRiLU9lT1V1Mi1MRk5RSFdlQXo2dUJRUHpsZlNBRjI?oc=5",
+      "pubDate": "2026-12-07T21:05:01.000Z",
+      "source": "연합뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bXRwZVloTnRndWxKWTQ1N0N6M0l6Y2RudjlQd090X2RjZG5KSjBqSV82NHJoZmVJR0JyZDh1WDJOWVZZd2RwTU5RUHZlaUdaWVE?oc=5",
+      "pubDate": "2026-12-07T20:52:04.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 평택 P5 '속도전'…건설 넘어 생산설비 발주 시동 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qYzZsenhBVEZYcTNpWTBieTZhSlhGWFkzTUxjWUZoeE9wSks2Vjl5cnVsTkl1TmFnaXZWSHdsemFVTlpsUXV1aE9DZw?oc=5",
+      "pubDate": "2026-12-07T20:00:00.000Z",
+      "source": "아이뉴스24",
+      "kind": "news"
+    },
+    {
+      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+      "pubDate": "2026-12-07T19:43:21.000Z",
+      "source": "Yahoo Finance",
+      "kind": "overseas"
+    },
+    {
+      "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5",
+      "pubDate": "2026-12-07T17:45:00.000Z",
+      "source": "24/7 Wall St.",
+      "kind": "overseas"
+    },
+    {
+      "title": "3 Takeaways From the First Night of 23/5 Stock Trading - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95cS1ramlUdGs5Z1FZck01SDI1eV8yMHJzTGJ6Ul93ZTUzTkJSekVxel9TX01VZXFtc0RYWXNQWjZxOGNmWjNHOVZqU0dVa0x1eW1SdXQ0QUN6TXMxUk1pR01GaFZLaUpyN2gtZEd5WENDUjFzeFpscU9zOFBYUQ?oc=5",
+      "pubDate": "2026-12-07T16:02:00.000Z",
+      "source": "Barron's",
+      "kind": "overseas"
+    },
+    {
+      "title": "뉴욕증시 야간거래 개막, 한국 낮에도 미국 주식 산다 - 데일리바이트",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnpYWmdTTHFST0h3RzE2T0Q5NG9WU0toZUd4TU83emhnTHZOdUZmVXBCNFdwRTdPN3lFNFFFQVhUc29fUi1CLXNCTUF6LXB2SXFUeUpwQ040TmY0bjVJQzEzMWtuRHFyUzhZUzl3R05GaERQa1NQa0dFT1ROakJEQ25aUEl5RTZqMy1XYzZ3Sy1xMTl5bWFLUkRNZEJncFRST2Q4aVQyZ0VCZndaTW5GaHBsZw?oc=5",
+      "pubDate": "2026-12-07T15:01:58.000Z",
+      "source": "데일리바이트",
+      "kind": "news"
+    },
+    {
+      "title": "2027 Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmUyaHdMRTFyY2hKNXBRU1J1T1FiWjZzQVVEbWQ2RUp6ZC05eDNDajJqbkc4T1VIRmZ4Wk9WeXkxbk5tUEVmLWxncWd4UXZmQUVlSnN0UWlJUWV3YU53SEFIWHZGcDZFN2ZySll2NlpYVS1LWVVxSG1saHlmZHJ5VnJleFpTOHl0djFEMm42Y1Y2MkxMb3BCWHRkSV85a0xzRlc3WW9rVF9TRGNmMmh6cnl3cGZKbkdBX2dZ?oc=5",
+      "pubDate": "2026-12-07T14:27:59.000Z",
+      "source": "Morningstar",
+      "kind": "overseas"
+    },
+    {
+      "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
+      "pubDate": "2026-12-07T14:02:48.000Z",
+      "source": "Bloomberg.com",
+      "kind": "overseas"
+    },
+    {
+      "title": "美 나스닥 23시간 거래 체제로…韓 증시 영향 촉각 - 한국금융신문",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqNHFjTS0tZDFtMmNBTWhmU0Nfay1NZm9xWnF6cVJKMlMtbVFHNGwtNkpXUnhVNVZhQ0dzZFhfdGhPOGZJcGtXLWZBUkhQWTRudmREUTM4bVpUdE9fR2lCQ1FvUmRQUHI4cGZmaHBLbksydkRndHVwZWtwU3c?oc=5",
+      "pubDate": "2026-12-07T11:41:17.000Z",
+      "source": "한국금융신문",
+      "kind": "news"
+    },
+    {
+      "title": "‘Huge red flag.’ Trump’s unprecedented push for state ownership could soon include Nvidia - CNN",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZVlNONmZBclFVdGRxVU9IWGdTVGlqdzlEMlg5RjVMYXZWMjVYSmJ0VG5OY0JDaWFwS0F0MkhoeDUycVp4MjNCM2ctQUVETnJXdndsV1BhanU1OWxPYWNqdlh3aHFSeEtVdUtTb0xjQTJfbjRIT1piMERDU2c?oc=5",
+      "pubDate": "2026-12-07T10:30:15.000Z",
+      "source": "CNN",
+      "kind": "overseas"
+    },
+    {
+      "title": "낮에도 美주식 산다…미장 23시간 거래에 韓 정규장 동시 거래 - KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzLXk3b2JPNkk0ZmpFVGludG5pZGVEeFF3bWZ1Z1RnQVJuNHJ5MENjeDhKMHFWWFdQMzY0NG51RmdEX2JIR05DSk1hZGF2VThUaG5Za3IxaHBHQ0QxRnA3Mw?oc=5",
+      "pubDate": "2026-12-07T09:10:24.000Z",
+      "source": "KBC광주방송",
+      "kind": "news"
+    },
+    {
+      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5",
+      "pubDate": "2026-12-07T08:37:09.000Z",
+      "source": "BBC",
+      "kind": "news"
+    },
+    {
+      "title": "미국 증시 하루 23시간 거래 시작, 한국 투자자는 낮에도 미국 주식 살 수 있다고? 📈 - 뉴닉",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SRHlYTHZPa2NBOUdSZkhvMC1KdkowSlk5WjBGOXRaN3lDWTVWRjFWWThJeFhPZEFHTkZzMEhPSlNKaXRhbDFjSnZtYUZZbnpSR0E0?oc=5",
+      "pubDate": "2026-12-07T08:06:10.000Z",
+      "source": "뉴닉",
       "kind": "news"
     },
     {
@@ -78,775 +841,12 @@
       "pubDate": "2026-12-07T07:00:00.000Z",
       "source": "자본시장뉴스",
       "kind": "news"
-    },
-    {
-      "title": "삼성전자, 美 냉각업체 모덱서스 인수설에 \"확정된 사항 없어\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqVU4wV1FXRlFlSmpod2FIQUhzdE85aS1hWDVvUGhnQm5TODFTUVJELWJnQ2RaWnltemdUTXFPSk5CM3hMZEZ1WHNHOV9sLVA4Qkx4RERaYlllc1Jv?oc=5",
-      "pubDate": "2026-12-07T06:58:00.000Z",
-      "source": "뉴스핌",
-      "kind": "news"
-    },
-    {
-      "title": "“삼성전자, 美 모덱서스 인수 근접”…성사 땐 최대 규모 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CR1JHdWhMa0NiU1JlU05QM0dMSHpPVlpiVHJ5WGJNZjJXVFBWbU5tT3FiaEp6M1d1T3hsaXQ5TzA3VDFFb0FDTW96dWUtY25YcHBZVzJMR010aFFvRktUclJmWUI?oc=5",
-      "pubDate": "2026-12-07T06:58:00.000Z",
-      "source": "서울경제TV",
-      "kind": "news"
-    },
-    {
-      "title": "금융위 \"공매도 일시 금지, 한국 주식시장 선진화 위한 것\"(종합) - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DSnhSdDJmRDVrbkpwM2xZRkhCbGdWRnJWa252eWRKMkpkYm9xTXFVSHVsYjY0aUp0TXJPU1lCdGxScUEwYktwc0xSTE02SlNR?oc=5",
-      "pubDate": "2026-12-07T06:56:04.000Z",
-      "source": "매일경제 마켓",
-      "kind": "news"
-    },
-    {
-      "title": "[거래소 외국인] HMM·대한항공 사고 SK하이닉스·삼성전자 팔았다 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fQ1BuS0w2Z0k5Q3IxWENPZVZaLVoxVkFPSkMzM2wwbTM2cVFyVDc0VFh1SXloSDk4SllsVUNwMkx2SjJWS2dzVzZtSjBPNGpWZ1BHamplR2pWck1ZQzJDY0UwTGdfRDJpWmFQcld3ejlYUm_SAXdBVV95cUxNUmtfUnQtN3dtWHJqME9QVm04UDBaU0ZrdVlyZ2s2V2wwSk9TbVpENHBocmV3TnlsdXRBcUR2X0h0c0xtclpPczRzcGZHNXVFMFFjY1NHOWw4dEwzRlRKYXVTMF9TOXZ2b3dESF9zZmY5c1lfRm94Yw?oc=5",
-      "pubDate": "2026-12-07T06:54:18.000Z",
-      "source": "핀포인트뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 냉각 업체 모덱서스 인수설에 \"확정된 사항 없어\" - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXdvTU9rdVhxSmh1anpFeUVSUXRlTkJSajN6eTRWQmpkaGVJMk9MYkZwSVFMLW5VeFp6ekpVdVJ3bzNrWDl2VlZCX2cxSTdHNGlHeW96ZmpKemJyNV8xd2Y0dEhob1Eyb2FfWVRZTWNJYTBHaUtmWXZ5OGlxRk91b2dWdnM?oc=5",
-      "pubDate": "2026-12-07T06:53:49.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 \"美 데이터센터 냉각업체 인수, 아직 확정된 것 없다\" - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VTEFlU1R3eU9wQ2lIN01HUUtYeFVmUHMtcTBGRXR4R2FybUkwQTVXTWI1QXJfSkRnLUtpb0Z4VkdYQUJvVlBWQWVrMmpsV1dEQUliNENmOU9WSFBYOGU3SEYyeEFTTzFIeFE?oc=5",
-      "pubDate": "2026-12-07T06:52:35.000Z",
-      "source": "서울파이낸스",
-      "kind": "news"
-    },
-    {
-      "title": "반도체·완제품 쪼개진 삼성전자 노조…주총 복병은 ‘여론’ - 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BRmNyUVNfcjlhUG9HX3QzQ0hPclVDVnVOTXNtaE82alB1STJsT0hsWkYxM0tEdWd5RjVLSlhnVzFzWnJGTkNoZVZGV3E1bDVsNjhVWkdn?oc=5",
-      "pubDate": "2026-12-07T06:45:16.000Z",
-      "source": "중앙일보",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·HD현대일렉 담은 초고수...SI 관련주는 차익 실현 [주식 초고수는 지금] - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYbVlVYzRmS2h5UnJJN25XLVpDVndBNFB6YnVVZnk1MENISmJGazBYcjZWZWduTUV4VS03RktfdDhCWDVxMm1VTDRpemZfZ1VhRGc?oc=5",
-      "pubDate": "2026-12-07T06:41:07.000Z",
-      "source": "매일경제",
-      "kind": "news"
-    },
-    {
-      "title": "美 증시 야간거래 개막‥한국서도 낮에 미국 주식 거래 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kdzNjMGRPVnhRTXpKVmNnUUo0SENEcmY1M2NxRnNPeWZ6MFh1aTJPNjBrZks5c3l3NEJNZDE1Y2F0X0d2emdXUEdTb21rTmRGS1V3QW83a2Q5XzRDTFAtNVBsd0NSN01oN0lNd2I5UXJFMzRv0gF0QVVfeXFMUG1kaHBaZE45bHVPc3ZlMEpLNGwtM0ttNllYN1VpaHh4d0RTb1laajl6SVNNWDlnYmJXcmJXcXdnU2ZUMFluWU5NaTVuSHB5ajhDUGJHQncydkV1a0RZbXZTNEFLOUJWMW9MWWJCODVxWndkX3M?oc=5",
-      "pubDate": "2026-12-07T06:40:20.000Z",
-      "source": "MBC 뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 미국서 집단소송 직면, D램 가격 담합 의혹에 투자자 손실 혐의 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UDRBWTFYQnNTakZJTTYweWoxWTlkRXVqNjRubVR1bVItT3NXVjlLUEtvbElZaW01TGh6TWhxQ3B2cFVob2MzNXFRSGhBTVhLa2poZWVOaG9Ca2lCbmQwcnZhaDZKY2g0anJrbTVURnZWVWc?oc=5",
-      "pubDate": "2026-12-07T06:35:40.000Z",
-      "source": "비즈니스포스트",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, AI 확대에 D램 사업 '선택과 집중' - 데일리한국",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02MHV3Um92V2hRLWg2SEduMkhtSVRnVVNCcmNSMXFRYjZFSXhzSG1zdTNndjM3NjNOd256b3M4SWxYeklFOU9YMjhuR3RoaTh3S0ZqdmtBQ1dhU0Y3emtXUzdmZ0kyWTZmQk52SkN6WdIBc0FVX3lxTE5OaUlMY3d2TzZscmxTLWlRLWI2aUdtQ3RMZUcydHJPdWFLbnpLVGhRSG9QNDZ3SWM1VE96anAtbVRNRktXUlQ0ZUJCYnpsYlZsRnQyOXg3cF9UR3lsdDM5T2o3UzJmd1NfNE05SW1TSVhleWM?oc=5",
-      "pubDate": "2026-12-07T06:34:42.000Z",
-      "source": "데일리한국",
-      "kind": "news"
-    },
-    {
-      "title": "오늘부터 나스닥 23시간 거래...'한국 증시 영향 주목' [포토] - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tYTVJZFZnNXpNci1UVm5FekxFSE1vZzhnU3VNRGlhWFI2QWtEc19NRzB4bDdQOC1DY0tNS3BnUTNfbmExZWxHWTVSS3FnbjN0U056RQ?oc=5",
-      "pubDate": "2026-12-07T06:33:00.000Z",
-      "source": "이투데이",
-      "kind": "news"
-    },
-    {
-      "title": "뉴욕증시, 하루 23시간 거래 시대 개막…한국 낮에도 미국 주식 거래 - 싱글리스트",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTENzZTRlYjhQYmExVHU0TEJzazlmbnRjVGJfVlhCaU9yZlBaWVRDbTNQb0Y2V1JFM0NkQTlLa2p3WE9INVA5TXd4eEZ1b2hPYjdlVHhtQl9PZXJZaEFJYktWTGZVUQ?oc=5",
-      "pubDate": "2026-12-07T06:29:23.000Z",
-      "source": "싱글리스트",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 내년 ‘24GB 모바일 D램’ 생산 접는다…주력 12·16GB에 집중 - 메디컬투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRnJZRUVleldpQklnRGdBeE93aTdRMEdkbG55QXdBX0hvZU9xS3JkbHl5eUNITFM5bzl5SzF4dlQ2VnJZWVdsUjNLUFFkUmxCWHg0UTFfek1hUFRIUDhYdzNEamRhaEIzU2paMA?oc=5",
-      "pubDate": "2026-12-07T06:24:34.000Z",
-      "source": "메디컬투데이",
-      "kind": "news"
-    },
-    {
-      "title": "나스닥 '종일 거래' 시작‥국내 증시 변수되나 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5INkhkanladFJLTUV2LWpoMXNMOGR3TjJmZUlLMjZRMTFmeTlvWDZNdU9LUXVmRmFjR3doQl82LVdnVjlPdWNGYnlhR2VtQjV0azhvLUIxYy15SXlBdDJZcHY5ekc1Rm5LV2VmRVJCQnlyalZ1ZTVnTdIBeEFVX3lxTE5TaXdGTEpQVTROaDlfdlZjVTBJOFBCY2otV2h3T3Q2RmZicktyNVlhNjRDTUVuZURoU2FWclZOelozWmI1OFdDbnhneGJJY0o2ZXpZQlJiWWw0VnFHUS0wVzhpN0NpX3RUTm5PVzA1ZUlNYklHbTJtbg?oc=5",
-      "pubDate": "2026-12-07T06:23:12.000Z",
-      "source": "MBC 뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "노무라 메모리 호황 2028년까지 지속…삼성전자·SK하이닉스 매수 유지 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42REZ5UWlBbk00eEFPbDNkZEdvRnRvLXFaY3ota0x2aVZ4dHJLYTdQY1A5SEhUdmFxc3g2TG5wMzlReUE0NmdPOUQyX1pVQ1NCRXRoUTljakktZ9IBWEFVX3lxTE9lZC0tSFpYM0dHSXc1TzhpOVlJZ1dVNC1JaWdsNFY2Y1BIbGVlRWpsVEJMdnRoNXhaYWo1Q1hVYXE3WFdOcG1BR0kxQUlXMm9ieUNLeGlISWk?oc=5",
-      "pubDate": "2026-12-07T06:22:03.000Z",
-      "source": "아주경제",
-      "kind": "news"
-    },
-    {
-      "title": "[삼성전자] 美 연방법원, 특허침해 소송 접수…특허 6건 분쟁 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfWmZfbUx3QVBMX0pQQXZmN3I0Zi1HZlo3VU8wd1FKMXV3NGpnMVJIa0c4VUtTdktsQkM3b09LandWamxBYnhZWEFRX0J6UF9ZTWlsaWdQb25uV0ZJcGNiamVjOE8tQkNQ?oc=5",
-      "pubDate": "2026-12-07T06:15:01.000Z",
-      "source": "www.ebn.co.kr",
-      "kind": "news"
-    },
-    {
-      "title": "[SK하이닉스] 美 웨스트라피에트시, 반도체 공장 건설·소방 검사 계약 승인 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56d3VYZFVBVlZReXNqZlI5cFVnN3o4RjBVRzdXQ1lJNmVIVVZIaVZJdWVvTDRCS2plYXU1Qml3Y200MXRqUDBOMFZseTV3R1RCM3ZidjAwbnFoaFZCa0FhSnNUdERUTHNz?oc=5",
-      "pubDate": "2026-12-07T06:14:47.000Z",
-      "source": "www.ebn.co.kr",
-      "kind": "news"
-    },
-    {
-      "title": "전남광주특별시, 삼성전자·SK하이닉스 출신 전문가 영입 - 대로미디어",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTlhRaGdVOXpPby1MRnpBNUJZMmZQY0xzUEE1V25UeE03T2FYTklkUGUtQkRmRlA1c3pQRGVYdkNuV2lmVmhQcGR6UlZEclZWbnE4NThBYXFNN05nR29zTWg2U3VwR1daTHZN?oc=5",
-      "pubDate": "2026-12-07T06:11:59.000Z",
-      "source": "대로미디어",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 사실상 접어 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
-      "pubDate": "2026-12-07T06:07:07.000Z",
-      "source": "지디넷코리아",
-      "kind": "news"
-    },
-    {
-      "title": "‘일란성 쌍둥이’ 같았던 삼성전자와 LG전자, 분화와 동조 - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrVThwdGtWOWptV283ZzdHRHdKSEk0b01oOV8yRF81bnhsZXg0VHlFVndBNV9QeC1xX2ZKbTYwckhqRC1QV0hHM2xhdXFnTlhQMzRnc0VBOXdDNFVGV0E?oc=5",
-      "pubDate": "2026-12-07T06:00:00.000Z",
-      "source": "뉴스투데이",
-      "kind": "news"
-    },
-    {
-      "title": "[MTN 나우]SK하이닉스, 美 낸드 공장 철회…D램과 엇갈린 행보 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GenpvaUxUQ0ItQkp2NzhDRjRHU0RidXRWcFg0RWhmWFRCX0JsX3NVZW9RclhnRWdJTWZxVG12czNzZHpEZnlyd0V1T3djc29xVE96TjlYcnA5OEc1RUNF?oc=5",
-      "pubDate": "2026-12-07T05:58:50.000Z",
-      "source": "MTN 머니투데이방송",
-      "kind": "news"
-    },
-    {
-      "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’ - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlRheEJUN2xUYVVyNEpBTG5Jdjc3d3RKdjRQVnVROFJkRU1iU2FMTW5hWlY3WnlsWVlkNElKRGZfNmtEWmZKV2pHSnRrVEw1enptM0hZRjN1a1VxcXBaWnRsUzNtV1NLN0tSQlpINmg4UEJ6NGNOWmx0TUhfdkhfNkxGVjkwMTVzdGFOeTZnNEJCNExya3lsY0VwZWhWUQ?oc=5",
-      "pubDate": "2026-12-07T05:55:00.000Z",
-      "source": "Yahoo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "미·중 기술 갈등에 SK하이닉스 뉴욕 450억 달러 반도체 공장 계획 무산 - 파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02b3dERmRHb2Rjam81QUxqbTRydWpCMl9CekNlWE02RVNxREVKcElzTWp1UkdYeWZBNk1JeTQ5aTg1STdLVVppWjlRTGxEWW05Ykx0dkVRSHhvb3Y1Y0x3cWh1V0RIN0hPc2hxcg?oc=5",
-      "pubDate": "2026-12-07T05:51:31.000Z",
-      "source": "파이낸스투데이",
-      "kind": "news"
-    },
-    {
-      "title": "AI 서버 쏠림에 모바일 D램 재편..SK하이닉스, 24GB 내년 생산 제외 - 한국정경신문",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05endmNnM5NVZrdm5IaDFqN1dKUGlzclVQdkRHYV9FM3VWUEZYUXF0WUJ5WHZJbm52N2pVM3BKZ0JKUTB2Wjh5clc2dkZ1cTRIa0E?oc=5",
-      "pubDate": "2026-12-07T05:46:41.000Z",
-      "source": "한국정경신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 美 60조원대 낸드 팹 무산..연말 中 장비 허가 갱신 ‘이중고’ - 한국정경신문",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92ZGxTVFFWWnNpb05mS0Y2ckdMZTFtZjZ2SVRGcmdsSzA5WTI2b2lwSnFPcXI2ak5nZUZ0TWFKUEFoQ2tLMzNzTXlzM25NeHVfUFE?oc=5",
-      "pubDate": "2026-12-07T05:41:32.000Z",
-      "source": "한국정경신문",
-      "kind": "news"
-    },
-    {
-      "title": "에스티아이, 삼성전자에 965억 규모 반도체 제조장비 공급 - FA저널",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3MmxhcTktdGN0b2FXcU5fTm1PMFFhUklvQnlBX0N6ZlNEeTBXeGcwc1QwYUg3SjhzU2xGRWg0TjlYSG1sUXdjYU1zVEdGNmVnY3hGeEI4eFdBcjU2bHQtYUw1cDZINzBnWGRv?oc=5",
-      "pubDate": "2026-12-07T05:38:06.000Z",
-      "source": "FA저널",
-      "kind": "news"
-    },
-    {
-      "title": "전남광주 ‘반도체 투톱’에 삼성전자·SK하이닉스 출신 임명 - 한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUFpWTGs2dFExTy1nNUxqRVJ1eXdkMlhMVkRPRmVmS0ZXN1JzWExTXzZOTFAzTGNfVzRpeEZGRUtXWUFiVVhRa3Jjd2syU1ZBRXU1b3cwWTMxcHhlMXowNQ?oc=5",
-      "pubDate": "2026-12-07T05:33:00.000Z",
-      "source": "한겨레",
-      "kind": "news"
-    },
-    {
-      "title": "노노갈등 확산하는 삼성전자, 내년 임단협 난항 우려 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2xLUEQ2Vk1vT19SdEN3d0tCVUxkX0xadG5JYlh6TVozS2ZsMGt6RzduMEVfLWdoYTJZandTaVZFSVlVU01iNDc2aXlHN3hQU256NDJ3bU5LUERMV0Z0UXNCNGhfM1pYWFV5SHdoaC1jcnZPS3VoanpXdk13a0w5UmtuSHk?oc=5",
-      "pubDate": "2026-12-07T05:30:36.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "한국투자자, 오전11시부터 미국 주식 투자 가능...뉴욕증시, 7일 오후11시부터 하루 23시간 거래로 확대 - 비욘드포스트",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMmNZcm54eEFnTkxUZURFUC1BNlk0NndsZnVBQm1BQklMLUpodkwxT18zeEFYbGJSVEowTlZpWERYVVVHSHdKLUdyMDhPVS1YbHg5bkJ1Z0I1ckdOWlhCX1hadVdIdjY0QXFWcnFwdG5JOW03NkU5NzRBMA?oc=5",
-      "pubDate": "2026-12-07T05:28:39.000Z",
-      "source": "비욘드포스트",
-      "kind": "news"
-    },
-    {
-      "title": "“삼성전자 목표가 30만원 유지”…다올證 “20조원대 美 냉각업체 인수 긍정적” - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xM3pPT2g1UGtwVFo1LTVQYVo3RXFScW5ibkQ3Vzl4czc3ZEQ2SFhnYk1ka1NrWGR5N09mZnRnQ2RxaGkzY2JGeGRGRDhwNFNGNHBXWTdOUXRPdzY3cFZHTGFWRlY?oc=5",
-      "pubDate": "2026-12-07T05:20:58.000Z",
-      "source": "디지털데일리",
-      "kind": "news"
-    },
-    {
-      "title": "Healthcare stocks prove an antidote to tech tremors - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3Jqc1oyemdfMmM3d2FHWGVneUZabUhpOFg3TjhPOVZNU3JQT3lUUlBWQmZ1eUltN2haanpQSFFGaXpXVWkxT0hoSkVJc1ZhNUxJaHlZaGM0cFdhNnpOWkJhM3NBNnF0Rmt4Y3ZSNkhuemlzczhGcUMyUnpVSkMwZkwzb0tQV3EzZHAycjVNaGdrTXhxUWd4Q3JPcWZOYVRlRTF3?oc=5",
-      "pubDate": "2026-12-07T05:11:57.000Z",
-      "source": "Reuters",
-      "kind": "overseas"
-    },
-    {
-      "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
-      "pubDate": "2026-12-07T05:11:00.000Z",
-      "source": "Bloomberg.com",
-      "kind": "overseas"
-    },
-    {
-      "title": "'자체 생산' 강조하던 삼성전자…프리미엄 로봇청소기도 中 위탁생산 검토 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jTFluTDV6bkE3RVlRYTBVSWZYdndLZ1BDYkowcTVaWDhNS1lBYnR4alJIeW90VXAtdkNxckdXY1RDOWw2V2JySjdVaHdYRDVRTmVYb09RdlZjcnBFTTFSN09fUWdJa214?oc=5",
-      "pubDate": "2026-12-07T05:00:48.000Z",
-      "source": "www.ebn.co.kr",
-      "kind": "news"
-    },
-    {
-      "title": "금융위 \"공매도 일시 금지, 한국 주식시장 선진화 위한 것\" - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TQ2V6MXBvai1ZejhpN3oxTTJFWEhBM2hCRnRrUTRpT1BQaXBkQXNSNkJ1M1U3cmhFZjhXSXZEeWdtZW9MWEF6REpNRmNIb21M?oc=5",
-      "pubDate": "2026-12-07T05:00:32.000Z",
-      "source": "매일경제 마켓",
-      "kind": "news"
-    },
-    {
-      "title": "아마존 차세대 AI 가속기 '트레인늄4', 삼성·SK하이닉스 HBM4 탑재 가능성 - 케이벤치",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wc29kWmp5SFBlbmRPbDBfMlF6RGdtTUQ5cXM2ZHdDa3BtbGhqVjJKcWo1dFI5T0R0bzZNNlg1R3VseDJHZTdHRA?oc=5",
-      "pubDate": "2026-12-07T05:00:06.000Z",
-      "source": "케이벤치",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 DX 부문 1만 명 감축설 확산 - 파이낸셜투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyaEgyS1JLckg3MC0wXzN6MmJ0eDl3X1pxZUFDSUtsUnNRT29nNmVYUEZUTUUyZk1mTjVWQ3dka0lsNHpUbmNhX3ZBaXFBZV9PcDlSamRqeGJpSk1HZGRpRU9kZjhGcFhxeUHSAW5BVV95cUxOUEtFTnVYUGRDQ0NIN2ZjWnFJeW5HMGM3Z1FiZ3Y4a1htQXlIaUFEVWxsVTRPTlJTWG9kZzhueFJSRkdleHJmT1ladWtjdlFuUWpBOUcyU2tGeFAxdHdiUXhTMWNXZmxlSzBDNlNKQQ?oc=5",
-      "pubDate": "2026-12-07T04:52:51.000Z",
-      "source": "파이낸셜투데이",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 일본 협력으로 기술 경쟁력 확보..현지 조직 격상 - 한국정경신문",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sX0gzSU9pZ0FNY01RRVRpd2x5cmpPTUZxTDk1MjRvRXQ1aUc3VmJLSjNpQTZXcFVmUWU0S0FaUnR4RUhtM09ldjNOUlVDZ0xmRnc?oc=5",
-      "pubDate": "2026-12-07T04:52:46.000Z",
-      "source": "한국정경신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 美·日·대만 기술거점 재편…AI 메모리 '공동개발' 승부수 - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tU3JCdndPN0d3aE1HYzZsX3laRlNGNGJIVFlZbmp0Nzg2SGNYeXhCRTNrMER2VFlJUXpVQ1AzdkJHdWdjeWFRNjBHWmdSLVBvQ2xINUpfZHNISHJkTy1hSUFZWF91S0lw?oc=5",
-      "pubDate": "2026-12-07T04:35:42.000Z",
-      "source": "녹색경제신문",
-      "kind": "news"
-    },
-    {
-      "title": "전영현 삼성전자 DS부문장, 전삼노 'DS 특별성과급 합의' 추인 거부…법적 대응 추진 - CEO저널",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfbV9xZXBFYm5JVE41UTA2UlRUa1BTTFpqekJMMG9TWWFSWnQ3ZmhtN09VcmkyQVk3QWpPekZIcWh4QWRVVUVRVm82Ni1LZjBhazB4QlVKREtCUnpxZk9ja3VZZFk3X1HSAWtBVV95cUxNTk5TSFhkeWNSbkZObXY3VFFTcDhzM3FfMlE5dWVTVk9nbDhnNk5PVnN1MFFxUmNPRkFRRUhhWFB6ZWFJMTF2VC1XZEZfTXZUWkk2T0I1WTA4X0g3RjI1cFJtV2t4OVRSRmxSWQ?oc=5",
-      "pubDate": "2026-12-07T04:30:09.000Z",
-      "source": "CEO저널",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 냉동공조 시장 패권 ‘승부수’…美 냉각시스템 기업 인수 추진 - 기계설비신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNjFkVGM4MnhkbWxheGEyLUdkUERnRzdDczl4SDFZTDlpRjFIU0ROaTMxU0g4SHN1ZGF2dTluZjZuUjBXMVZpQkt0dVpSQnNJSDdWMG5IVVpEZWlnUThzX2R4Wnk3T1F6ODVCZQ?oc=5",
-      "pubDate": "2026-12-07T04:28:54.000Z",
-      "source": "기계설비신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 솔리다임 뉴욕 공장 철회… 59조 원 낸드 증설이 멈추면 메모리 값은 어떻게 되나 - 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc043MWtNUWlESXVEUy10cFBUVlJWYnpWR2t4RkdjcTRVMDRtNzNSSGxiWmJiVmNxUE9melZsU3ZkcG1xLXBZSzZza0hKcWVISC0tRF9ySXBkcmVtek5wenVqSDdsUG1fWGxXM1FRbEZtQWJyMmMtbVl6dlNWNWQwenlKOEh4dEpDbTNadHNRN3BERTJQ?oc=5",
-      "pubDate": "2026-12-07T04:22:00.000Z",
-      "source": "네이버 프리미엄콘텐츠",
-      "kind": "news"
-    },
-    {
-      "title": "코스피 75.6% 오른 지난해, 한국 부자 7만명 늘어 54만5000명 - 대한데일리",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UUEFTVFVzZlI1ZmdKRWVTTDhNakdNOTNOb2RDYUY2QUpsNHFCcllTTjBEaEhUR05vUmhxdnZWajhpMU1KMU90Rkthb1pnR2pQbTctNWJWODFRWDVwMVdQM3NUSURMQ3ZtcjZB?oc=5",
-      "pubDate": "2026-12-07T04:11:13.000Z",
-      "source": "대한데일리",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 美 낸드 투자 재검토…반도체 공급망 재편 속 전략적 선택 - Korea IT Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRTkp5Z25wZTJza2ZRQXdCN0l2a29XZ3E2dlE4RTA1QlBUMEJ4QkQ2QnNpYTcxV2NKNG51WG5fQ3VHMXBQS01XQmZtTTc5NW40TnRmYjhZcF9Qa3Z3bXY0Y1Q2d1F6NFZ0YW9odzYzMDY?oc=5",
-      "pubDate": "2026-12-07T04:05:05.000Z",
-      "source": "Korea IT Times",
-      "kind": "news"
-    },
-    {
-      "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1OcThlNmwyNEU1Z0dobUFnUUs1TGNYV1hKa0wtTFEyRUkwSkVVSnZkS2Z3RnVNWUlpREk2ZXUyUEVVSlF6SkFoWV9DZVlYWnNEaGRNRXozWERsdWI2UlNLM1BUNG1KUTkxMHFwSGFMd3d2RFRyTVhyMFJlMmF4TGxnNHQwNklrTl9QLUtYbExlZG8?oc=5",
-      "pubDate": "2026-12-07T03:52:00.000Z",
-      "source": "Yahoo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담 - AI타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIUkMxMFRmMTd4bUl0M2k4cm4xUlJWQVJMYThyenFQZDh4U3E3VXVPODFkUjNWUVFyN3ctbF90TmV0M0pPQ2hZNlBsNGMyQnVXc1cyb1VDRmN5Zm90NktZSlgwalM5UzhOR0E?oc=5",
-      "pubDate": "2026-12-07T03:48:46.000Z",
-      "source": "AI타임스",
-      "kind": "news"
-    },
-    {
-      "title": "전남광주, 삼성·SK하이닉스 전 임원 영입… 반도체 투자·기술정책 맡겨 - 천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZRmZxNjRhU3J2THl4cE9jaU5QbjRoTzl5Yld4bUhOOTYwS3YzMWRfdXRtX0ZLNmlvay10cC1QVWhvTEcxdlVnY3ZBMENDcXUzZm5ydU8zVklWUXVDcmpTckkwb1RrVlhnd0E?oc=5",
-      "pubDate": "2026-12-07T03:11:53.000Z",
-      "source": "천지일보",
-      "kind": "news"
-    },
-    {
-      "title": "전남광주특별시, 삼성·SK하이닉스 출신 반도체 전문가 영입 - CNB뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YZUg4S3BXLTZ1a2FtWGdESDBwSFRJZTYxRlpsVV93R1J4RldZYlZJaE9JcVQ0djZ5ZFRpUTlZYmgwTTJudmU1Wi1kOEsxRUhySVRHMU04UHBYTnVxUFBsUktHdkpHSmx6N2xr?oc=5",
-      "pubDate": "2026-12-07T02:58:26.000Z",
-      "source": "CNB뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "잠들지 않는 미국증시… 서학개미 종일 몰려 한국 변동성 커지나 - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yYXVLTXhVWktzYk1IMG5FMmN1WjRLR0pKclVFbW1NbnJZX1A3STBHOFpMcmhvWHNwRDM4RWdXY2stRm9XQ0U4T1AzUWtMQVJT?oc=5",
-      "pubDate": "2026-12-07T02:55:58.000Z",
-      "source": "문화일보",
-      "kind": "news"
-    },
-    {
-      "title": "[단독] 삼성전자, 전삼노 성과급 재협상 공식 거부…추인 거절 효력 없어 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95ZUZYTGxKUy1CTC1Na003WWw2cjhrNXc4N1J0RjJseGRfbkNTQW5oSUEtbHpxLWFHaFdsT0xpdFFlLTBuTWNZNTNlLUVSdWZUS1NnQ2FzODdsUdIBWEFVX3lxTE5CT1AtTEN5ODV2RFBkYXdzYmo3RXlrVmp0Zlg1TjM4V1hPYlYzZVMtNzRIcHc3ZUkyWWt1VWtNdWgzalNKZU9JbkJQWXZMUTNKMXM5MEl4X3U?oc=5",
-      "pubDate": "2026-12-07T02:49:42.000Z",
-      "source": "아주경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 5조8000억 팔아치운 개미들…26% 폭락한 종목은 오히려 담았다 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQbXFQcVNzaFpCZmpvUWtUSk5BRHh4SXM4MlNicHQ1bWRaSkdWMjhJSUVxc2tlbkxHRWxoQjZJNGVYakpObHpTUnN0MDYxU29PU3ZnRUxFTEJqOTBRT3hhb0lMN09PUFpDcENvNA?oc=5",
-      "pubDate": "2026-12-07T02:40:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "1월 우선주 중심 자사주 매입 발표 기대에...삼성전자 팔고 우선주 담은 초고수 [주식 초고수는 지금] - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zTUVTZl9xTGNPYUh4RmtXRVFnN0RQYUpfS1Q1OWRLSWdCQUpYV3dKV2ZYT1FsZUttNm9XbTJYdkFMaWxINVlYaTJKUzMyYm05WUE?oc=5",
-      "pubDate": "2026-12-07T02:34:43.000Z",
-      "source": "매일경제",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 손자회사 솔리다임, 美 뉴욕 공장 건설 계획 철회 - 디일렉",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMk9veDI0NG1LVnF6SmFTUVlwWXNEQ0tsel9kaXU5R1hlQ2x1XzZYRnBna3dRcThmeTBHRlVuTHN5am5VYWVqek5MWmxyOW9tb3E4N2I1M1VZaXdjeUFnVTk2LVktdw?oc=5",
-      "pubDate": "2026-12-07T02:27:58.000Z",
-      "source": "디일렉",
-      "kind": "news"
-    },
-    {
-      "title": "코스피, 상승 출발 뒤 1%대 하락…삼성전자·SK하이닉스 약세 [fn오전시황] - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RzZjSjEzamZOSWpvQ2EzdnJDamdrRm00TURWS0JlcUdoMzQ2emlTbi10em9DcXd3VVZ0bVJTVUU3cnUzbE9YbXozVGJWRVM2M1BXTGpybDhtUQ?oc=5",
-      "pubDate": "2026-12-07T02:25:49.000Z",
-      "source": "파이낸셜뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "전남광주 반도체산업실장에 주은기 전 삼성전자 부사장 - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91U254RU9QU1B6elZPb3otMjNsR3FoVFlMekxpZ3Z0NEJoZ0FVTFd0ZUlnMzFvZFZTeEFpR3pmQVdvcGIwbm5VcFFxRERHNXM4dlNZcXhB?oc=5",
-      "pubDate": "2026-12-07T02:24:13.000Z",
-      "source": "헤럴드경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 성과급 합의 뒤집기 나선 전삼노…초기업노조와 교섭권 공방 - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNV90cTRFNl9JNzlNcDdwaC1TTzBSNTA5ZjBTOGRYXy1LM3UtcXdPbk9ySE1oemFoNF9jd3p1Q3RhdG5lOEt5V2ZNQTFQS0ZCbzlLUU43Y2JOemJFV3JmYmpXRWdsMUpL?oc=5",
-      "pubDate": "2026-12-07T02:22:49.000Z",
-      "source": "녹색경제신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 뉴욕 낸드공장 무산, 미중 규제 '발목' - 세이프머니",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQmVsZnQ1b2prajhsbnFmMlN5c1BwQ2V4Y3M1eTVpelVCZmZMMWRkZzJZcFp2NDV3YkxOYTFjTDloQUstRUlVRzNBSTdNOEVvUTUzaTRKSkdndkYtNmdVOU5zZjFLek1ybm1wZG9n?oc=5",
-      "pubDate": "2026-12-07T02:12:32.000Z",
-      "source": "세이프머니",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KeHc3ZXJFMW9ieW4tVkVmUlBlYm5iZUh2TDBpTFd6TnhJQVZxNVoyQnpLU0VkSXVtTEZ3LVVxamN2bVhqMnFxZFVnLTdnMFBDcnZwRUJLcWE5QktUeU9uYm9JY3Rpb1RCMEZfMlhUWUw?oc=5",
-      "pubDate": "2026-12-07T02:10:55.000Z",
-      "source": "연합인포맥스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 일본 조직 격상…소재 협력·현지 밀착 강화 - 씬짜오베트남",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JRmk3QnlmRm8tR0c1akRTdF9VQkllM1VxbDJOcE1ocWVwTWJqSlg1Y0M4MW5haXJXdnNOQ2F3Ry1uQW5QbXZ6WA?oc=5",
-      "pubDate": "2026-12-07T02:10:16.000Z",
-      "source": "씬짜오베트남",
-      "kind": "news"
-    },
-    {
-      "title": "거래소, 삼성전자에 美 데이터센터 냉각업체 인수 관련 조회공시 요구 - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbk5kVW5URndPODQ1X3JGN1VUQkFLckloRjdlNkktaVlSeXdmdWdOMTk2S3N0dE5QZU9FZDltZFNrOXdqZHR0OGdrbw?oc=5",
-      "pubDate": "2026-12-07T02:08:52.000Z",
-      "source": "아이뉴스24",
-      "kind": "news"
-    },
-    {
-      "title": "이재용 삼성전자 회장, WIC 세계 혁신공헌자 100인 선정…한국 유일 - 경북매일",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KQ2ZQcFpTU01ZYnhUd0JSZDZpcXFHZDdPSndRcmc4UFgwNWxmRTJLSkZHc0RJdkZHaUdhdkJ5bWdFX2RMc1N2a2RLNm5LVl9rN0hGTWxlYXJ5UQ?oc=5",
-      "pubDate": "2026-12-07T02:03:00.000Z",
-      "source": "경북매일",
-      "kind": "news"
-    },
-    {
-      "title": "예적금 깬 韓 부자들, 주식·ETF로 대규모 '머니무브' - 경제타임스",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yNmNBejFCUGJVYUNmSmFiOHFORXdpb1VZRGdvMXpCU1ZEN3FBWU4zcEtjUGtNNWh0cmdaYm1MVnBrNnJRYXpWWUtsbXhrdVo5aHpz?oc=5",
-      "pubDate": "2026-12-07T02:01:00.000Z",
-      "source": "경제타임스",
-      "kind": "news"
-    },
-    {
-      "title": "[단독] 삼성전자 전삼노 대의원들이 사퇴하며 지목한 인물은? [전문] - 데일리브리프",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WeG1zREpSc21aZF9fc1ZPSGdqOV9WYnlsLU5hVHdMRldRMUw2QkR0TnhUSTZ3Ql8zUFU0dnVsanhpVHpFN1N0c3cwQnU5NmVmUVotb0pTUGNjeDlwQ0VKWU8wbVZRbXZhUXBaMkVR?oc=5",
-      "pubDate": "2026-12-07T01:59:19.000Z",
-      "source": "데일리브리프",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI 메모리 생산에 집중…2027년까지 24GB 스마트폰 RAM 생산 중단 - 케이벤치",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JZVU2eGpOMC1RSHZOVFFWTDFuZlowX1o4WXV6TDBRWHdTaGg3ZnhBeHpMWnJHZVItTjVJLUpnb2ZnN3pYSnNpbA?oc=5",
-      "pubDate": "2026-12-07T01:55:45.000Z",
-      "source": "케이벤치",
-      "kind": "news"
-    },
-    {
-      "title": "“삼성전자 30만원 간다”…다올證 “DC 냉각 업체 인수 기대” [오늘, 이 종목] - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1weTk5Q3ZybUhaXzRCTTNpbnhBd0lyckNqWnpJSGtnUVdNa24td2FrZlF3NWJYRy05Zl9SUzZjNHBkcG1VdWw1djJJMFlEU1FJM3ZuOXRn?oc=5",
-      "pubDate": "2026-12-07T01:47:48.000Z",
-      "source": "매일경제",
-      "kind": "news"
-    },
-    {
-      "title": "[단독] 삼성전자, 옥외 LED 사업 접는다…프리미엄 사이니지에 집중 - 블로터",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MTmxKTFJBYTM0dm83VmJCTG4tYVM2c290YlBFOTY4LWQ4VTBuaVpkVFRyTklhc1N5b3NfcXdpYzdCN05CbzVxUUlDMENhMkgxNjQ3TjhhTWNiSWpMNUk0eDlCOXFrc21C0gFsQVVfeXFMT3ZGU2Q0bGJSVXB5QWFwWlNZMWxkRHk4MVIzWUVybElNMVhMU0F6ODBURWh6ck5WX2NqUy1XcjRjcXpEUVdqV0FzcTBNMXRGaGQ1R3Ryb0dYVmRWWjZVMHlXa1l3N0owT1M0X0VI?oc=5",
-      "pubDate": "2026-12-07T01:46:41.000Z",
-      "source": "블로터",
-      "kind": "news"
-    },
-    {
-      "title": "다올투자 \"삼성전자 모덱서스 인수 추진 시너지 날 것, 가격은 높은 수준\" - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ja0lxZEpDTndEd2lhRmlUaFdtbEZmaHNCWVl5NFF3V3BvcnNqYXVPUFdtal9rQXI4MFVLaHdFTXZ1Rl9rWHV4blBmVEdxQk1rRFdOT19SRkVIQll3eWhPRUFBdTIzakl0RUhxelNiWHE4cGs?oc=5",
-      "pubDate": "2026-12-07T01:42:55.000Z",
-      "source": "비즈니스포스트",
-      "kind": "news"
-    },
-    {
-      "title": "웨스트 라파예트 시, SK하이닉스 부지 소송 2건 영구 기각…법률비 1억 7762만 원 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQk83VEVmTUlEUG9KQ25FOGtvcnhkWG9TTHhLcHVDZVBFY09GU19EcVI1dmRxeHB3YTV1Q1FlTDNnV0RGNnZWSWNoMnZlMzVkbDNwemhyd3JMXzhEd25QRWllX0lkUWxUQVRnMldldmctd1RQTWtUd3Z6WENkSEJBMkdR?oc=5",
-      "pubDate": "2026-12-07T01:41:38.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "'호남 반도체 지원 총괄'에 주은기 삼성전자 고문 임명 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wVzB4cUJ1OUp1SU1oNEliSlFUWWcwd0Frb00xeUxYUk91ZjlZZ0hidy0zd0hGcHRVekRDejQxR1g0ZzViZ2JITmFqUy14NlRsUDNtcDVWMFlJNjBRMUx2adIBeEFVX3lxTE1PMnRpb2tsQ09XdC12UFl0dW5nYmFEV0JHT3ZGNE1VczJNT3FQNXEzUDhYUG1lZ3lJbkFnWEZTUVRCYWYtdUI5WWRqaEYxV0V3WVRrblNmUDRHT25zblVzVTVQdGxsRGhuWjc1NmptdDNrSjRhMjdiWg?oc=5",
-      "pubDate": "2026-12-07T01:36:45.000Z",
-      "source": "뉴시스",
-      "kind": "news"
-    },
-    {
-      "title": "미국 주식 '23시간' 개장...한국 투자자 영향은? [자막뉴스] - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUR0ZKRlRvYVNDVlB2dHY0OWZyb3lQSU9TMk02ZFAxZlgwZV9YSmNfZDR6YVNoT1Y3QzNVcWFqT1BsWXBoSmZGakRrUGVvN1pLeUpiLXJ3VGdldEVCaGc?oc=5",
-      "pubDate": "2026-12-07T01:32:00.000Z",
-      "source": "YTN",
-      "kind": "news"
-    },
-    {
-      "title": "낮에도 '정규거래소'서 미국 주식…서학개미 주간거래 판 바뀐다 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85YzU1czV1Q0NjRnpmTkxHNXY4NDE2eVdodjhvREpYU3N5cG8wX2JzNnZpbGRXNVZ4OWk4a3FLaWQ0dVl0dllzWEpSQ2E1R1N4NFRuT1FocjVHY2ZuR3pJaDZHRXpzbHJS0gFuQVVfeXFMTWEyOTlOaVptMFR1V0lFaUdMUUVzLWpJQ0xadnI2YmpYYjVTOXdMSDRvWTlVRVJPVEw0NzN4dkY5dUxINUtTT1EwTHdqaXpmWV9hRFN4VExvcWp2aG5oQlBWenhlN0QzLVE4QmpwWXc?oc=5",
-      "pubDate": "2026-12-07T01:28:41.000Z",
-      "source": "머니투데이",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, 이틀째 약세…美 AI주 불확실성 여파 - 블루밍비트",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5d0VJS1YxeVV3amVIc3BRMVhrTmN3eGRRQThrUzFicWFGVVcwOHF3Z0haVXhfSVhtV2JmUng4UkI0eldlTkdTQ2NMVEVtYkVj?oc=5",
-      "pubDate": "2026-12-07T01:25:06.000Z",
-      "source": "블루밍비트",
-      "kind": "news"
-    },
-    {
-      "title": "마이크론 목표주가 격차 확대는 '경고장' 평가 나와, 삼성전자 SK하이닉스에 불안 키워 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WSVl4cm1wSVBiUHlZOUxVOXFobFQzRFUtTnNKMk44T0xsZWNCLU9oM2JwU0NCLVNkdlRpRm9ObllUVDQxSlBoWUNkeXNrV1ozYWFCR2RUUzlPQS10UmRRNFlNSXZfWEJmaGRtQ1Q0aUI5X28?oc=5",
-      "pubDate": "2026-12-07T01:24:11.000Z",
-      "source": "비즈니스포스트",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 4나노 광엔진 공개…TSMC와 양산 격차 1년여 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSUpTUVBSVmFLUVF2UE56VGhMNVlxVV9VRVh1ek5oWGpyaUwtUW1HeEN3aXBDMTlRby1ZaWo3VVZEZjVFMnIzVEJ2UTZ4U2xBU2ExdTRkM3VyNmZIamZRRzM2MnhaMGM?oc=5",
-      "pubDate": "2026-12-07T01:21:46.000Z",
-      "source": "자본시장뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 임단협 ‘폭풍전야’···DX직원들 ‘반도체 성과급 지급정지’ 소송 임박 - 시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eXByLW4yZFp3eENKcnR5RkhKaFdBczRraHZtR0V2aFZ5YXgwSW5WczRybHZlN1VocmZYOEdEZ2p1dkNQYktraDhNMC1ONFJCeGh5cm1QR2pyTjNXOVVBSVlJZ2hSOHEwSW84M3JnNmZUUdIBdkFVX3lxTE9IbzlQSFRsU3NScnlGWndIOUpGU0U2RlFsN29oNjRiMFkxVDYtZkRZRThkMFJLQTI5ZVBzUTJ5clJxSXJ3Z0k2TUZZd1FUODNXdC1tbjBLOXV2b0MwNTVNX0tOTHduaGVXRi0tU0c5dXQ4YTZoZVE?oc=5",
-      "pubDate": "2026-12-07T01:18:22.000Z",
-      "source": "시사저널e",
-      "kind": "news"
-    },
-    {
-      "title": "KB금융, '2026 한국 부자 보고서' 발간…한국 부자 54만 5000명 돌파 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZVTd3YlROcUZ6TmJBSUFKLU93Sjc0NjQwS2duR3FZZzJVV1RvZjV4MkZNelN3cUxaV2NJTHRyUWJkT2NkSkNYYUdrckxjUGZxaUF6dkxTTzhpbGdlR1hVYjBQdHpWek1SeWJV?oc=5",
-      "pubDate": "2026-12-07T01:08:37.000Z",
-      "source": "일간투데이",
-      "kind": "news"
-    },
-    {
-      "title": "코스피, 외국인 매도에 5200선 붕괴…삼성전자·SK하이닉스 동반 약세 - 산경투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBybzFBQTd0S3Z1SFh3RDJwNThfZmhPNHRoRERSelNCcmhlNjIxa3RVanIwaUxzNmpBcnMtN2FFNUtMX0xvYTNYWW9NNkFBc0pPV3kwREx0Nl9PeWxWbzcySktveTRXbE5yNzNwNWVlN3XSAXRBVV95cUxNcmw0YmtYUW9DaHZKOU9mdVo4SkJQeVdvQnllU3Q2VjlzZDdiS3hYM3VHQktGU2NLb1VxS1ZqcE5VLVZjNVJWRmkxamM5blFSem4zNDQ5OHBTLVBnOGc3VnVoVVlkTGhrdzlxX3lQaDU2Yzl4eg?oc=5",
-      "pubDate": "2026-12-07T01:04:01.000Z",
-      "source": "산경투데이",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 삼성전자·SK하이닉스, AI 투자심리 위축에 동반 약세 - 센머니",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbGN2cDNyaUJvR1c2SGhxVldONWwzcHRPakZyb0FGOVBZbGxiUFQ4QVNqal9BczQwUDJEaTVsV0lwSUZaZXpkanpjX0Iza2RTOEFFeTFsZ2NHd3dBSDhSTjBjdzc2bUdsX1FJeQ?oc=5",
-      "pubDate": "2026-12-07T01:02:16.000Z",
-      "source": "센머니",
-      "kind": "news"
-    },
-    {
-      "title": "요동치는 K-증시, 바닥 탈출 신호는 언제? [오인경의 그·말·이] - 뉴스웰",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zZ25NeldibG5obFVsNkpWallpTVVpTmQzLURtd3A2MFBfMzJQVmxvY1dCdjhnMFBnTW5OTzRZTFlnUjNTbUxoZWpicFBqaVNJdTFRejVEcTJQQzhEVFNGeFpJRkFySVV2bVpGLQ?oc=5",
-      "pubDate": "2026-12-07T00:59:55.000Z",
-      "source": "뉴스웰",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세' - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5",
-      "pubDate": "2026-12-07T00:59:34.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5",
-      "pubDate": "2026-12-07T00:56:07.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "코스피, 5% 급락 하루 만에 반등…삼성전자·SK하이닉스 강세 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByZjhhQUdQcmhqMFFrd3h4aWNieVlpUVRxUl9sLVloWDNFaE0zV2hMZW9wUTJjSVlKRHNmZXdEWTRGUjNzZEVBZlFldV9DS1VJS3BWWFpUM2dyd1hPd0RZYmNwMkR4SUZF?oc=5",
-      "pubDate": "2026-12-07T00:54:34.000Z",
-      "source": "www.ebn.co.kr",
-      "kind": "news"
-    },
-    {
-      "title": "삼성·SK하이닉스 HBM 완판 행진 속 '전력 99% 절감' 칩의 도전…AI 반도체 판도 바뀌나 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamJUdy1rTHBYRVMxTXJQR2FidDZ6bmFFMDhOS09VeDBxd0lOeDFqbWZRS2Mwam1KUjlqdmdWUkxla1dDeXU2TndNUGJ5QTREOXVLRnpuMFNldHdvQXEwQ3gyemZlazVOV3haTTBVUUptY1dXN0c2a0VkazFkRzdqX09B?oc=5",
-      "pubDate": "2026-12-07T00:40:07.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "[삼성전자 소각의 셈법]㊤ 소각할수록 커지는 오너 측 지분…보험사는 '1주 차이' 줄타기 - 블로터",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SeHJ1Q1JTWW5VWnZyRWZaZjJrV1ZnNFcwcmpaTm43UXJFSFp0djlTS1N5SnRoY2I0YWYyUWs1dWJ4dl9MX1pvNmlsd2FhYWtHSjltT242cTBRd3l3WHYzb1h0Snh1bG940gFsQVVfeXFMT1ZFZXRvNkxoUjNrVFZ3T1h6bkFTeF9qOTE1WEplU3RxaG5YYXNVNFI2MjQzVFRWVTZvbzAyUVIwemlJb09BSDVBM3hIOVg1RUxEY2ZCei1HTzUtSzBwV0l0VE56bXJNelBiVjB1?oc=5",
-      "pubDate": "2026-12-07T00:38:56.000Z",
-      "source": "블로터",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 일본 조직 격상…차세대 메모리 기술 선점 - 스페셜경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Rc1JMUE1BWXVMOHZWeXRQcmVyQ2VLVUxSdzBkYlZ5T0pwWE1qVWtDa21VbXBHRTl4RnRaX1hQdXBnUHNlYzFxWm9xeTZLQTB3amlEUEJ5c2pYQ1NUYXF0MnVySjFJNkJwNnYycw?oc=5",
-      "pubDate": "2026-12-07T00:36:25.000Z",
-      "source": "스페셜경제",
-      "kind": "news"
-    },
-    {
-      "title": "코스피, 소폭 상승에도 美 AI 급락에 경계감 … 삼성전자·SK하이닉스는 '뒷걸음' - 뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kb3EtbEdqeDhzay1VRHRPRDZ1WU5qa0ZkSXVVZE1HTWRKVHJzX2pEVVBrX0prZFlEY3dRY1dQWEtXeU1tY1dJYV9YMUlmM09MOXNJSEU5UHIwLVVsbEo3UVBjZWo5Smt1N25QVktpWXBCNXloSHZVZThCc9IBgAFBVV95cUxQMlZiaU0wM1k1VkI1YUZDY2kzQVFLZ2J6czVBRExFdkp2QWRmeEotRzhhcHBjMjBzWlI4aHNJMHJyRmpYOVpBYjBDQ19UY2ppdDQ1VmhWY1l6NThWRHp5dGNrcThDZ29WdVdDZHlTb1hCVEZ1VnkyS25BbkRSU0tsLQ?oc=5",
-      "pubDate": "2026-12-07T00:31:00.000Z",
-      "source": "뉴데일리 경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 현금 20조 '빅딜' 임박했나…일제히 들썩인 종목들 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WOVBMR3RUNUQwdmlHQWl0NEtfck9yZzBkMXg0RExQLXp0X0hJRHYxbXQ4Um02c0VCNmc0aVZ2cGxmakRWX0Nza3RjYy13ekE3MEZ3MHBucHQ3QQ?oc=5",
-      "pubDate": "2026-12-07T00:21:19.000Z",
-      "source": "한국경제",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 삼전·닉스, 2%대 강세 출발 후 상승 폭 조절 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05a0VLSk1IejNITFdMdlFyVjlFenVVMTJZNUJ5ZTVhc1dxdTFCc0tHWGZnTzIzWmlXNVUyelJ1R0NtZjdaRktMYW1PeUs0eDQ2Q1NzS0tnNDJnNVnSAWBBVV95cUxPckQ0SDhVSUh3S0tKRWxON2EyOU5pdHh4dFJwZXktbTF4a2trUHh1UW9sRm5EaVJRaVZ4N1ozSEp2M3BkdFRNZk9ieFlteGZsa1B3WTdOVnJYc2MyZnNHbng?oc=5",
-      "pubDate": "2026-12-07T00:18:25.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "[모닝 리포트] 삼성전자, 모덱서스 인수설…:주주환원 재원 영향 미미\" - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HX2xuV0FWTXJ1dnk4NlltbnAyZS1ralRoSlJ5Q3hGUE8tQTlOVUYzNmZaOWRDdVhmZXByNEVveE1ndGg2X2d0RWtqb29qaWxPYzdTZEV1eTZhTmtS?oc=5",
-      "pubDate": "2026-12-07T00:13:00.000Z",
-      "source": "뉴스핌",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 AI 냉각사업 확대…다올증권 \"인수가격 부담, 방향은 긍정적\" - 비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WYmI2V0o2U1BaTnJpQVZGcDdzSGV2RUJXS2czTjBmY24yZWFTUlhCUUtuZHdHd19ONnBTdUZEYTNSNzdoTTFjcjdIYWdOOGU3ekFvTkVhb1F0bHhfMVFiZFFLMF9MOHV3WHc?oc=5",
-      "pubDate": "2026-12-07T00:03:03.000Z",
-      "source": "비즈워치",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, AI 데이터센터 냉각 사업 확장…성장 동력 확보 기대 - 프라임경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYWdZTFpjcnp2aFBhMV9yRERyelNaSm1nSVY1N0ZHWFlwdTJDUjFpTUtUV3NNekVfVUxqcVF3eVlKNUFteURISE9ud2dBanJ6RmJqZERWeUNqV0pXZl96aVRaajFsWF9VdGRfUA?oc=5",
-      "pubDate": "2026-12-06T23:49:23.000Z",
-      "source": "프라임경제",
-      "kind": "news"
-    },
-    {
-      "title": "美 증시 하루 23시간 거래 시대 열렸다… 서학개미 반기는데 월가는 시큰둥 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3VuWl92aU02M1VCSjdtUlJMNGtkRi14Sm9SMjM0NjEzdnltRmpZT2lsa3hXeG9Mb2lhbzM2VGFiZk5reHNVeW9KU3B5SEs5R0R4bC1QSHhkY19FVGNWOUJ0WEZoWFhmaVY0b2I3b0xyeTlyenpiU1dKV205bWtINXRpZGNzSlZrSURJNUg2ZDhJdDB4U2I5bVJscXBiUQ?oc=5",
-      "pubDate": "2026-12-06T23:47:00.000Z",
-      "source": "조선일보",
-      "kind": "news"
-    },
-    {
-      "title": "엔비디아·SK하이닉스·스페이스X·알파벳…모틀리풀이 주목한 2027년 AI 기업 4곳 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aN21iN0c2eV9acnhySnlfNUE5RG5NZV9DMThaOGdMbTNYLUtOSTJCZWpNRzR2OU51RUFiaXJ5TjRKMU1uMWZCSTU5NXJCdnB5UmRIVHp0cUJHQWRNLVNjWXdvR2Rrdw?oc=5",
-      "pubDate": "2026-12-06T23:40:47.000Z",
-      "source": "제민일보",
-      "kind": "news"
-    },
-    {
-      "title": "뉴욕증시 7일부터 하루 23시간 거래, 한국시간 오전 10~11시만 휴장 - 와우넷 오늘장전략 - 한국경제TV",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnMzJwZy1yTDA2REpSYllJR0Q5UWlsWF9WaWc5YzV5LW5CclVfTlNWSWktTHJhYjdtLVN1NEhLYTEzVlhxaUpsV2lzS3VBZUFlQy13Q2pJaE13T1BaY3FBeGhBUXd6QXZqbDQ3X0xZOGhaS3ZUZDFv?oc=5",
-      "pubDate": "2026-12-06T23:39:00.000Z",
-      "source": "한국경제TV",
-      "kind": "news"
-    },
-    {
-      "title": "다올證, 삼성전자, 美 냉각업체 인수 소식에…“시너지 효과 기대” - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUUzWVhKSFN1eWFPa3p3X0Q0bElMOTdjc0NjQTBPNUdlTmZRbndRamhORDhmTW1BMHROWnNXYkNUQURsUmRaaXRFMjQ3SkxBSUZ4V01IREVzb0NWUmtIUlgwaFFjSWR2VURaUDcyYnd4RDZQVjZTZHJKa29kUm9xcUlnZm1kWTF20gGcAUFVX3lxTE04OVQ1VEdwbEItRmlSdlZ1THM0N0F0Yktyc2tPeWRpRHVFREo0a0FTUmk5OHJ4aV9COHlmUVM3TW9vajk5TjZ2WVlmZ09KZ3A4TXBuTjN5aE1vQzJwbDNRNXZpYTliOWdpQkVTc005OFBVYUxKNGtTaWVMNTN1cVZaUGg0dmc0eHlsNFplWHR3ZVZycG5MejJ2cU5NXw?oc=5",
-      "pubDate": "2026-12-06T23:37:00.000Z",
-      "source": "Chosunbiz",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 전장 사업 '체급 확대' 가속…하만, 유럽 공급망 관리 전문가 영입 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03eVU5WG1yQm1oNHhSX0N2eloxT1paX1FqeTNEUnBIdG10aWtCRlZIRHFPUHFYQzI3aEdSSkNUcEd1Y2d6Wkt4R0pzSTdQRFljeEs1d2pmcFFrMkwwZkE?oc=5",
-      "pubDate": "2026-12-06T23:33:35.000Z",
-      "source": "더구루",
-      "kind": "news"
-    },
-    {
-      "title": "KB증권 “AI 모델 간 점유율 경쟁…삼성전자·SK하이닉스, 비중 확대 기회” - 팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IUUpEVi1wTG43MVduVVJ5MTRDcGpPUEV1SnBvR3FqaUJPaFJrWTBQVFlZZFBLSDhBQVhZbHl4R3F2SldUazkzSC00ZTlTUmszZjJhZkkyd1JCOURsVmEza18zbDFjbTRUQzljZ3pQQdIBckFVX3lxTE9zR01uTF83QnpOQzZPZG5mNnZxT1pHWk96c2VoMUdlOUZLS0V3anJoNHRHOWtRRE5Vclo4Vkw1ejBadEZCY1RfS2daZjhzSE9EdllZQkNGbnRiYzh4TE1ZN09NWFIxY3ItZmg3M3NwU2l2dw?oc=5",
-      "pubDate": "2026-12-06T23:16:00.000Z",
-      "source": "팝콘뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5",
-      "pubDate": "2026-12-06T22:58:00.000Z",
-      "source": "뉴스핌",
-      "kind": "news"
-    },
-    {
-      "title": "미 증시, 하루 23시간 거래 시대…한국 등 아시아 증시와 연동성 커지나 - 아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QbmdzeGs4Uy0wb0NJNzBPeVlENlB6MjJoeGZFVXBZcTExdGt0bXZfQ1B0TWZ2LVlROUdLOG1OOFdBdEtiQUZlaGxuc3lDMlBmYm9vOWR5YXpXLWw2Mk9pUGVocVFvYmhNaTlxdDlR?oc=5",
-      "pubDate": "2026-12-06T22:53:07.000Z",
-      "source": "아시아투데이",
-      "kind": "news"
-    },
-    {
-      "title": "美 증시, 하루 23시간 거래…한국 낮에도 미국 주식 사고판다 - 알파경제",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DRkNrTFFDdWY3ZGE3RVpjTFJWV2lWZjJsWjhnWTRYR2RFbXlyVVotUVMyRjh0ZUZDWW14TkFVR25Ub2h5R0dTTDUzZkdRM1ZpOTR4cTJ0WE9wRGN2cWlpN1FKcHFaYUZUeW92ZWNR?oc=5",
-      "pubDate": "2026-12-06T22:37:02.000Z",
-      "source": "알파경제",
-      "kind": "news"
-    },
-    {
-      "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks - Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkpZVDN1eTgzMVlRejBfSEJtay1KODYwN2tKd3ZqU1pKemVtM01FR2NIS2ZyRjFtT29jRjNQYlM2ZHZRY0lld1Q1Q1U1Q2c2c0JNMFd2dm9EU1FxbXpjV0g4Y1RhVWJaeEc0NjNNSVFmVzFsQ3ZGMWZHQ3BuYmtWRDdhai1ZY2NhVWpmbXA5LVFyRHc?oc=5",
-      "pubDate": "2026-12-06T22:31:49.000Z",
-      "source": "Beinsure",
-      "kind": "overseas"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 6%대 급락했는데…투자 고수 2만5000명이 가장 많이 담은 종목은 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNzYwaHZrcGlvQ1kyUDBMTGpMMUdxRXV0c1luVXNUb3NnS204RHgzSXBySWt1V2xRa1JOdUQ2VTVIVWtEQzVlamhnVlpWUU54TUdFdGtMcjUzQ0Y5dXpQWUk4a0VnZk4xbXZxWg?oc=5",
-      "pubDate": "2026-12-06T22:10:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "[국장방향예측] 코스피 1.69%↑ SK하이닉스 2.23%↑ - 디지털애셋",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBMUhvWXZRNXpCaHdTVTVwX1lUc3JMY2VLaU80UmRyRGFILUZ3WE9IY3N5bWN4OHVGX3dTaHJGdmNRWXlNQWQ3cTBwalFDRVEtcjNCcmlBRmJRcThIRnlHSGdpb0xiVUQzbkNxX000clE5Zw?oc=5",
-      "pubDate": "2026-12-06T22:05:00.000Z",
-      "source": "디지털애셋",
-      "kind": "news"
-    },
-    {
-      "title": "워런 버핏 투자법으로 한국 주식 200개 걸러봤더니…삼성전자·SK하이닉스 빠진 8종목은? - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93a1MwMGlwSXlUM2liaHB2WXhfcWgtdVdIUDNZeUJCUE9BQVdoUkcxUWE5R2hsXzQyYnlJQzRablFCeDQ4NFFFYkFreGpCQ0xsRGpabHItUFE3X2VvY19jQVVoMnFkVFlrVDdYaQ?oc=5",
-      "pubDate": "2026-12-06T21:50:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "코스피·코스닥 전 거래일(4일) 주요공시는...서울전자통신, 151억원 제3자 배정 유상증자 - 핀포인트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TcFdUSmZ2bVhHbUwxWEczYlBXdUNiSDJWNmJIVklULTg0S1AycUVIRkZzZGF6RHhNMzJDbUlaY21BaFphVGJFMEtmVU41RzN6Z1Y5NmpHTWVkR1BRdnd5bDB3V1pmQmVENUVpVURIUlozWUHSAXdBVV95cUxNbUxEY2MzdmF3WlppZWJBamhkVThRUk9TLXBVSHdxODhvZDE0dzZ1RG55Q29QQUNxQ0RSVFJEdGJoWkFNNU5ocUNOSGZOVlc1NlRvUmNZWC02ZGpYU25XNmtDMUppZkVOSUd5d3NOcU1OWlYtQW1tNA?oc=5",
-      "pubDate": "2026-12-06T21:36:22.000Z",
-      "source": "핀포인트뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 319억 담은 상위 고객…반도체만 6종목 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wM2p1RW5rVnI2WDZ6UlNVM3RocEZkUmZIRlNIc3NkcmtzMkQ0OHlpMVp5dVFQelBBTjh2Y29IRzBRdFVqWnNhTFNCWjJ3Ny1LQW5ORXBNejJabFNnVldZcm1xWm41MVU?oc=5",
-      "pubDate": "2026-12-06T21:30:00.000Z",
-      "source": "자본시장뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "반도체 호황 끝나면 SK하이닉스도 끝일까…이미 확보한 ‘50%’에 쏠리는 눈 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zeURiTWxicEZkNjFGMXRxT0R4b0V1UmNmNnlTX0E4NURjczZlZVhINzREN3pTZS1lWTVkNWNQUFN4OWJPb3pKQ2hTNUEtUlBMOHVqX0NDSm5XZlpUdE1LaW1LOFdxTEYtdTB5WQ?oc=5",
-      "pubDate": "2026-12-06T21:10:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "[초점] 엔비디아 HBM 축소…SK하이닉스 장기계약 확대 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RVldfanZjeEZMYnJjN3BjRGNBYlkwZ0hQbjE5OWNnQk5EcDk0X2tTNEdmSFdiaTgwajQwbHVmdFl1bjZxeWZpcDJ3MlBxVU9KN3Zvajg5QUp6S0JacUE0SEpwRDdzTmM?oc=5",
-      "pubDate": "2026-12-06T21:00:00.000Z",
-      "source": "자본시장뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "\"소부장 협력 중요해진다\"…SK하이닉스, 日 조직 강화 배경은? - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NGw0T0JRcnBDbU1KRk0zbmRvaXo4cjFpTjVqZXlpalVvTG50VjNlYUt6ZnI2ZHFQa2xab1E1b0FtNG02TVhBUU9tVzB5S3JQYXIteXMyQzJuODNYMGJOQdIBeEFVX3lxTE8wYUZpTDk3ckVhajg4RjdzTGlIYk8wZkRaMmxQdHc2OTNnNkNKTXBZTi1oMlNVZUI3bXd1RDdMRUNJcVRiQm5Ib1RwMFZkZzloSGwwN2R6MGo3SFVCNUlqb0h0dmF4QzBBcUZhcEtTaWZWVEFFMV9WZg?oc=5",
-      "pubDate": "2026-12-06T20:00:00.000Z",
-      "source": "뉴시스",
-      "kind": "news"
     }
   ],
   "counts": {
-    "news": 115,
+    "news": 110,
     "dart": 0,
-    "overseas": 5
+    "overseas": 10
   },
   "feeds": [
     {
