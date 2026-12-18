@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:03:25.242Z",
+  "updatedAt": "2026-12-18T11:10:37.364Z",
   "indices": [
     {
       "sym": "SPY",
@@ -127,13 +127,13 @@
         "PWR",
         "HUBB"
       ],
-      "avg": 5.09,
+      "avg": 5.02,
       "members": [
         {
           "sym": "VRT",
           "name": "Vertiv Holdings, LLC",
-          "price": 181.13,
-          "chg": 7.67
+          "price": 190.33,
+          "chg": 5.08
         },
         {
           "sym": "ETN",
@@ -144,20 +144,20 @@
         {
           "sym": "GEV",
           "name": "GE Vernova Inc.",
-          "price": 767.07,
-          "chg": 8.63
+          "price": 805.2,
+          "chg": 4.97
         },
         {
           "sym": "CEG",
           "name": "Constellation Energy Corporatio",
-          "price": 252,
-          "chg": 4.01
+          "price": 268.03,
+          "chg": 6.36
         },
         {
           "sym": "VST",
           "name": "Vistra Corp.",
-          "price": 130.27,
-          "chg": 0.66
+          "price": 135.5,
+          "chg": 4.01
         },
         {
           "sym": "PWR",
@@ -187,7 +187,7 @@
         "ROK",
         "ABB"
       ],
-      "avg": 2.23,
+      "avg": 3.69,
       "members": [
         {
           "sym": "ISRG",
@@ -204,8 +204,8 @@
         {
           "sym": "SYM",
           "name": "Symbotic Inc.",
-          "price": 31.41,
-          "chg": -1.66
+          "price": 32.72,
+          "chg": 4.17
         },
         {
           "sym": "ROK",
@@ -229,7 +229,7 @@
         "ASTS",
         "NOC"
       ],
-      "avg": -0.86,
+      "avg": 3.89,
       "members": [
         {
           "sym": "LMT",
@@ -246,14 +246,14 @@
         {
           "sym": "RKLB",
           "name": "Rocket Lab Corporation",
-          "price": 53.79,
-          "chg": -5.66
+          "price": 56.75,
+          "chg": 5.5
         },
         {
           "sym": "ASTS",
           "name": "AST SpaceMobile, Inc.",
-          "price": 23.02,
-          "chg": 0.17
+          "price": 25.96,
+          "chg": 12.77
         },
         {
           "sym": "NOC",
@@ -277,25 +277,25 @@
         "CRM",
         "ORCL"
       ],
-      "avg": 1.8,
+      "avg": 4.11,
       "members": [
         {
           "sym": "PLTR",
           "name": "Palantir Technologies Inc.",
-          "price": 182.96,
-          "chg": 2.81
+          "price": 194.8,
+          "chg": 6.47
         },
         {
           "sym": "NOW",
           "name": "ServiceNow, Inc.",
-          "price": 75.91,
-          "chg": -1.76
+          "price": 79.14,
+          "chg": 4.26
         },
         {
           "sym": "SNOW",
           "name": "Snowflake Inc.",
-          "price": 280.84,
-          "chg": -0.39
+          "price": 285.05,
+          "chg": 1.5
         },
         {
           "sym": "CRM",
@@ -325,7 +325,7 @@
         "QS",
         "ON"
       ],
-      "avg": 3.5,
+      "avg": 4.5,
       "members": [
         {
           "sym": "TSLA",
@@ -336,8 +336,8 @@
         {
           "sym": "RIVN",
           "name": "Rivian Automotive, Inc.",
-          "price": 11.65,
-          "chg": 0.34
+          "price": 11.82,
+          "chg": 1.46
         },
         {
           "sym": "ALB",
@@ -348,8 +348,8 @@
         {
           "sym": "QS",
           "name": "QuantumScape Corporation",
-          "price": 2.58,
-          "chg": -0.77
+          "price": 2.66,
+          "chg": 3.1
         },
         {
           "sym": "ON",
@@ -373,7 +373,7 @@
         "REGN",
         "AMGN"
       ],
-      "avg": 0.79,
+      "avg": 2.51,
       "members": [
         {
           "sym": "LLY",
@@ -390,8 +390,8 @@
         {
           "sym": "MRNA",
           "name": "Moderna, Inc.",
-          "price": 220.83,
-          "chg": 1.01
+          "price": 242.05,
+          "chg": 9.61
         },
         {
           "sym": "REGN",
@@ -1414,9 +1414,9 @@
         "20261218",
         5145.56982421875,
         5236.43994140625,
-        5125.330078125,
-        5161.68017578125,
-        140816
+        5113.759765625,
+        5150.47998046875,
+        214355
       ]
     ],
     "KOSDAQ": [
@@ -2413,12 +2413,20 @@
         545800
       ],
       [
+        "20261217",
+        741.9099731445312,
+        745.2100219726562,
+        735.239990234375,
+        743.4600219726562,
+        516900
+      ],
+      [
         "20261218",
         747.5599975585938,
         756.8900146484375,
         742.030029296875,
-        750.3499755859375,
-        381126
+        746.9199829101562,
+        489388
       ]
     ]
   },
