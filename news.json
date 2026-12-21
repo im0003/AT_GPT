@@ -1,12 +1,544 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:17:18.026Z",
+  "updatedAt": "2026-12-21T13:12:22.232Z",
   "items": [
     {
-      "title": "삼성전자, 메모리 왕좌 되찾나…D램 이어 HBM도 1위 전망 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adlI4Y1ZWd05yX1hvUXplZXlBRGlFa1o1NERHdF9oRURsVXhYTDVpcHNTTVdsSlRVaUd0Qk9FTkJERWFvZ3N2X2c4WmREeGxTX0ZmOXBLeWpsSnM0?oc=5",
-      "pubDate": "2026-12-21T05:11:00.000Z",
-      "source": "뉴스핌",
+      "title": "Stock Market Today: Tech Stocks Look Poised to Extend Rally — Live Updates - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5",
+      "pubDate": "2026-12-21T13:05:00.000Z",
+      "source": "WSJ",
+      "kind": "overseas"
+    },
+    {
+      "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대…내년에도 확대 지속 - https://www.sisaworld.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOXczY2JrVmtIclpMdXBuWTRmRTI4RkNqRnlOOHRfSjJlMF8xREp2RHJ3aTNlYTB4SG9uUV9ab2M1cENKdjI1eXZaRjM5Q01senVCVktYR2xuamNvZUlqTkI0TWlLUjNjblE?oc=5",
+      "pubDate": "2026-12-21T12:54:54.000Z",
+      "source": "https://www.sisaworld.kr/",
+      "kind": "news"
+    },
+    {
+      "title": "[초점] 미국 상원 반도체법 가결…삼성·SK하이닉스 촉각 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWTVwYkdmb2p3YnlfSFN1QWZsMWtQdllFNE9oNjduWGNRaVVtXzBUT0lsNHZRZGpXY2cydE5WaEUxRDFDeXlMM04wNHVXM1Q1MERrYXI2N2hLbk9zVWNrOU5QczY5QmxP?oc=5",
+      "pubDate": "2026-12-21T12:42:36.000Z",
+      "source": "자본시장뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMTNGckhjVzhPWHJ2VDFIb05VYnZhYUxGT3BhZkdfZnZHUXI0bDhadlNyaC03WHFJVUdoUHZkei1xWGVtQVVWaDR5cEFGa1BnZ2ZsaGNNMjdDdnNMUUZjUzVsblozUERKVDRvQ2puU3ZVdkthREJ4Yk50UXhiMEk3dTlZYnhCOFNrQkdkaEpkc2FUemM2ejR6V0tyRHhFSHRPN3lycWktN19nM0JsaWw0Ql9iMkNOLUkyQzM0cEg0X0Qwb0k1SzVhT0pSc3k2ekhvbExNdjZ2emt2WEVhWnB0VGE0ZlQzUFVKNHpyelg5QVlUMDlqVWtIRFVxN3IxZTZHaG0wT3o5c21lZw?oc=5",
+      "pubDate": "2026-12-21T12:41:02.000Z",
+      "source": "The Motley Fool",
+      "kind": "overseas"
+    },
+    {
+      "title": "Dow futures jump 180 points: 5 things to know before Wall Street opens - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWk5lQzlvZUZDNlJSc2RCZDhCZDBuT0dsX3Q3Wlc4TlE3NDlzY1pLamd1QXlxTnh3QlFEckVnMnN0R2xqMlI1dFZnejdhd1NSZUJsYk00QWdFTUhfWVlOTWhsSW9MLUI4cjkxUmNGeW9ydHMwWnNnSXNDQllxMDluWDQzajJrQW5vZUFheWJkUktXcy1oRUxEUS1mUDhtaTh3emRLVlhCeVlDcDQ2?oc=5",
+      "pubDate": "2026-12-21T12:34:44.000Z",
+      "source": "Invezz",
+      "kind": "overseas"
+    },
+    {
+      "title": "S&P 500 Rallies As AI Tech Stocks Rebound - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdVUzLTg0NEtQbjdSS0FxQ3FOazN6QnpiSWlwQVdsd2FwM0dJX2VMSzNfQ0xabG9OanR4bHA3LWpRM2YwYVFtbk5KTlZOV0VIbjBsLWdiY29mcjN5dDNnQzVRbkcxSjhaZ3hlUU5sSFlEUWVxNy1jN3FjWVFlbk44dWlPRQ?oc=5",
+      "pubDate": "2026-12-21T12:04:00.000Z",
+      "source": "Seeking Alpha",
+      "kind": "overseas"
+    },
+    {
+      "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVaX01DdE1pLU5PY3dhekNPWklYOWoyQVdtX3pNaU13MVVab0FHLTU1bnVITF9FS0lJTWxEeEZ6UXA0ZW03OXQ3NE1KQWpGNGVUNGVFMzl1RDY3VW5tU3BWa2J0R3JTMWxsOFJKV1VHZGMtdTkxbURadVR1QjJMcTh6ZmFhd2psZ3p3ODU4T210c05ya2xVNWlORU1nSVRNMUE?oc=5",
+      "pubDate": "2026-12-21T11:26:01.000Z",
+      "source": "Yahoo Finance",
+      "kind": "overseas"
+    },
+    {
+      "title": "Why Nvidia Stock Is Rising After Senate Passes Chip Export Curbs - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+      "pubDate": "2026-12-21T11:22:00.000Z",
+      "source": "Barron's",
+      "kind": "overseas"
+    },
+    {
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rd2xLSk5qeE9rc0V1bV9Pdl9aMkJGd3dVNGtNM1RseWFYTkpPd2VVU0RuQ09uNXlJTVZrcTk0MW8xZWxTTGdsSmJJM2Z5Zkc1S3FnWHpMT1E4azNNeVJIVkZMbWJ3WHh0SmFKM1p0UDdWNFh6T3VxSHZR0gF_QVVfeXFMTkI5RVJSMkpuTXI0cTU5M095QzJhSmJtYUF3MHRqdzczMDlhZmJsR0hYeTllX1JOTEtSbDdyNDRjTWlFbTZyVi15eGk2WUVuUmJVSzQ1UHRoN01HTWU5R08wdGYzVE4wMjBfeXhZZksyME5xQ1hFNF9hRl9rQl9Saw?oc=5",
+      "pubDate": "2026-12-21T11:10:02.000Z",
+      "source": "CNBC",
+      "kind": "overseas"
+    },
+    {
+      "title": "SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어 - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5za3lmcmIwMm4wM0lpc01ZWWM1YXJacG1Fd0hfWjQ2S3I3SEpPS2g1R2Nqd0E2dnotemF1LUNJbFJjWG9mNGx1UXJPbS1KMlp2YWJSVmdhcFY?oc=5",
+      "pubDate": "2026-12-21T11:08:34.000Z",
+      "source": "세계일보",
+      "kind": "news"
+    },
+    {
+      "title": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+      "pubDate": "2026-12-21T10:58:30.000Z",
+      "source": "Reuters",
+      "kind": "overseas"
+    },
+    {
+      "title": "HBM4 세대교체가 판도 바꾼다…삼성전자 내년 40% 점유율 ’1위 전망’ By FinancialPost - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wOGc5WVB1UW5mS3hMcmRvb3o3S3ZPbXU5UzlOVEV6bkRxeGt1MEo1aHhETllpNW13QTJ3c29JRWF3RUJnSl94OTRWRmdyR3IyNFlfTU9HV0FMd3lYMXpsaWNLZWIwQUh4SU5XY2JRcGk?oc=5",
+      "pubDate": "2026-12-21T10:29:00.000Z",
+      "source": "Investing.com 한국어",
+      "kind": "news"
+    },
+    {
+      "title": "신성이엔지, 삼성전자 평택 P5 관련 올해 누적 700억 수주 - FETV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45WFRSbXY1eGs0b0d6WW5BLUNJNmQ5WlZoTXZWM2hpOVF4dGV0bG9hVmhlaDJnaktFQWMxbkhuUjZ5OTJVbjFSMXh3OFFmYmhXbG5JOFpPTmpoSUhqbWlnS0lyRHV0c2I2?oc=5",
+      "pubDate": "2026-12-21T09:59:05.000Z",
+      "source": "FETV",
+      "kind": "news"
+    },
+    {
+      "title": "해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어 - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ09IU3J2ckJPdExVU1E3QVNkTmx6d0VIMWVtSnlXaFYyNE5OZkdLN2NkdEkwTDRJSTRvaHVxUkVwYW9JNG9hSlJzVGpmd296RTVaRDRBdjJiTjlyRjJzM2w0Ukp3S00?oc=5",
+      "pubDate": "2026-12-21T09:54:00.000Z",
+      "source": "한겨레",
+      "kind": "news"
+    },
+    {
+      "title": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5",
+      "pubDate": "2026-12-21T09:33:01.000Z",
+      "source": "The Motley Fool",
+      "kind": "overseas"
+    },
+    {
+      "title": "\"TV 새 시대 연다”…삼성전자, ‘차세대 AI TV’ 예고 - 서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQ1J0Zno0aTZMU2QyUndhcERLX2tSbmdfU2dzUk56T050UnlGcC05UXJvYmM1QVRUTC1raXJ5UXpBc2hHcGFMNnVzYkpNSkpmX2lhY1FkT3BlZjFDRllMVEdySzA?oc=5",
+      "pubDate": "2026-12-21T09:19:17.000Z",
+      "source": "서울경제TV",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 국장만큼 코인 선물 거래…차트로 본 99% 추격전 '규제 딜레마' - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13UTBKb3BCSlA3eW1JWjVha3prUHE1eUZ3NXJWWDU3V1hrUUs3NC0xbG5Namk5X3NhUXFWbWFuR1ZhWkl4cXd5ajFWWm1GUjY0NHVQMXg2Y1FkcEhObndLQlFyczh3TzNxQkF3UXpUQjZOVi16?oc=5",
+      "pubDate": "2026-12-21T09:00:00.000Z",
+      "source": "파이낸셜포스트",
+      "kind": "news"
+    },
+    {
+      "title": "25년동안 쉬지않고 샀다…韓, 美주식 1천조원 보유 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PclY4SS1RamhleVhRMnQxX2pFZGhVUHlDYXZNUHo2MlBxbEJoTFNmanNvT2ltQ2tRdEE0NkVyUG5FU0Z0eFlDQ1RJdG9PbzhDWmc?oc=5",
+      "pubDate": "2026-12-21T08:43:59.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "[시큐아이 매출해부]㊦ 삼성전자 보안 투자와 맞물린 성장 공식 - 블로터",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZMUgzaDRCeGptQlhmTXdTQTIwTzVPQ0dvWXdGaWZncUtJOFRTUkgwcDczdEJiUXdPQzJyUm1jVXgxUTJ1eEJXT0pPenRieFozLWpVdzdkWFIzLXdlb1pzeW5TSzU3Q2o30gFsQVVfeXFMTnlkTmtYandCLXF4QW5hNVpvNi03TGFDa084Q0oxZnc2Q1ZVSEJsMHlJNmZRZmo0VUZUYlZzcmdYYlhCSnRJZzU5MEhTRkRQSUZoRUxDWFAwa0VMRXpsZlZnT1BuV1FUS3FfY3JJ?oc=5",
+      "pubDate": "2026-12-21T08:40:37.000Z",
+      "source": "블로터",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 해외 무기한 선물 거래액 98조원…국내 현물시장 육박 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SU0RmTEtJbDhjSEUzeUNQWEptTzJfZGtvZlJidnhTbkZPd1dUeFM5MnB2ZjVMaFlHNkY0SU1GdWstTms0SXQxVHd0YVNTbXpObVJGaVdhMURFMWJRNmlELTRVNnlTME5rbkEwSlJhVWPSAXRBVV95cUxOZk9uc0gwS1VUdkRabXNmcDJ0M0J2TDdSR1QyQlZrdUtsdnlVWGloS2NHdzR4MGppRzFncTRpSXY3QWF1djN0R0loY3VxSDh5VVM5Y0VGa3NFa0pubmZxQzFINmYyT29xNXpYR1NQbHU5VTVXSw?oc=5",
+      "pubDate": "2026-12-21T08:31:29.000Z",
+      "source": "산경투데이",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 원 - KBC광주방송",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeTl0UmdrcnNfRnYyMmJYQ2lKN0FrbUJETElwX2RUcHJpUjhldzhybERfZWhTYVdhTDhiRGk3dFhpQlEybVNhcUFpaVJXb2RDeUtGWS1selpEMlZKeG90Sg?oc=5",
+      "pubDate": "2026-12-21T08:30:43.000Z",
+      "source": "KBC광주방송",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZmb1pHNlR6X1B5c1RRRHl6eUNHNjNfRW1aSWdnZE9yRW05anNaMjlRNjYxVm42M19hNzdZeHhya3B3MkZYdlNlLTFzRUpvNGFjaE1Hem9TQWVTZ2hOeWthUUxPbWpRV0VBUlZiTS15cWtWUXd1MTlySFU2Z1pqMTJn0gGWAUFVX3lxTFAxZkR6cFJ1dDVZeTNtYS1TZm83X2lOakZINzV2djRaTnloTV9EUEdEN3JqdHppaHR1c19xYXZNVkF6UjdBN3hLeW9wa3M3VC1XQmd0NnpiekdTMTZkcTY1cHBIdTZtcFpIa0NaSUZjZEpxRHFGY2pYZWpWZkkyR1JNWnhtWWFtRV9ENFc2dE8xRlpxdGdkQQ?oc=5",
+      "pubDate": "2026-12-21T08:24:00.000Z",
+      "source": "Chosunbiz",
+      "kind": "news"
+    },
+    {
+      "title": "[ESGX 이슈 5] 정부·SK하이닉스, 탄소제거 산업 육성…미래 실적 선구매 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84aHZfNHhXRXQ2SlI0N0tJZWswSjN1MWtTNndxQlVuNVpTRWJBZ3FvLXBMNlBhVmp4NFlZQnE5ZzFONUQ5V0dubFNCck1iWEVzZFlUcg?oc=5",
+      "pubDate": "2026-12-21T08:22:00.000Z",
+      "source": "이투데이",
+      "kind": "news"
+    },
+    {
+      "title": "설비투자·주주환원에도 현금 체력 견조...SK하이닉스, 재무안정성 유지 - 월요신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84cmJhVkxWYldGcFRLcXlSNm1yUkh6R192eEtoSlExSDk5X01Ja1JtcTRoRDczdTNxWC1LZDYydm5HMG4ydHVXS1RFeW5GZFl1U0hnem9FaGpPLVppYjRobVhqTUtERUVpUkE?oc=5",
+      "pubDate": "2026-12-21T08:19:35.000Z",
+      "source": "월요신문",
+      "kind": "news"
+    },
+    {
+      "title": "[영상]삼성전자, '더 퍼스트 룩 2027' 티저 영상 선보여 - 비즈니스플러스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EY0RPVlkwMlZnbXJwTERLM2diRHdYeEZxR0Q1Nmh4UkU3RmFySWdrSjRFOVV3czZqNzBSSkVGbHhOTTdmNV9LSW1CWkhoclNBUzY0YnNjNm44WC1hMUNIWFJqdjUyOGJnVmNXR2l0cw?oc=5",
+      "pubDate": "2026-12-21T08:07:42.000Z",
+      "source": "비즈니스플러스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개 - 시사뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2MW5nanBocHdrQnhTWTBRbXBfNjFPTE5qeXZQMExYeVpwYm13aE1VUl9DbUx6SE1vQlZzODJlX2stTUpXbHUwa1d4aGtwZTl4dkZ3OTIwTjhuMlZvV19qbmE4cw?oc=5",
+      "pubDate": "2026-12-21T08:06:33.000Z",
+      "source": "시사뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pV0Fndjh1ODlXdzdXMXU4Y3FfV0VSakkwTmNPam5aWVNabkJBNDJsbjVVV0lZQ0tkWGVDR2RHQUU3a0poTF9ROHNmeHhQSHlyM3FCQktKN2txcTYzMG1IYzZJazQ?oc=5",
+      "pubDate": "2026-12-21T08:04:30.000Z",
+      "source": "매일일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05blZRU25wWENzOHMwSlFtRVRzVXpTWXBEeUgyaXJRYU9YeTZfUS1hdkNlMGNYQnRyY2pha3lIRmpXS3o1aHJla3JxcjVJSEtxTUFzVEw0SUJRR3FBTDcwMFJ3?oc=5",
+      "pubDate": "2026-12-21T08:03:30.000Z",
+      "source": "디지털데일리",
+      "kind": "news"
+    },
+    {
+      "title": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSGJRRHB0TmNYMENnaDVCVlZPR3o1T1FqeGQ1WnZfbEo4TWFNeHF5cUZ3MmRrSjlLWWRabS0wN1lfQWgzTjBxU3JKMEVjTmt6RXZKd1pB?oc=5",
+      "pubDate": "2026-12-21T07:58:01.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "경기도의회 남종섭 의장, 삼성전자 평택캠퍼스 방문 - 산경일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uYUZtbHFEVklISkpNSkpTTnBOTnNva080a2N6b1c1VmlENUtqbW1hYjdCWkwwQ0o5RXNaNzNwYTUweGVxWHVDOC1YTFhHNWhPVXJlaFF5Wmppb0lpQW9oNzAxSlVJZG9abWRYRkN1U0I?oc=5",
+      "pubDate": "2026-12-21T07:56:23.000Z",
+      "source": "산경일보",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 해외 무기한 선물 한달 98조원…본주 거래액 맞먹어 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsLWJZS3lObFUtS1FzLWVrZVV2dGo3V3NUaTU1SzZEdm8yMFJLMktwbGs2c25qQjZDejVKSHlzM3JPZmpzZE55cU1ySGtiVWFDbXc?oc=5",
+      "pubDate": "2026-12-21T07:51:33.000Z",
+      "source": "매일경제 마켓",
+      "kind": "news"
+    },
+    {
+      "title": "\"삼성전자, 내년 HBM 출하 점유율 40%로 1위 전망\" - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSDYzZ0ZYaXFTN01BRDdZbENvTGZjQ1V1U1l3QXpySTN0Tk9WZEM4NFB0bDU2SmVmUld1V3ZxNXF2QkZiS0VzRTFqdTh3R3djNnJfNm9ZUGRDTThaZ1hCMVFfVi0yUQ?oc=5",
+      "pubDate": "2026-12-21T07:49:31.000Z",
+      "source": "디일렉",
+      "kind": "news"
+    },
+    {
+      "title": "‘엎치락뒤치락’ HBM…“삼성전자, 내년 SK하이닉스 제치고 1위” 전망 - 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aVXRwSlJFQ3UtSzExZmJOX245YTF2MmdLU1A4bVBkWTJkNzFJc3Q1U2hGNVFCZTNYTHFpdXhOc09xa3pmcHRIeURCRmVmMWFPcVJzY0tIZ3J6VXNxNHZDc3FHRnBOWHpNVzY4cw?oc=5",
+      "pubDate": "2026-12-21T07:45:22.000Z",
+      "source": "뉴시안",
+      "kind": "news"
+    },
+    {
+      "title": "[포토] 삼성전자 4.21% 급등…코스피 5300선 턱밑 마감 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4X181cmplV0wwUXRpenhkbjBOcWRzM0NJb3RyMmlZVUExOHVPa1VDaExiU3hibVVrQ0dvSjF2T2VBSnotSTdJdk0wN3Vqd0lJa3RWTXdMUVJGUQ?oc=5",
+      "pubDate": "2026-12-21T07:42:19.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 전망…점유율 40% - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzQ3lsMWRaSmZWck5QVzZPMmszVFQxSk5JQmFGLVZUSHFGb3c5LUJXV0ZDdjVuMEZhUlhkVWdEM0Y0OVA1U19DcWItOVF4OW1uSm9wTmV5Y2g3d2FfXy1fR2pn?oc=5",
+      "pubDate": "2026-12-21T07:38:56.000Z",
+      "source": "디지털데일리",
+      "kind": "news"
+    },
+    {
+      "title": "'HBM은 하이닉스'도 옛말 되나…삼성전자, 2027년 왕좌 넘본다 - 조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02M1VmckVEalhEU1BJWXlUeldFajA2RFNwOU4zX0RGLVNBdklWektDQ0JaTnlBUUdDV19QWng5RFZtYnc1TzU4dUV3dFVYN3c2VmZKSGxKdkZCdkFpaXRB?oc=5",
+      "pubDate": "2026-12-21T07:38:16.000Z",
+      "source": "조세일보",
+      "kind": "news"
+    },
+    {
+      "title": "코스피 2.72% 급등해 5,290선 회복...삼성전자·현대차 강세 - M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YVGhCT0hhaEplVGxJUlE0bkRaOXBsdlNHbEllRjFyS1VRQ3NmOXUta3JySVBVTWVSTnVyVTg5aDJpMlFpRG45eURBc0llY0c0blR4ZDk5cHBWcmo3ZGpqYWd3ZTc1OVE?oc=5",
+      "pubDate": "2026-12-21T07:37:51.000Z",
+      "source": "M이코노미뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "유니테스트, SK하이닉스에 356억 규모 HBM4 웨이퍼 테스터 공급 - FA저널",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tVWpkSk1zRy0yRmtHSy1ZcHJPalcxb25SdF9XRVZlbm9qeGg0cUt4cGRTMUwtdkZleHhaN3VFejFwZ0VZYkRqNnJzWjFDZGVmX3lXZXE4TWV2TGlYbTcyYUVmTGtWR3pVeGhj?oc=5",
+      "pubDate": "2026-12-21T07:35:21.000Z",
+      "source": "FA저널",
+      "kind": "news"
+    },
+    {
+      "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대 전망 - 세이프머니",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBva09hbWJJWW5YWjVYaVdjUk1xT1VfNDVtTjQ2UkI2a0k4aDYtQ0hPYVB3OEF4cEx6RVRQQkdzUzJ1dHNpODI1TVR6RmJGSkxLUTNDa0toY0dPZ0w5Vnp5M095X05SdmN4XzBJbmFR?oc=5",
+      "pubDate": "2026-12-21T07:33:32.000Z",
+      "source": "세이프머니",
+      "kind": "news"
+    },
+    {
+      "title": "큐빅셀, 삼성전자와 공동 개발한 홀로그램 검사장비 양산 추진 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcEY1bm82VnZjQmsyUl95MDQwdkwzdWFsRHdBbU5vSnJOTGdtbTZrc0hHcUc0ZTlyWDdGTlhMdDA2MGZMbW55eU0xOTFPS3NOLU9pZXF2ekl2RElSajVQa3JQNnBTdw?oc=5",
+      "pubDate": "2026-12-21T07:22:39.000Z",
+      "source": "디일렉",
+      "kind": "news"
+    },
+    {
+      "title": "Markets shrug off US export control legislation on chip sales to China – business live - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZlVLUXc5Qi1MbkU5a25SMUowbExWTXU2WVloZG9YMDF2Tl9Ib2NqUjdRNFpvcXNPcmFsYm1LcGFBOW1DS2NUUzJfWDNVZlVrOWh6Xzc3aGZHd1BaaGtVYTRqOTl3UlVIcFEwY25RU19xdVBybUt3UnVwNjBYQklwV0N4TjVjU0s3dV92b3NyZFNOSUI0cUFESk91bVBzQV9sV3diaW1NTW9MMHp4Rk9ia2lKazBXWTdoNHp5RTRBUW1ydzNh?oc=5",
+      "pubDate": "2026-12-21T07:22:00.000Z",
+      "source": "The Guardian",
+      "kind": "overseas"
+    },
+    {
+      "title": "카운터포인트 \"삼성전자, 내년 HBM 점유율 1위…SK하이닉스는 3p 차이로 자리바꿈\" - 뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsbEUyVXRWT3lhdXUzZklNQjkxWG1USVRhZ3NGTFhMS080LVZLX19HQlY2UTRhVDZSYU55Wk51QVpzSkVsOEg0YmFYbUlSNVpMZHl0SFJfSlM0WnY1X1BHVExzOFRXT1FNbUVhczdIa9IBc0FVX3lxTFBMUk9jMUU4RWR0OW8tcXRMelNRQWFqeXNZTEU2NEpta1ducUlTdUJmVTF4TzdaWkdUVzlLZ0N6bjd4TlRVbFc2REQ5VmlWQk1tRnZOanBnZ1ZqNGk1ZUl0ZVRLc1NOMXlzS0JHdWVYNmtLZUk?oc=5",
+      "pubDate": "2026-12-21T07:19:16.000Z",
+      "source": "뉴스웍스",
+      "kind": "news"
+    },
+    {
+      "title": "‘18만전자’ 회복하며 4.21% 상승…SK하이닉스도 1.80% 올라 - 강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWE5jWDdpTlg0MTd1MzlyVWE0bXJSVmhiVEdhejFqa2E3UWZkMWZSUUw4YkRkOGg3WDlfT19mWjFVQS1qNU8xdlluTFl5LWhkOUtmeHFZdjlQcFEzdlB0V0FyaEV6RVk?oc=5",
+      "pubDate": "2026-12-21T07:09:44.000Z",
+      "source": "강원도민일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 영업익 378조 中 267조가 범용 D램 - 세이프머니",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WMkl0aTFtU3Nta09RakVfdDRITHpNWFVpeFFsV29zS0l1MDRDZWZNVDZjR3JUQmtGVl9PaDFMSDVEQ0RoTHRxdHljTFFuR2xXUExoaFpfUVBOYUQ3cHE5ZDBtMVoyREltN0JsRUVR?oc=5",
+      "pubDate": "2026-12-21T07:04:54.000Z",
+      "source": "세이프머니",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MVhCQnpZd05KZHRpcWM4SzZ0Y2prSEhzN1hKRmxFOC14VkVSMVpGV1pOQlNwd2FvRm4td3JoM0RwOEpzY2l3b0dfNjRkaXUySFVvM2V2X0pEYzJZeG5mTk9ZVlNoVTU4UzlYcGJuallRV1NKRUHSAXZBVV95cUxQZFFuTHVCdUd4bnVCeGhYUmd3b01nQkVpUUV5Y1VhWUdIRFlfWWhoTUxyZ1VVN1g4U2NjLXNiWVBsSDRwemdPUU9RcHl6WnNobHRCblY2Rm9CakpzbldwSktyRmFHWWdyRE04SWNVVEt1QUR1STJR?oc=5",
+      "pubDate": "2026-12-21T07:02:16.000Z",
+      "source": "MBC 뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "신성이엔지, '331억원 규모' 삼성전자 P5 공조 사업 수주 - 디일렉",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwWkFhRXlCLXQ4U2NsS2FXSm5sWWZJdnZSaWt4Q3cyMzNYaHo4NG00ZHJsam1OWFBrWFp2aXd3dGlZc3hYN3BQWkZJcmg2VVo3MklHTU5jdjF1c0dsTklfeGdSd3pmQQ?oc=5",
+      "pubDate": "2026-12-21T07:02:02.000Z",
+      "source": "디일렉",
+      "kind": "news"
+    },
+    {
+      "title": "코스피 2.72% 오른 5290선 마감…삼성전자 4.2% 상승 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZNGVlX0VCS3BOdUNReU83NGRjcXY0cWdtSGV6QTA2Wk4xaUdZbTNJak5Cd2QxNFp6X0I0dVI4WERMTnRRd0pkUnZYQkVoUQ?oc=5",
+      "pubDate": "2026-12-21T07:01:21.000Z",
+      "source": "전자신문",
+      "kind": "news"
+    },
+    {
+      "title": "\"이젠 갤럭시로 길드원과 소통\"…넥슨·삼성전자, 게임과 일상 잇는다 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aWkUtbHJXZnV5Z2tVTllXSnFKZ01Zc1RKRTJKZmtLMENFVmIyeVJ5Qk9fVTg0TW9ZQW43MVFYdnlUbzdCYndRbGE3MkREOXJRSVpxa2dBNkRCQQ?oc=5",
+      "pubDate": "2026-12-21T06:58:23.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "How US chip curbs are putting global tech rally at risk - Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRjlIY3otaFJMelZDRUpRb3RBQk1jLTZ2cERxR1lLSkJGYVRTV291ejVMeTNWb1lSdUpLQ2FrTFBJSjNhYy1fb2UtZ2plYXpXLUc5d0p4SDVYLVFRb1praUt4UGZVbWlNMEFQdVdMcVBHOVZRXzU3YTR4WGw3T2FLcjNoeUk1YXpOUy1hTFNuNGVXM3dzdWhsc1NTT3N2N0plUGZFYS00VkJ4MFN1S3hUcHdvdlV6T21rSGhhNWFmVDdLWTRCWHQ4dS0yalBlYUdUTzgwQXdPaGxyWGJLN25hdzlXeVdQbjM3Z0JQRVpDd29ZZ0tqM2ViSA?oc=5",
+      "pubDate": "2026-12-21T06:57:09.000Z",
+      "source": "Financial Express",
+      "kind": "overseas"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVXZ4ZHh0cEwyTXpkOHUwbFBxZmV6MXhfZFdORXVCc3ZXZldmbm0wNjgyWHlxU0w1OXBhTXk4eGJFM0E5RnYya1ZEYnBoMHl2ZFJBdXNUQXRPRFIxZWN2OGxDREZoU3lEVTMwQ2taNEM?oc=5",
+      "pubDate": "2026-12-21T06:55:15.000Z",
+      "source": "연합인포맥스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 2027년 HBM 출하량 1위 전망 나와 : 카운터포인트 \"40%로 SK하이닉스 추월\" - 허프포스트코리아",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaYi1hX25ibDJtX2QzTDA4eHRxcmZURWhzRE1hSVctNW93N3VkUUluX3RoRHFUYWtUZ3FMVXpHOV9NQjRZQVdlUG0yR2lMU1hMNFJXZTdZdw?oc=5",
+      "pubDate": "2026-12-21T06:54:04.000Z",
+      "source": "허프포스트코리아",
+      "kind": "news"
+    },
+    {
+      "title": "韓, 25년째 美주식 순매수 보유액 1천조 돌파 … 택스헤븐 빼면 올해 세계 1위 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdnIzWVpCTms1NE5XQXNjaE9HREE3T0xScmRNYXNRNEVqWXJ1TmFrM05HSzlUSVJEeVF4aC03QUpfSmFja1F4NDlYZE1Gc3VHUWc?oc=5",
+      "pubDate": "2026-12-21T06:53:41.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합) - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RDFrOW1uNXNDOGJnWDB1cEFVNUYzM1BocWNlU2tMSDZ6UTdWUnBidXNvNVd3RTdyZXZOcWxINzFLZTVSQmZfUUY4SjByc0ZEMU9hcllUei0zLUXSAWBBVV95cUxPaFVRaHZxZkNpR2VIQWZ3em95X3psSDk1RnFNM2NHWmNpbEVDSTk5MUxLZGJVXzFRakx2VGtBdmVjeXE0UXpPRWUySkxNRWJfaWdUTDJNZFVxbXNnOEl1WTc?oc=5",
+      "pubDate": "2026-12-21T06:52:40.000Z",
+      "source": "연합뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "올해 삼성전자·SK하이닉스 반도체 설비투자 120조대 전망 - 매일경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIVGl6b3ZhUVVlVi1FdEZKclNTRzRDNkRibVNpT1pLMC1CNXpnX29pR2NjUGxRZ1Q5WDdZb0xRMUVxY3djMk9aT1VnRmVWSG40TzRPaENmVXNJbWlia0I4bjdpaWN0aTdn?oc=5",
+      "pubDate": "2026-12-21T06:50:00.000Z",
+      "source": "매일경제TV",
+      "kind": "news"
+    },
+    {
+      "title": "[CES 2027] 삼성전자, CES서 차세대 TV 예고…'더 퍼스트 룩' 공개 - 파이낸셜신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpWl9rOF9aMW5FVGczNmRYQVk3STJJb3VFV0pVRkQtbmJoYUszUXJuUFJDaGU0ZEJmU0VCb3k3UTdkcFNNSXZKbVV1WXItWmVseVR0MXNPaEpmYjFQamVjQV9adkpSRW9lTkpR?oc=5",
+      "pubDate": "2026-12-21T06:46:36.000Z",
+      "source": "파이낸셜신문",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 등극 전망 - 데이터넷",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pY1JJSnFudHhsZm1aT1pELVFscVA3WFIyMXlkRnF2a3QwMG1FbVdBQkVQRUVRYk9kdVNJbWxIWHZLbUZFeW5TYlBqNDF1cHNJSmF3VGh2V05NdXdJUzFLSVRqeU5ubUdaZDh1QQ?oc=5",
+      "pubDate": "2026-12-21T06:39:28.000Z",
+      "source": "데이터넷",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 내년 HBM 출하량 세계 1위 전망...SK하이닉스 추월 - 경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uYmVIM2N1bU9ZYldvVkJaNHFleUVkazh6NHpxblp1Z043YkxfRXBPdzZJX1Q3ZDFEUmhwbW1WR2wxMWszYXVDT1J2LV9CTVBhTW5fTG05ajBhSUJUVTR1dnBn?oc=5",
+      "pubDate": "2026-12-21T06:36:13.000Z",
+      "source": "경기신문",
+      "kind": "news"
+    },
+    {
+      "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxTFpyOF9NckRQRE5uYVYyang4SmRTQVYwMXl2S0VMbHd5MHNtX2JPQ0pqUTVYZXhJYWdZTTFmREt5OWQxWWdLZ0pmUF93bHdHVVU2c3VmbGNiZw?oc=5",
+      "pubDate": "2026-12-21T06:26:08.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "CES 기대에 14% 뛴 현대차 ‘익절’…SK하이닉스는 다시 장바구니로 [주식 초고수는 지금] - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwTkdlRXhUdDJwWjZlQXdlZkZuZzZ4ZFlkZjNtaFVGSFFMTWozNDFKWjNSUmg4a29ka1FsUjBKaEdTZ0RfVEtLVGg2ODl1NFFuR3c?oc=5",
+      "pubDate": "2026-12-21T06:24:48.000Z",
+      "source": "매일경제",
+      "kind": "news"
+    },
+    {
+      "title": "[전자는 지금] 삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개 外 - 딜사이트",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vLUdSWm4xYTktN2QyNFlRcTc5a3FBZTZTRUhuUmlBaWUxSE9SS1hvcGJfbkZUX0RmbjhORldnT21Dam5lZzRkdEtFSXdpTkU?oc=5",
+      "pubDate": "2026-12-21T06:19:37.000Z",
+      "source": "딜사이트",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 탈환 전망 … HBM4가 판 바꾼다 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Gd3pId3dyZXpwTlVIT3dMc2hobEtFdjBlRDRWTFR2UnRGNmlqYjR3NjY1dWZzdVBseTZwdTdFZXZoZ0lNYWNwV05lTDFSYjJKOFBXZ2JRWWpES25KcGxxUWUzYmNZSlNSZWpUWVUyMW5sZl9HMFZzLTFzONIBgAFBVV95cUxOcFJwWnMtZEt1SUpQWS1ORXZhQlpYd2Y1ZXY3ekFFWWh5WTY3VF9jVmVIdWlFdkVXRlVrSEZDQjY0RU8yNVNQYV9mSXkzdkJYVE8xem1GVXhLVVNaN2lQOHpRUkRHZ0dSaFNzdHBMZGtNX0UxdlZrMTRVQlc5b3hnUA?oc=5",
+      "pubDate": "2026-12-21T06:16:52.000Z",
+      "source": "뉴데일리 경제",
+      "kind": "news"
+    },
+    {
+      "title": "[기업] 삼성전자, TV 신제품 티저 영상...차세대 AI TV 예고 - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhLTMzTTF4YTF5ckhqM3lHUHZYQ1JROWRvQWdhbEwxQnh2Nl9PSWUyWEJ0Vk95ZlZCZXp0aHNrRWVuUVZsR1BlUVYzZDFCN3U4WkNsREVHWExWblhXWnc?oc=5",
+      "pubDate": "2026-12-21T06:16:00.000Z",
+      "source": "YTN",
+      "kind": "news"
+    },
+    {
+      "title": "김보라 안성시장 “SK하이닉스 방류수 철저 관리…농업용수·농지 보호” - 경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mTmZud0pZa2huczdXSGdUYXFwR2lSNm9leWZES19hOHd0VzJndnRuVlg1MjNSSUJ2SUk2aDc0QkNVUWFsUmN0YXEtVzA0UWlVamhGbll3cGNjTzg?oc=5",
+      "pubDate": "2026-12-21T06:10:42.000Z",
+      "source": "경기일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, HBM 완판 이후 경쟁…추가 물량에 가격 프리미엄도 - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5c0g1UW90ZHloenZQNnY0LUVKLW93UmxZU255ak1TODdSSnplakRlMTJSLXVnX3NpdlZMRERBUGI0VDZZSjlyOHdQRVVGSUoxWG1kNml2R25aVWprNEV1QUdFVTFlVmNR?oc=5",
+      "pubDate": "2026-12-21T06:00:54.000Z",
+      "source": "녹색경제신문",
+      "kind": "news"
+    },
+    {
+      "title": "[곽노정 2기 시험대①] SK하이닉스…엔비디아 쏠림 풀어야 - 자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4TFFBMk1PWWxicmoteW5FeVZsNEdFWUpaakRJenFObW42Vm5YMjRyaENyN1hUaTM2UjhSc2N1bFRtQ0l2SHpvZmR1NzdoVDVGQW9vbGZRanRORmpwWUNLRWl3SHFsRDYt?oc=5",
+      "pubDate": "2026-12-21T06:00:00.000Z",
+      "source": "자본시장뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, '비스포크 AI 콤보' 신모델 공개 外 - 톱데일리",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qeHE5bUlfaGRkdFVXOUF0R1VrZ1pqTFAwNVhlY2lhMHFWaVp3a0tWZVhqZzkwZkozd3AtemxDbW9yWHl3SlpUSTJXdTYwLVIx?oc=5",
+      "pubDate": "2026-12-21T05:58:00.000Z",
+      "source": "톱데일리",
+      "kind": "news"
+    },
+    {
+      "title": "삼성물산 | 하이테크 수주 역대 최대 전망, 삼성전자 배당 확대가 더하는 성장 동력 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWk5maHRxa1pfZFVxYnppQkMyblVsY1IyTVZNWk9mbTIyRlhPbTQ5MG5iQjlXOVhDOElFdVZpelJsSlVFSk5FRXZBUHdRb1RUcUczZ2dhNEpVZWpsQzBZdV9mYjNpcFlUby1ocnJZc1EyRXVGb2xpRGExb25uMmZJZ0Nab0tXYUtm?oc=5",
+      "pubDate": "2026-12-21T05:55:00.000Z",
+      "source": "네이버 프리미엄콘텐츠",
+      "kind": "news"
+    },
+    {
+      "title": "미래에셋자산운용, 글로벌 메모리 ETF 상장…삼성전자부터 中 창신메모리까지 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RWHNfU2JiMnYzUkhZUEpac1prdU5EamxNR3NqRll3M3pDZmd3cklfWUFqZTQ4bjZKNXJBM3lOalo4ZzROWExTc3dNSE9pMFh5N0pvLVdQWmEySUMxU0E?oc=5",
+      "pubDate": "2026-12-21T05:46:00.000Z",
+      "source": "뉴스투데이",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 전망…HBM4로 '판 뒤집는다' - 녹색경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UGdnT25qR1hDcTlBUGE5dVlxMlBZWnUxa2o4Y19ITGRKVWdNaXJnZWxULUoxemF4VnNxRmhQckZ5X05ZZnFTcXhyUjloeUhETzV3WklQOFpTQy1DaWpRUzJybC1RNG1l?oc=5",
+      "pubDate": "2026-12-21T05:43:34.000Z",
+      "source": "녹색경제신문",
+      "kind": "news"
+    },
+    {
+      "title": "[단독] 삼성전자, 두산테스나 '非메모리 외주 물량' 윈팩으로 점진 이관 - FETV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzSTdxMkdnMmVvd0hhUFEzNDVrTGdGNnktTUg1bER3Uk5WTzJ6SGpicnVzY2pUT2lib1FOLURfX09tbDZpOUtlLVN1OFhpQ01oekh6dGpCUEtaLTQzMDdGWW5fLThKeUMt?oc=5",
+      "pubDate": "2026-12-21T05:42:20.000Z",
+      "source": "FETV",
+      "kind": "news"
+    },
+    {
+      "title": "HBM 순위 바뀌나⋯\"삼성전자, 내년 HBM 점유율 40% ‘1위’ 전망\" - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UWxPakZrZDJQN1NIZGRra0tZeFdXSjk0Z2JKS3NvdktkY3J1SzBUejZpY1hlSXpwMVRGeElBUGt1MUp5Mlh3ZmFrVHN0dVZWT0lSelBaazVjQQ?oc=5",
+      "pubDate": "2026-12-21T05:41:00.000Z",
+      "source": "브릿지경제",
+      "kind": "news"
+    },
+    {
+      "title": "\"삼성전자, 내년 HBM 시장점유율 40%로 1위\" - 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EMmdHT0xyczVNdFBOREQ2QnpNa1BObk9LZmI5SG5IS2dZMndsUk5ib1hFTGcyUG03T3lJbGR0QzZoVU9YVGF2Ylk1UUs3b2xTcC1RSkJR?oc=5",
+      "pubDate": "2026-12-21T05:37:04.000Z",
+      "source": "지디넷코리아",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 美 테일러 캠퍼스 인프라 확장 박차…제2주차동·사무동에 1400억 투입 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rclZNVzFHZGxSdDFPTUJYNFRBcmtPSGNJTzdwbDNTTWxKM3NSVEU1ejQtdUE3OHVCSVNkQ3BJckhnTW1BeXFEZlpjc0tkNEhJTWpJYkpVcW9OVnQtaUJ0ZEJzNA?oc=5",
+      "pubDate": "2026-12-21T05:31:48.000Z",
+      "source": "더구루",
+      "kind": "news"
+    },
+    {
+      "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRUJlb3JFZXdSc3d5dkVfd0pMVTNyMm4zb1drNnR5dl9RMWswVER5RFBLbm5RbXZKOXdhZHA5UDY4eUxpODhtZEhLdDE0UGZweWJLdlJwTFFIZw?oc=5",
+      "pubDate": "2026-12-21T05:30:52.000Z",
+      "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 출하량 1위 전망…SK하이닉스 추월 - 메트로신문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tQzJuNDhMNVV0cUlFUE1ZQlNNNjNscHVtVEE5aUJyWjRTU1BxalJXSURPMF9zVlhEdGtnSzcyamZyWjgzRnRZNHk1UWg0ZHRNaHVFVVhGUHF1SDI1UUpkdA?oc=5",
+      "pubDate": "2026-12-21T05:26:45.000Z",
+      "source": "메트로신문",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 내년 HBM 판도 뒤집나…출하량 점유율 40% 전망 - www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6WC1kWnpIT3J3MHlWRkVJQlhQeWxPLUpIT0dVdDNXZW5rMlFqU3loQmxsd21iRHFrWk1yeHZzZDh5ajVyVVpDMHZSS3ozdkZYSm9wLVN4a0tNcUJiR3BHRkk2QTN3Wm4y?oc=5",
+      "pubDate": "2026-12-21T05:21:41.000Z",
+      "source": "www.ebn.co.kr",
+      "kind": "news"
+    },
+    {
+      "title": "“보안 때문인데…” ‘호텔 면접’ 화제 된 SK하이닉스, 연말까지 대규모 면접 - 대한경제",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZzRROHRMWVI3ZlpvUlFXeGMzc2RMYVNGMFl4ZU1zeEwyQXJGY21qcXYzUWZpYmgyWGswLXJUeXEyNnc4SnA5YTN6dzd2WlNyTFYzNWwwYThJQmcwVmlKRW9EcnJHNS1jbXJXMndHR1Uwc2ht?oc=5",
+      "pubDate": "2026-12-21T05:00:25.000Z",
+      "source": "대한경제",
       "kind": "news"
     },
     {
@@ -32,7 +564,7 @@
     },
     {
       "title": "[영상]삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망 - 비즈니스플러스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oT1c4ZWhzaDRSeWZPQjJLVnFwOEM4cWoxZ0tKd1k1Tmo3dW5TQXc0QUdWekJ0dXk4ak54Y3c0Z2xfd0h6aWNpWjRjaTJfR2dQRXplU3ozbnBwdXd4MUZwMENqal9HZW5hUlhhdlVB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vRTNHVFN6ZVNERkctMTBFQnI0cGpEMU1fa3JfeUtiR2pDNWxyOHM0aHFkeTgxUVlqc3NMMVJtWENSSFc5T3AtX09xTWhVaGdsMkxXZ1JKZ2steUdFOE11a3ZubloxTlFBeUJsN0dlYw?oc=5",
       "pubDate": "2026-12-21T04:41:01.000Z",
       "source": "비즈니스플러스",
       "kind": "news"
@@ -66,18 +598,18 @@
       "kind": "news"
     },
     {
-      "title": "Micron Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5",
-      "pubDate": "2026-12-21T04:18:45.000Z",
-      "source": "조선일보",
-      "kind": "overseas"
-    },
-    {
       "title": "삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다 - 메트로신문",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HYWJvbDVLeFBpTW16NGdQMTViVzVGbkJ1QnUwb1VWbmpnRjlsS3hTOXRMRVZIalB4QXFVRlcxTWlEMzVkYldILVozYzRDdm5ocXRNM2pnYi01TGRfd0VlcQ?oc=5",
       "pubDate": "2026-12-21T04:13:17.000Z",
       "source": "메트로신문",
       "kind": "news"
+    },
+    {
+      "title": "Tech Futures Rise After Big Rally; 17 Actionable Stocks - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+      "pubDate": "2026-12-21T04:13:00.000Z",
+      "source": "Investor's Business Daily",
+      "kind": "overseas"
     },
     {
       "title": "[속보]삼성전자, 내년 HBM 출하량 1위 탈환 전망…SK하이닉스 9%P 제치며 판도 뒤집기 By 알파경제 alphabiz - Investing.com 한국어",
@@ -94,24 +626,10 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개…AI 기반 TV 혁신 예고 - 서남투데이",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aTJkZ3daYTBWeDg2TmJTNDFQWUV5eGFDMUxZbHdwQlNuX1ppOXgwNlR1TWwxLU81c2phdHR1UERFX0VRX3lJSGlzN0luTUNIeWlOcUxxeUtXUQ?oc=5",
-      "pubDate": "2026-12-21T03:35:52.000Z",
-      "source": "서남투데이",
-      "kind": "news"
-    },
-    {
       "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망…SK하이닉스는 2위 - 매일경제",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kc3d4dHIwSXBkX293WUFVaDNhai12S2pQU2hwdXE1RzA3RnE3Q216QUVKb1JValVFSTRaNW51eGZiTG9zWV8yNjJQcmxPYkZqUzBCMzdB?oc=5",
       "pubDate": "2026-12-21T03:27:35.000Z",
       "source": "매일경제",
-      "kind": "news"
-    },
-    {
-      "title": "\"SK하이닉스, 면접만 보러 가도 되나요?\"…지원자들 앞에 펼쳐진 뜻밖의 광경 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXRFNVbjBiUXp1b2FoS3VXV3pqLTNBNHdCSFgtRjl6MWdmM2ROSkYwbHB0VkZSbThvdmw3blN2RmVvYnhhOUtQV2pfVnF5ZEdmWHBQNGJuV0hSYVd3YTFkTA?oc=5",
-      "pubDate": "2026-12-21T03:26:21.000Z",
-      "source": "아시아경제",
       "kind": "news"
     },
     {
@@ -122,24 +640,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스에 전력 공급… 한국남동발전, 해남 태양광에 금융조달 협약 - 천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SkFpZk9aRUMxY043anpWaVFsdHdsUFhmYmF6dUNYOFoxaE54TkZsbTlJMDd3WFk5WDQwbVctZlBvRFdSS2R4dVdPWXhkQTdoZ04zTDVVZ0RpazN2TXRtOWNORHA3OWF4VFE?oc=5",
-      "pubDate": "2026-12-21T03:20:34.000Z",
-      "source": "천지일보",
-      "kind": "news"
-    },
-    {
       "title": "삼성전자, 내년 HBM 시장 판도 바꾼다…출하량 세계 1위 전망 - 산경투데이",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xSHlFYlBiQjVXSlRQVUhXOFY0VmRYdFdKQ3BzQWJYWHBJZC1FYUpOV0I5N2VuMDcxVDR4NmxqcTNPSEdSbjlRYmUzX2hIa1dsREFmMDdSVlQ3YkZSZVJkcEg2Qy1zTDgtWWNULUdEY1nSAXRBVV95cUxOUUVaMVFRSWp3YWNjenRFUE0yTzNyX0ZJanIzZ2hVaUJ0YUU3OUR6bVBwbThXclNpQkFrWHhPODI5Q0JzdFVsZGlvSDdnakh5VWVjek5WSG9vOVVNQzlIR0QtcEpIeFhfaHZWYnNjTlFzVkx1dg?oc=5",
       "pubDate": "2026-12-21T03:02:36.000Z",
       "source": "산경투데이",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, '내년 HBM 출하량 1위' 전망…점유율 40% 달성 기대 - CWN",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DWWdvYTRXMC0zNDNlaG5VSmlzOGxtMEpndTkyNzFOcmFfSVlWZ0czeVY2bzNZUllnVFVyQVhma1NUY0tOQnZ0VkpZQ2M5WkZtdXE2bGFpbjN6WjFnWFRoajFB?oc=5",
-      "pubDate": "2026-12-21T03:00:34.000Z",
-      "source": "CWN",
       "kind": "news"
     },
     {
@@ -150,31 +654,10 @@
       "kind": "news"
     },
     {
-      "title": "[단독] 삼성전자 로봇손, CES 2027 최고혁신상 - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORi1mQzA5Qnprb0xsN1NQdEtMTlpFY1R6MmNzNDVVelBST29TOVRNSDJkR0NsaVJaREFDMmFpS2dpUl9iZEttZjVJcEZhemt2ck92REdtbm13MWZsbmVsTmJCZmZhODBGdzNaQVRnbE56Z2hVZE02RFZudDBpRjZmMw?oc=5",
-      "pubDate": "2026-12-21T03:00:05.000Z",
-      "source": "이데일리",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고 영상 공개 - 글로벌뉴스통신GNA",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SVGhwblNyV0xkbUZDYm9uTDF6VTR5U24xd1V5QnU2MEpaZ2dFZGdMQXFpZ2hFTW9qU256RlJTN0cwMl9Xb2w2YU9QUmZVdHhYcU9XWkhoOV9XZGZRdWxnOFJqYjVRUENMandGZm9QdjFhSzVf?oc=5",
-      "pubDate": "2026-12-21T02:55:32.000Z",
-      "source": "글로벌뉴스통신GNA",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLNUZqeFRNRjU1V1JlUERtSnZ5eGZ1cE5Ea0JKajhoclQ5WlcxbDJ0SUtqU0hEZ0s1UXFncWUxVnBQUGdiWUdYNlBWZmhHR2FveXloOVhDSlNuN0HSAWBBVV95cUxQZ1piYlViaUw5bEFIVHlfVTJpMEZPemtPN3J2dklzZWhTaC1rSG1sZDBvT3JhemhhcDhEZ1dKREY4aHVYbmY0NWZ2ZzBPbWRtU1lLRGVGdHZZY1ZTaDBfYWk?oc=5",
+      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xcC1qM0tIWUNPQ1ZseHFhMkFDV0hiRjRPX1VJLU1xN05lY3N2WktWdWFIVVE0WjJTODRqUGxodkFMM1NsRnN0YWhLRERNdnVPUGc?oc=5",
       "pubDate": "2026-12-21T02:32:13.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 더 퍼스트룩에서 공개할 TV 신제품 예고 - 투데이에너지",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42cUJqMzl4aGtVZUR4VER0d3RKTWxTVF91azRZbjJFS0Z4YVhNaVYyOFBzOG82bkZPVTVJaV9uRGNFR0loYWQwSEZFVExCWl9PdVpUaVR2MnJWdmJoNEMtV0hGZXZlYzhkclhsQg?oc=5",
-      "pubDate": "2026-12-21T02:30:42.000Z",
-      "source": "투데이에너지",
+      "source": "매일경제 마켓",
       "kind": "news"
     },
     {
@@ -185,24 +668,17 @@
       "kind": "news"
     },
     {
+      "title": "삼성전자, CES 2027 앞두고 차세대 AI TV 예고 - 아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pbDFFZ0VROWVuMzRtNTZGN3ByR3hZWXJjXzkzVWM5QjhueVNORXl4OFhKRUI1UF8xb1dsNEhoR2RjRi1oRFpMZFpTNjRuZTlrNU5vRVJSZk44cUZqVXpUc3Zwcm0tLW0w?oc=5",
+      "pubDate": "2026-12-21T02:21:52.000Z",
+      "source": "아이티데일리",
+      "kind": "news"
+    },
+    {
       "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자' - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5",
       "pubDate": "2026-12-21T02:11:55.000Z",
       "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 유니테스트, SK하이닉스와 반도체 검사장비 공급계약에 강세 - 비즈트리뷴",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMHVPRWtZVE9XRVg3VXNoTm1FR3N0S3BRUGdmRmc1UHROOE1ZWXdOWTBfUkNUNEUyc1M1dWNSc0RxYThORzJhdFNyZC1JUm9yUG15TmJ2R0I5MFMwOV9ubU05VjNpLUctRC13djVFRWs?oc=5",
-      "pubDate": "2026-12-21T02:08:06.000Z",
-      "source": "비즈트리뷴",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 'TV의 다음 시대' 예고…내달 CES서 차세대 AI TV 공개 - 비욘드포스트",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wal9qLXhKVDFuMi1TY01wRDA0alNhMHRNclg2Z3l1X2J6c2JLMjNaUFItYzJSemNyQlNmRjVPMUpURHV1UmtfREQ4NUtJX1QwbTBWVzhZSzNSZExibDliVFNZTXBKb004SEZWbXUwRUl4QTl6bW0tOEgyWU0?oc=5",
-      "pubDate": "2026-12-21T02:08:03.000Z",
-      "source": "비욘드포스트",
       "kind": "news"
     },
     {
@@ -220,38 +696,10 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자·SK하이닉스, 120조 투자경쟁…AI 반도체 생산부터 패키징까지 확대 - 서울이코노미뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VYU9PdVZLV3pmbGtwYW1XTnJjaGZITThHbWFzZjRpUTlHNVNia0lFU292d3BCald6RFlsdHdsSExxTlpEbkg3WDFyOGM5MkVILXVOdGlNUFVoYmNPX3FVYl9wbFpkUHJKRDluWlJR?oc=5",
-      "pubDate": "2026-12-21T01:58:48.000Z",
-      "source": "서울이코노미뉴스",
-      "kind": "news"
-    },
-    {
       "title": "\"삼성전자 영업익 70% 범용 D램서 벌어…HBM은 7% 불과\" - 금융소비자뉴스",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EOHVLU1FVQmJQdlB5Wk1yZ2xDWHc2SngyLVVTUk5Ob1l0WFdCblh4WjdFNjlYcUxHM3JkTTl5RkpZaGhpYVd0dHFSMDg0SGExVnlLNXhVQmtoaGJJS2IwT1VtYlRwZHp4V0E?oc=5",
       "pubDate": "2026-12-21T01:56:00.000Z",
       "source": "금융소비자뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개···차세대 TV 신제품 소개 - 한국NGO신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xTTVDU2NhR2xDM280QnQtdVdDREQteVVpVmVoZXNxWWRPaW1PdmllSWNSMnRXVmlhLWV2RFBBRlViNE1zNDdpTTRHS3pFVjFoRW1RQkl5WUJyYkxfd25zNlR1dkVBNlB5?oc=5",
-      "pubDate": "2026-12-21T01:51:28.000Z",
-      "source": "한국NGO신문",
-      "kind": "news"
-    },
-    {
-      "title": "[인사이트] AI시대, 삼성전자는 왜 냉각설비 기업에 19조원을 베팅했나 - 중소기업뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yR0E1M29Qd0lnZnJfN2M0WE1Gb29fX3VIYmhwTGZoc1RWbXBlbEtGTlZJdERGU2dCOUVhYnBRWlhqTTZ6NV9abzFQd2NNVWZoWGhSWEFUaEJyb0NTZ0FGbWsxd09LMjFnR1V5NF93?oc=5",
-      "pubDate": "2026-12-21T01:49:25.000Z",
-      "source": "중소기업뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "자사주 89조 받아냈는데도…삼성전자 외인 지분율 17년 반만에 최저 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6TFc2dnFJdng5c2Q2MjNyUG1vVG14WjZrcE5TNW5IUEtEcTZaaGxBTTEzbjhuTjlyYXcwOUxka3ltWGV4Wm42emllc3hmcXhJWlBpY0h4ODlBeW5uR0hjdTB2M0prMmRxOUJYcUZMbE0?oc=5",
-      "pubDate": "2026-12-21T01:44:55.000Z",
-      "source": "연합인포맥스",
       "kind": "news"
     },
     {
@@ -262,66 +710,17 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 앞두고 차세대 AI TV 공개 예고 - 뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaQnZOUkVaTEdNbVFjZnh1Y0hmc1NFSHZDYUxUUFY0YlV5bTQyRzJ2TjlSYXNlWlJCNHIyVmhpWV9pSXV3Qzh5VTNFUFozUkpNdlFCbW8wNGVUbkllb2QxcDk3c21SX2plNjEwTzljc9IBc0FVX3lxTFAxdjZFblpEbVFXSk51amFqcXp2VzBtVVliS2VxX3Vib3lXVjZhWnlZdldqNUxkS2JKVWV1U1cyLU9jZ1pHaGs4X0EzanJiNVlRTVJ6V0ZrRGs2bkJUeWcxRFNKT0xCbW96VlhQeW9RaEtBMVU?oc=5",
-      "pubDate": "2026-12-21T01:42:24.000Z",
-      "source": "뉴스웍스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘비스포크 AI 콤보’ 신제품에 ‘스페셜 케어 코스’ 탑재...CES서 첫 공개 - 코리아리포트",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96Zmp2VVkwcGpVdWdJUFNfRktMTHRpQnhLdThFRXhObFdaZGc1QloyaEVydl8tQ3ZsN21ab3UycnV4cFlSd2tPS1o0ZGpvOGpEbFFSd0RRNUdZYUxEc1h4Z18tMnpEck12cUM1VEJyZGM?oc=5",
-      "pubDate": "2026-12-21T01:41:36.000Z",
-      "source": "코리아리포트",
-      "kind": "news"
-    },
-    {
-      "title": "제이엔비, 삼성전자 평택 공장에 반도체 진공펌프용 스태커 공급 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6anFsQl82eFFpMUlfNUNKckpWUlV2RFRzbVFPQUZyMWptVHBYVTVmNHpxR1FRN0VKM251dTYyS21xWjhpd09aZGlMNXU2dzB3LWlPMDdNWFd4VnZENUNoadIBeEFVX3lxTE1HWjk3b0l4WXdUaUQyeXdTSmkwZHptUXRrLXVER01YVThhdGFBSVJsWGJHT0NQdkFkcE4xOUJnVVh1ajJVTjIxU0UzYklwdnFKbXZ1N3NCaFZnZWhkQ1R4RGhnZklJcnBYSmZLR19SdTFzYVk4RDExdA?oc=5",
-      "pubDate": "2026-12-21T01:39:34.000Z",
-      "source": "뉴시스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 코스피 반도체 주도권 이어갈까…주간 상승률 5.15% - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T0d5X0ZjdEhydms1SUt3WWZ3c1VKNkxFVWZ4dXB6V09xV1cxbktvbkpQWmZHdWV5cXN2X285alEtdGp1SjhvVmlXZ2lyc0JaMmduNk5ONE1rTlIyaEwyVHUweUR4YXM?oc=5",
-      "pubDate": "2026-12-21T01:38:23.000Z",
-      "source": "제민일보",
-      "kind": "news"
-    },
-    {
-      "title": "[2026 증시 결산①] 사상 최대 실적에도 ‘반토막’ 삼전닉스···내년엔? - 시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rZ3ZNS0pOdWVuV05MS0NLZThfY3diYm1wdXlYMGstc0xRZjlMckpVeHpIZWYtY24yQTJhQ1hyRGFnQkNhM3c0c0xUS3FFVlFTUGhkNjV0eDFTeDVsZnNtOHdyNlN6alJDeVdFbmRlcUhFQdIBdkFVX3lxTE5RZFFRY2ZXS0JXUWx2endySGU4MWZnTXhobzFST1lSY3JGazNBSmh0ZG1GUVdtQmZwWENSb21kbndnMW80ekdPRmFMd3pyMk80U09sRVI1N0NxOUluVE1ZT0NETmpIMUlGSVZJTHF2SFJmTTVjVVE?oc=5",
-      "pubDate": "2026-12-21T01:37:37.000Z",
-      "source": "시사저널e",
-      "kind": "news"
-    },
-    {
-      "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWl81MG0wLWxtUXJfVTgtMWRhdE9xLVBCamN4c2xBU080c2dSUDBSZ1ZJM3UxYkRtTGQ3WDR5ZjR4UHgzTE14TDRSX2VEWWxQSW9fX2pFZW5rcjd0d3o3bHNmbGpUQ2FCRVhB?oc=5",
-      "pubDate": "2026-12-21T01:36:06.000Z",
-      "source": "KB Think",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개…차세대 AI TV 시사 - www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMQkRsUGdHQzhRWGd5NXhsVUphRi1MM0pWc3dlb0MxaEthRVZtdXhQTUJjTG9pMTNfSDVvT21HMFViWnAxaElXVUpTenlleTFQS1Zyd1VoMHh3YXV0Zmwwa1gzbWdocmhu?oc=5",
-      "pubDate": "2026-12-21T01:33:20.000Z",
-      "source": "www.ebn.co.kr",
-      "kind": "news"
+      "title": "US futures gain, Asian stocks open higher with Kospi up 1% as chip curbs loom - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkFLcERzaWxZT2Z6YUt0b1F2YjRFSVI4YzNCdmtyS1RwNWsyS0VXNmY3V1BKYzU2OGl0M19Na0k0YUFqRkV4WUtNb0gybjlSZzVWU0sxdE5WbmdWUnM0VmhPRVJDdE9jWFVTZHh5Z2ZMbzBuYlJRZUN4UWttTkxNV0tHUTdzc0VEWTl5Z0EzaXI0eDZjNEM5Z0RYRi1OM3laU0g0ak9jVUNuMFJ2UVhVZGlPbm13TjhEWjNnMlZ0VjA2Z3AwYmRVX05oZWo5ZGtJcFNYRGxn0gHcAUFVX3lxTE01Z0tIZUJ5WlNFcXI3RFgtLWRJVkZJNTV3Uk10OXBYSDQ5RFNZRXFBamJNTmlJY09RcXZMcGR3YWxGczNCUk9GcTBkbmxxYVU0Njc2R0hqR0dNVTBXTkhLSG9oZVpEb0xPOUMtOU1qUGxJSl9VZjBOalk1NGt1NGhMaktMZjBIU05TZGx0ZjQyOGVIUkE2aWdEX0pEUmpXUEJCeXBtVTFhS0Z5Wk9qb0t0MS12NFAwVV8zMGI1UHVlbHk0VVdIRmhwMllIbFNGbXZvN3VGMVViYWZ6S2g?oc=5",
+      "pubDate": "2026-12-21T01:38:04.000Z",
+      "source": "The Financial Express",
+      "kind": "overseas"
     },
     {
       "title": "삼성전자 얼마나 싸길래…전망보다 70% 덜 벌어야 지금 주가? [칩칩폭폭] - 조세일보",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1veVJHU2VYRXNDcU9NcC1wRFZNR1ItTUtHYUVBRUp5THpjamQwdnVnN0gwVjliZzJyMXQ0ekJ2dHc1WGpkMHQ1RDhhaWo1eXAyV1RmRlhITXVJbHY1V3ZR?oc=5",
       "pubDate": "2026-12-21T01:32:31.000Z",
       "source": "조세일보",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 18만원선 탈환 시도…미국 1,330억 달러 투자와 반도체 규제 촉각 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wZVJBNUdfbjR4TENMeFVQbzNyMm11QUs4UmxsMjZZYVhjUlVxVWw1eXZySFZ1aER4dTNBV2VPRXE1dVViQ3NMeDFSOWdhZ1hUaG5uUXpYMXpwa19aUnNFb0NTYTVjUG8?oc=5",
-      "pubDate": "2026-12-21T01:30:15.000Z",
-      "source": "제민일보",
       "kind": "news"
     },
     {
@@ -332,45 +731,10 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, 더퍼스트룩 2027서 TV 신제품 공개 예고 - 기호일보",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1Rk8tVm55WFZiOGpjZnB6RUN1dTVwSmtlaVZ5N3NiRDhIS25CZ2NQdklKa0tJRGFEMHpzbUE2aXVPNnhINWt2bXpSd2pQcHh4a2RWSkg1TUpXZy0xVFY3SlE0Y0tQUmRtNFFtNV9ybw?oc=5",
-      "pubDate": "2026-12-21T01:15:24.000Z",
-      "source": "기호일보",
-      "kind": "news"
-    },
-    {
-      "title": "\"완전히 새로운 TV 나온다\"…삼성전자, 27초 영상 깜짝 공개 [영상] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82dWpjQi1ZelBCb055Vmx3TmRhdGlpRWwyZWlsa0U3c0JXLXMxYWZHazdSSWNpb2ZmTHNiX2R5NTlHRkRONl9MVHZXVU8xT3FfUUZEQ2tHcmw2UQ?oc=5",
-      "pubDate": "2026-12-21T01:14:32.000Z",
-      "source": "한국경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, CES 2027 앞서 'AI TV 신제품' 예고 영상 공개 - 데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85SzAzU0MxS2Jna1lzMUxlQ2ctYVhndUtXdC1uWE1HR005TDZuZks2enBKRklYR1RwZFRKcDJuRWRmamNUNWNScEo2dHhoNE91Q202WHAycHBvRVFlTmdZ?oc=5",
-      "pubDate": "2026-12-21T01:13:10.000Z",
-      "source": "데이터뉴스",
-      "kind": "news"
-    },
-    {
       "title": "“2028년까지 메모리 공급 부족”⋯KB증권, 삼성전자·SK하이닉스 최선호 - 브릿지경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90cUdaUTY3YnA5cTY5X0dUNXlUbEQzQnJrdDNZNVlpTFVqYU95eVRmVzRhQmt4NXEwTDl1bGd4SGVxbE5URFU1RFQxd25lNlNNNnNWTDlocFZLUQ?oc=5",
       "pubDate": "2026-12-21T01:08:00.000Z",
       "source": "브릿지경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘AI TV’로 다음 시대 연다…‘CES 2027’ 앞서 티저 영상 공개 - 인더스트리뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ERjlQRHcybFBKME5CbldJcl9BTmx1VWdJNTdVZGlMdnBJWGllRElUT0lSMHFxMFdOSGtGNjJOQW5uTVFFQ05JS2JsT0l4ZmtxVXpRSUZKbWh0bm1qcjk3bjFGdG8wMzdPckphRW5lcGZ1Zw?oc=5",
-      "pubDate": "2026-12-21T01:05:03.000Z",
-      "source": "인더스트리뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "제이엔비, 삼성전자 평택 1~4공장에 반도체 진공펌프용 스태커 공급 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1OEF1TGtBbjl5UHhLdmtJMEhYYUFPYmZadGJ6MVRneW1aZl9PcGs5NG5Uc2phc3BBZVI2bkNtX3ZOeHJMbC0yRkNCRHByLU5TUnFETDVNdFMteThW?oc=5",
-      "pubDate": "2026-12-21T01:02:00.000Z",
-      "source": "뉴스핌",
       "kind": "news"
     },
     {
@@ -381,13 +745,6 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, 'TV의 다음 시대' 예고…CES서 차세대 AI TV 공개 - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJei1yNGMyLWpjVGd4bFNRblQ5OHY1WTdoeHRBb2ktb1l1YmxJWmZpYXhtMlJjQjlRQWloa1drTFdPQ0RPZHdDdS1KUQ?oc=5",
-      "pubDate": "2026-12-21T00:56:34.000Z",
-      "source": "아이뉴스24",
-      "kind": "news"
-    },
-    {
       "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세' - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeElMVjdHby1MQ0ZqbFRnUUxtTmpHb3ZZbll0SnhmeFdpS1F3aEliV2VhZERBdktMTmRoS0lMaE44RlRDN25XbWE5MEF3SDNROGJqTExXQjJTYjJDV2NqOWZ3STdsN2pHRFAtYnlZVEt6d1FTemloV3VFRDc2ZXdNOFFmLTc?oc=5",
       "pubDate": "2026-12-21T00:45:48.000Z",
@@ -395,10 +752,10 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개…차세대 AI TV 예고 - PRESS9",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByRi1Ec1oyZ0dxNEEzQjlCSXFNR2NDR0ZtZEFWdHJHRnlST1BrWTFjeG5xLVlGaWtWekhmaGVLS2FlSFNrMHR4MUI4ZTRkZkZqUVlRVjd1RmhUSG9WTVh4MHJrUnlGQQ?oc=5",
-      "pubDate": "2026-12-21T00:38:22.000Z",
-      "source": "PRESS9",
+      "title": "삼성·SK하이닉스, 올해 설비투자 120조 투입 - 기계설비신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3VS05d1FRaTgwdTQ4YVVQdlJFWGQycE9wNXZfSXNNYVFIajJMUEpTOWxLWTdBd0NOc1hFNlR3QWZMT3Z2cjNEb0cwOTRZUXRhemNHVHNSaUhGZmtjM0NITXJUNjFrR1NnU1NBQw?oc=5",
+      "pubDate": "2026-12-21T00:45:32.000Z",
+      "source": "기계설비신문",
       "kind": "news"
     },
     {
@@ -416,31 +773,17 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, 차세대 TV 예고 영상 공개…‘AI 혁신’ 강조 - 서울뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwQjZFUzV5VmdIX1pqWW1ZbUFfYUk4RWJicTNMMXV4OUgzOXlPOVVhWVR6UXEtRVhMYzVaeDdkQXAwZEo1a2JkcUE4WUpHR3lxTlRWRGlIY1BuVExKZHFZRy1VZkdpdG44UTE5TA?oc=5",
-      "pubDate": "2026-12-21T00:32:08.000Z",
-      "source": "서울뉴스통신",
-      "kind": "news"
+      "title": "Wall St futures tick higher as tech rebound boost hopes for year-end rally - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcThfWFJGZGp0cXNobXN5OGFIZTNyVXh3RHFtTkdSOGJ0RElkQnZYU3I2RmxUemxFbjVjbEIwTHdRaHBCRWllMFRueHFqRG1ZcGhicHVHWG13Vk92Vy1jbVZJbkNfMF91YmlYV1VGNFJjNTQ4dTlobGpITnQ1MXBFWE0zVE1GR3VuTjV5d3hSdlc5VEVKNWUxSGFRUlhDTy02VlV3REpsUDZqd1VoMEd2TWZOT0ZEN0NCcGdJUlhtUQ?oc=5",
+      "pubDate": "2026-12-21T00:32:11.000Z",
+      "source": "Investing.com",
+      "kind": "overseas"
     },
     {
-      "title": "삼성전자, CES서 AI TV 승부…20년 1위 지킬 차별화 전략 내놓는다 - 더트래커",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LM2xWNUpuNFJRTjFTd3Q4enVHbzNsb044d0JCeGVxLVFjbzc0YkhCVWpsQUR6ZkQtN1NNTUc0UmR5RWdSVkc5NGRqdGdHcDJUWmRVYzhxcTE?oc=5",
-      "pubDate": "2026-12-21T00:31:52.000Z",
-      "source": "더트래커",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQkUyaWswNWktVGlBOENLOHNxNW9qbXZ3NkZCbU9ld1FoWTctb1djdlZpczNFMm1ZRnZhSTBxYVRkVWxNcGpCLUdxU2lmZ0M3T0pnSHBIcWdvRUE?oc=5",
-      "pubDate": "2026-12-21T00:29:55.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "거래 없어도 기술 나눈다… 삼성전자式 ‘열린 상생’ - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBanJjY2h3c2MtT2lIX1JkTkVENHZLUXhDYlFpTkl0emlWU25CR3hwNjJNeGNTV2p5R1lreGxVM09Ld3pzeC12b0g3SzRpTm0y?oc=5",
-      "pubDate": "2026-12-21T00:22:02.000Z",
-      "source": "문화일보",
+      "title": "국내외 주식 거래시간과 2026년 증시 폐장일·2027년 개장일 - KB Think",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PWl81MG0wLWxtUXJfVTgtMWRhdE9xLVBCamN4c2xBU080c2dSUDBSZ1ZJM3UxYkRtTGQ3WDR5ZjR4UHgzTE14TDRSX2VEWWxQSW9fX2pFZW5rcjd0d3o3bHNmbGpUQ2FCRVhB?oc=5",
+      "pubDate": "2026-12-21T00:30:00.000Z",
+      "source": "KB Think",
       "kind": "news"
     },
     {
@@ -451,160 +794,6 @@
       "kind": "news"
     },
     {
-      "title": "노태문의 삼성전자, 내년 차세대 AI TV 예고…'더 퍼스트 룩 2027' 티저 공개 - 팍스경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wV2JibUVnWE9qVW1pcXNRV21UNDNjTnN2b0pPWGVRV2dXZ3k1Y0R0dFpSc2lvYkhyMnFqXzlPZmVVNXZ2a0I4LWhnZmQxVGRqTlNfa1Q4SkRXbUZMeGtUTndBMG1vQnc?oc=5",
-      "pubDate": "2026-12-21T00:15:31.000Z",
-      "source": "팍스경제TV",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, 차세대 AI TV 예고...'더 퍼스트 룩 2027' 영상 공개 - 데일리e뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuU1R4S3pzT2RPREVKX3ZkbmJ2WjdKWGVKZzg2RkhvcF9SbW9vM3J1dkN6Y3FFVFZ5Vzd2WjFaSkRGSndrOXgwYnN2RWlSMTZrRWI4NHVzMVM2VHRsaEZ5dDYtZzJfVWpSdlF6NDg1QQ?oc=5",
-      "pubDate": "2026-12-21T00:14:00.000Z",
-      "source": "데일리e뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, '더 퍼스트 룩 2027' 예고 영상 공개…차세대 TV 기대감 - 빅데이터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWjlKM0d2Q0p4SFYyeUs3YkxTZ3VmZk9objdCclBNRDFyQVFRZEdQU0cyNkZMYjRzcVB2dEYxelJaQXM4Zk12RHg3VGRMWlE2MUR4Y01xc0hrSWZQU0VWdWlNc2lLa3JzT20wQjQxUl9Nczl3WVpDUUUwb0U?oc=5",
-      "pubDate": "2026-12-21T00:13:37.000Z",
-      "source": "빅데이터뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "아산시, 삼성전자 임직원 대상 지역 상권 홍보 확대 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OcWlqYk9Nc2V5NTNhSDR5clg3TGxVMmVud3RXS29sbkRFeFNuNkg4MnBoajVwblJEMWVpX0tPaUZRajJEOTFkOS1RRUlkS1JqS0ZFbWxObjVQWWvSAWBBVV95cUxNY21Cci12eEg4Q1ZnQzhoUDZpdmEzc0I0R0t3QzhpOXluaWpNZHpVTmxmZi1FRzRVR3JRNHZ0RFg4ZmdCcnplcDdLb3pzVW9TdzgzQUVxREpZWXkyLUVhdmQ?oc=5",
-      "pubDate": "2026-12-21T00:12:58.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, CES ‘더 퍼스트 룩’ 앞두고 차세대 TV 예고 영상 - 아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nRFZVVEp6ZGktNW9QLWNTX1U5aFU3VGVTSkZxWDdpbkpfRmk5Rk1UanlRY0YzM2NuczhLSHhTcV8tangzNFhac0NMUHJHZVI0SHFLMURqRnhWUmlYSkw1WFo0VG5JTWdNeU5VTmZR?oc=5",
-      "pubDate": "2026-12-21T00:07:17.000Z",
-      "source": "아시아투데이",
-      "kind": "news"
-    },
-    {
-      "title": "미국, 중국 반도체 생산능력까지 통제 강화…삼성·SK하이닉스에 닥친 이중 위험 - 시사프리즘",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVUGNWR2IxclllTXZoN3pkd3NxS0pxUDU1THJvUGM4aUZzdVpOazFJakU1V1Q3RXpVTzdCWWVrdnpHaUVZVXdTNDNmbkN6QTBhWXAtTHU3dFp3M1Vpanl6RTc4QldxaFBU?oc=5",
-      "pubDate": "2026-12-21T00:04:03.000Z",
-      "source": "시사프리즘",
-      "kind": "news"
-    },
-    {
-      "title": "[특징주] 삼성전자·SK하이닉스, 美 증시 훈풍에 동반 상승 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tT3p3dk9wMGhWWThFUXR6NjVkYk56REktQ0FmS3A0dXpXUkhmdXpFcTRkckpScW4zM2J1X3BMT1pjMFJrMnBRdUEwVEhsZ25ibzRSYjhtd1lFZw?oc=5",
-      "pubDate": "2026-12-21T00:03:00.000Z",
-      "source": "브릿지경제",
-      "kind": "news"
-    },
-    {
-      "title": "[연말기획 / 반도체 호황의 몫 ②] '투명한 성과금' 요구···사정 달랐던 삼성전자·SK하이닉스 - 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UcElRMkpuVTZiMmJSM1dIc3B2X2pRTVJMSFdWaUI1MWZMVV9IU1hxdzVDVUVabzNZaEF5UnQ0VEI3NU92YVM1Wk52Q3RKZktDaFAtcHE0OEx2ZjlpdHVJbE4wYjhOZzQ4WXc?oc=5",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "source": "서울파이낸스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 HBM 비중 63% 전망…전체 이익은 감소 가능성 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSFpYRGdEMVdHeVhscFBzUW9IMURQUjFTNGxpUmVJUXU3TE96UGhQeW5JcExrc1lZU0ZORmVwYkhTSjZQN2J1NVVoU2NrYzBFYldvTE9UQWJFTUNiLUUyVkNuTWk?oc=5",
-      "pubDate": "2026-12-20T23:54:45.000Z",
-      "source": "매일일보",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘AI TV’ 다음 시대 연다…내달 4일 신제품 공개 - 뉴스퀘스트",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NM09yclhqOGZ1SzNYS1BNREJ2clpRMUFMT21sRUw3OUpQdkVEYlBCanBJLThvVWN3dmhJZHJ3SnprYXlNV3FoY0M3OWVYWDhrTWp4T05OY2FUOEdHY2VUWnJBZXJBMC1pT3NKLVBfOA?oc=5",
-      "pubDate": "2026-12-20T23:52:18.000Z",
-      "source": "뉴스퀘스트",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘더 퍼스트 룩 2027’ 앞두고 TV 신제품 예고 영상 공개 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWVaQUNWNFgyMHVLS2JpRjVEdU8zLWhrY2hQRnc2MVlOVDNUbmNoTzR1MGVISEcxYUV6dlJtcWdqalRBdFA5RzVHWVZvajlxQnk3cDNPX1ltc3dCRnNGOExpRjBLeElSclR5cE1LTVdTOVJKekJHS2VmQ0dhejlYOW930gGWAUFVX3lxTE5RYlpfSVJVQnZobGtOR3N1aVZLeVczRzRwS3NLMUpxTkVnME1PWHIwOHoyVE9oMllFSC1SSnVlQTFXRjg1R0pJRGUzRC0tU3FZY1prbE43d2JfNjY2ZWNZNDlEME9POElvV1VhX3NzbDJDdW5famJ4M3BNOEVER1VQbVNmbnV0MzEwS3RLODVCcmxMUmxyZw?oc=5",
-      "pubDate": "2026-12-20T23:52:00.000Z",
-      "source": "Chosunbiz",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, ‘더 퍼스트 룩 2027’ 예고…‘TV의 다음 시대를 열다’ 주제 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1neE00UTA5cXd2bHJNZzZ1OG1UQ1VYSm5JNTJLeEl1cVR4VW9Ed0liamRaSUZwdmxOWXFFUHdmWVhYcGFhSXBhZ2NONlNlZ243THViQkYxeUI1QQ?oc=5",
-      "pubDate": "2026-12-20T23:50:00.000Z",
-      "source": "브릿지경제",
-      "kind": "news"
-    },
-    {
-      "title": "'CES 2027' 삼성전자, 차세대 TV 예고 영상 공개 - 신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQ2k2X3g5dTcyZUEyRHZna25oOE40TkNMTVlBVmVRM0IzOWRWQlF6eDRDdHNxdk1la2pVOGNBMGhXUUg4VFlCSC1RV2FWQWdoU25tOHV1Smx2WDhoWEZZMUZEYXJxY0J5S0JqVDFiM08?oc=5",
-      "pubDate": "2026-12-20T23:48:58.000Z",
-      "source": "신아일보",
-      "kind": "news"
-    },
-    {
-      "title": "아산시, 삼성전자 임직원 대상 ‘지역 상권 홍보’ 확대 - 충남일보",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VVURmSVFNTGIxbnE3LTRGcHlydE5SbjZFbER5aHN4Q09jSXhDMkxNeXUxbDZ2UTV4bnpLbHA1TGRWU051Sl9Pcml0TzN6UTVIajBhU0xrQTkzY0l3ODUzRHFMcWxXdURQMnZ6aG1DaVJFT2s?oc=5",
-      "pubDate": "2026-12-20T23:46:03.000Z",
-      "source": "충남일보",
-      "kind": "news"
-    },
-    {
-      "title": "AI 훈풍 탄 삼성·SK하이닉스, 올해 설비투자 120조원대 '초격차 속도전' - 타임뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVVNheUMyVFpJREFIYk5fUG1QYW5wN3E2Uy13WWZNVGI4cGpoeG1ZdEE4SXhrYXkyYU5FenRQNU9VTTk0TTZ0YnJaS0d5S3U3c3NBeA?oc=5",
-      "pubDate": "2026-12-20T23:42:23.000Z",
-      "source": "타임뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "시대별 TV 혁신사례…삼성전자, '더 퍼스트 룩 2027' 예고영상 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZkQ2ZDlhQjFHRlBkTGgxQjRXNkMxcjRocC0wckN2VVM0cWk1YkF4X0N2bzIwd1o4OUJUTFNJM1UwLThoNXRQMXpSRkg4Vk1qN2NOY0F2aDMyeEXSAWBBVV95cUxPZ0h3cWFJSjNqN2dBaVBPZ0lITlZUQnR2VHEtZGNxMS12bDdQZWhHbXY2SG1TWVhEZ1hOQncybDAzOVRzM3dPMzdUcHhSS0hrYjZOUzhQUDJiTnJraGE2Ymc?oc=5",
-      "pubDate": "2026-12-20T23:40:56.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, CES 2027 앞두고 차세대 TV 예고…AI 혁신 강조 - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsT2YzX1JmNFFqZVhPc3FKQ2tPNGhSUFluYmM2MDNCelhING42NXRwTDZfQ2dlNW0ySkV6aEg4Rm9ENWJNWnJHQ3h2b3l6anQwaDZSMA?oc=5",
-      "pubDate": "2026-12-20T23:32:00.000Z",
-      "source": "이투데이",
-      "kind": "news"
-    },
-    {
-      "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···AI가 바꾼 반도체 지형 - 폴리뉴스 Polinews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQm5VLTk1d0U2bFJNVXFzaFlLRHhRZVpkWk12WkRfNkUydXV2eG9jSTFmbnF4bnVCNDBSNHR1OXJpMDAtbzYta09BQnYxVllRclFiZHc0UmZnaGNIZXhsTWZDZU9ZOEtVR2xyLXBn?oc=5",
-      "pubDate": "2026-12-20T23:30:00.000Z",
-      "source": "폴리뉴스 Polinews",
-      "kind": "news"
-    },
-    {
-      "title": "외국인 230조원 팔아치웠는데…삼성전자 추가 자사주 매입에 쏠리는 눈 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GVm5YeGxzeFVNWFJPelY2dVdtdWdPaGlXVkJrcGhoeGF1MEhkU0JmQVlhUE5xTk1ScTU0cjJYM2pPXzM0NnBGOE1EMUtQaVZrREpmdHMtb2dDcnJfNnhFY0tpdm5fY3h1MVJVOVNR?oc=5",
-      "pubDate": "2026-12-20T23:30:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "삼성·SK하이닉스, 올해 설비투자 120조 쏟아붓는다 - 서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOVQ3N2psTHFXU2JkN2tRbmlWc0FFMkxMZDU2WjdnblBYWHRLNFAtZmo5YUllRkZwWGRfanlONWRfaVpCTXZoUm9USWRaOHhHdFEzU2Y2bjBDOGNBdGd2Q2N2MGY?oc=5",
-      "pubDate": "2026-12-20T23:28:52.000Z",
-      "source": "서울경제TV",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개 - 전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zY2Vnc0ZUeUJ1TVhGRFVXSm1PdjktV3dSb09TdkdjV3pEMDVGaGd1Y2JRT2UxbGpEZ282YkExc0t6cGRTeXMxSkFBQU95QQ?oc=5",
-      "pubDate": "2026-12-20T23:24:54.000Z",
-      "source": "전자신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 위해 관계 기관과 상생 협약 체결 - 서남투데이",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13aFdmZ2ppOE1BR1JoRkhnMzFmUmM4M3FGTUNybFU0bXFmdGZ6U1ZHWTdjWE9Jcm1BalZnYl9MV2pIVlRqWFRqU21QZVNmUFhaVzVQVTFiWXhQUQ?oc=5",
-      "pubDate": "2026-12-20T23:16:25.000Z",
-      "source": "서남투데이",
-      "kind": "news"
-    },
-    {
       "title": "[2026 증시 실록] 5월호 국내편 | 8,000 찍고 6% 급락…‘200만 닉스’와 코스닥의 역주행 - https://www.theconnectmoney.com/",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MZ0Vqdlo3aDNEZkpyYjJiX2FLLTFrMlVtVVdDRnVRVkY1Q1BZYmwzQzQ1QVV0N1YxcnNkNzUwVDRwb2o3bG1OMllkUXJNZFJsX3otSDlQXzFNS283WDZRaQ?oc=5",
       "pubDate": "2026-12-20T23:16:00.000Z",
@@ -612,17 +801,17 @@
       "kind": "news"
     },
     {
-      "title": "삼성전자, CES 2027서 차세대 AI TV 공개 예고…혁신 역사 담아 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaGNWZ2JQNF9kdTJKQ0xLdmp0b3k0a19TbDJ2LXpTYzV5X2tJbVNZamRXNUtCaW1OcVBZcUd6Z2VRWXozcHNQOGxJYVdjMEF6bU5IbGFhTWthbXIyQ0lGcXJ0bEU4RS03Um0wRUNhczFvM3JYdno5Szd0d0FsTmM5d3NKVm0?oc=5",
-      "pubDate": "2026-12-20T23:15:09.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
       "title": "[박정식의 국내 주식시황] 외국인 11일째 팔아도 코스피 버텼다…5200선 반등 기대 - 뉴스퀘스트",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EaDZTaUVhQzJLa3RwNjFNNVNFSjQtcWFPa18zLUh4MV83TWhTY3FpWGpyYmhmMWRhME9yUV9CbjZIXzFFRjJuYnZkTEVOYzdtS3RYY2pWUkx6WG02dkE1S0lxc2pYNXQwR1p0Mm1iRQ?oc=5",
       "pubDate": "2026-12-20T23:09:45.000Z",
       "source": "뉴스퀘스트",
+      "kind": "news"
+    },
+    {
+      "title": "[1221개장체크] 美 증시, AI 관련주 및 대형 기술주 저가 매수세 유입 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tUWw0NExKbFJrbUMxS1MxZUVremdlWVZ1MTY5S2h4NVZjNHpGREdHMGZhVm0yNGNCbU9oX3psbFpreS04QVo3LXRyOG5BU084WlQ0MFBNLWczVkRGdU5QZzE4TEZLZWVLWWE2NlBDaWlJcC1CTHc?oc=5",
+      "pubDate": "2026-12-20T23:02:49.000Z",
+      "source": "인포스탁데일리",
       "kind": "news"
     },
     {
@@ -640,41 +829,6 @@
       "kind": "news"
     },
     {
-      "title": "KB증권 “메모리 공급 부족 2028년까지 지속…삼성전자·SK하이닉스 최선호주” - 팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWHlXRWZKQ2h5SHB5WXRfOWYyazdJaTJtS011c0tXQjZVcTEyTnhtSGhUdXNxV1BkOFMta2JNZkM0LWdicjNFd2l0dmFCTWhYeHl6M2NxdVAtZ1ZKUTVFem1sQkdvQkxrNXhFb0Nn0gFyQVVfeXFMTUZieUxUOFhRb1FLVzVVVExpbDk3LUoyUHhsLU1fTlpXTl9RQTJyZzFHTWl4U1FYbWx2bkZVdlFyMHJrSTlvLTRaR3pxNDl2REt6N2l0Rnp5VDAwYzZXMS03N2w3bk01V0FsVUxvY2tpQnV3?oc=5",
-      "pubDate": "2026-12-20T22:39:13.000Z",
-      "source": "팝콘뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...AI 수요 대응 총력 - M이코노미뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zWGxmNGhvcTR2STJEWHk2SEl1RF8zWkpHYUdVbDlQVjBFYlpSRXZnazM2ZThFQ2ZrOE04N2JLSDJLdElPc294RUNiMVQ0cGhFZFlZVno2UWtTeTFicTFaa0t4emFNRGs?oc=5",
-      "pubDate": "2026-12-20T22:36:25.000Z",
-      "source": "M이코노미뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "[증시키워드] 삼성전자·SK하이닉스 혼조…안랩 5%대 급등·두산에너빌리티 원전 수주 기대 - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RWlRiSEZqU3pxY2ZxQXJHN2dZeEJxZ0RUeEhZSjRZSUd5bHU0dm9EMl9RYzJCNnVMRkhwSTVRYW9pNnVGOHdHenBlaElRTFcyelZDaw?oc=5",
-      "pubDate": "2026-12-20T22:30:00.000Z",
-      "source": "이투데이",
-      "kind": "news"
-    },
-    {
-      "title": "[주간증시전망] 삼성전자 '이익 70% 하향' 반영…코스피 5000선 수성 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2d0I4cjUxNlNDZXBNbXE2TU53UVdodHM5UmZGVmxoNnphU3dNOTFCeTZnQUNMZHRGOG1UdER1d0RIa2swNkR6Rkh0aVUzQmxLamdJcmhUUmdVekQ4dkhHak5oZlNjNFNo?oc=5",
-      "pubDate": "2026-12-20T22:30:00.000Z",
-      "source": "자본시장뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 100주에 배당금 200만원…지금 사면 못 받지만 결산배당 남았다 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfZlVGZUotR0dqOTNSOEd2aXdSNWh0MEMxckMyUDI1SkdjTlBZRFZoMjVIZW5IODNseUxqUWxpTnA4a1V3a2FUMHQ0RURxR3R6UVM0Sm8xeUs1UTYybUxhUGtzZm1lVUx4R1BEOUxn?oc=5",
-      "pubDate": "2026-12-20T22:30:00.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
       "title": "코스피·코스닥 전 거래일(18일) 주요공시는...하림식품, 200억원 주주배정 유상증자 결정 - 핀포인트뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2VnRUhmNzdLd2NpSnFyUDdySnVqUkRUX1FRRzZmd2htb3lOdjEybFA2Ulp4a1h6a1h5VzZheWg5QjdfNTRuY1pLSi0xV3lhUWxkZVZXM0RyeVBSb2cxQXlJT21CTVpJNE9qQTJxeVRXdEnSAXdBVV95cUxNbmM2aWdDWWw2UHBXb1ViaXRzY3QxN2RVUHdwcFBjUE5OaGhqTzlfNVp1NVJmcjQyX3VYSm1VaXpRdnluaTJDTlFrQjNreTNBb0xDRU5VeWdsMUxDeWlFdWotY1BiSWpfMUh4Ymc1d292aXQxMDFLdw?oc=5",
       "pubDate": "2026-12-20T22:09:22.000Z",
@@ -682,164 +836,10 @@
       "kind": "news"
     },
     {
-      "title": "[국장방향예측] 코스피 1.67%↑ SK하이닉스 1.13%↑ - 디지털애셋",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vdDMtT3JnVFFEekhTUy16MFZ6VF9vNXpxMzNVeC1sZDA2cGJ0V1F0NEc3R2dZS1N3Z25sTE1wN3lweHFWSXg4WHVfX1RUN2RMY1ZvWEZWN3R5a3VGQXJTZ00wQmJCUWZvWlNTaTN0M1V3UQ?oc=5",
-      "pubDate": "2026-12-20T22:05:00.000Z",
-      "source": "디지털애셋",
-      "kind": "news"
-    },
-    {
-      "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유 - 딜사이트",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jZDIwTV9NM0d2QkNFWEV4Rlh6aXo1c3FvT0NTaFlGV3JjcnozTk1YMDlTQmJRQW12NUgxX00yV2EwZTlXQ1BVV2htNHBKaDA?oc=5",
-      "pubDate": "2026-12-20T22:00:00.000Z",
-      "source": "딜사이트",
-      "kind": "news"
-    },
-    {
-      "title": "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터] - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERHJJZzBSUG9rRTNVeWNqVXNDdVJCY2xTWVRjNVh3M1lnVDZ4VUNvSXNHbzBUbk1LbVZiSl96ZXdWOHFXM19FWUw2Y251XzdNTmNqSG5FNXFXUQ?oc=5",
-      "pubDate": "2026-12-20T21:30:02.000Z",
-      "source": "한국경제",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZWdEZkNpMXFUTlZHY0d4bVBybmNvOXNxMFc0ai1TNUVTbVQ5cHF1blRGQ0xWNWt3S1BkbU9MQjJ1ei04OUhpV2sxWFQzOWVLOWJ5bGxpRXktYjTSAWBBVV95cUxQYllzay1NMUdya18tY21DenJ0S2cya2JsTFhRcEYyVDlVZGlDdHRORjZZdy0tUjh6VDU3SzNhUlJHd1dLam9zMzdaSm9yWWd1ZDhQOV9Nb0NJa0Y2OUlTZE4?oc=5",
-      "pubDate": "2026-12-20T21:09:00.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M1NlNmxYUUhsQlcxcFZKNmNGZG9wdVV6andhN3FQUmdodVlyQTk5WkJ5elE5UFFHSU5lUVVfdndiRFIyVENYNWREV2w4N21Fc19Fbk84WHVmS3PSAWBBVV95cUxQVlczekd3aHNXcTZETkJlUjdOQVJKU0YzYm9tdnU5MFRURUs3aWFnakJoWXdPMUkzY0tjblRRS0NGYzZzdkN5UVAzS2x4UmxPeDZwZFZ5QXlPTjBUcnNVeFo?oc=5",
-      "pubDate": "2026-12-20T21:01:00.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "삼성전자, BTS 자카르타 공연서 갤럭시 체험 행사 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR1pqby1UVkdxZjhUQU1udUZJbFZLNldsNVg2dUx6QXhSTTBzSlJDWkdOWVZhS0dHWmZPdlFUc0FhLWljcElGYkJVVzdaVFhsaHRnN3NyVEszNWc1MlBmSE9laTMtclZ0U1FXWkRZekhKeUs3Mkd3cWRLRzhRbnA2anZ3?oc=5",
-      "pubDate": "2026-12-20T19:42:24.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "pubDate": "2026-12-20T17:39:54.000Z",
-      "source": "CNBC",
-      "kind": "overseas"
-    },
-    {
-      "title": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-      "pubDate": "2026-12-20T17:26:05.000Z",
-      "source": "Bloomberg.com",
-      "kind": "overseas"
-    },
-    {
       "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmp0Q3Z2WmNpN1g1UzlubWN4cVZaX3ZHdURlRDRORk1oOXROZFY3alZVREV2eVZCcVVWUHo5R1dIVnFPbTJKdHpxelBjMVdPMVVQdHlTQk5VTkZOTzN5d2czOXFpZGxnUVMyak1MVkdIUUJfUEtOUHUzbUQ3T2xsWDVORkNDS2QtSDdmYlZub09IQU82d0tNeEJpdVZfeVE?oc=5",
       "pubDate": "2026-12-20T17:13:00.000Z",
       "source": "24/7 Wall St.",
-      "kind": "overseas"
-    },
-    {
-      "title": "Pete Davidson returns to ‘SNL’ to mock Howard Lutnick’s chip smuggling testimony - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmIwQzFnU1JWa2x6Z3gyYi1ycHVwZUFNd0FaQmZsUVlqSXB2bExjb2s3WDl0RDBlMmdxcW16ektTc1FmV1l6X0hNMndhX3RNOEdYS0NfSGhQN3BZNkRuRzF0R1FKRU9ySC0tQUhrSHIxVUhvMjhUUWpPS1p5a041a3ZET0htNkk3WWN2TW85SW9rSXE0TWZ3M1BvMXVPOFpRNXdnNk0tczc?oc=5",
-      "pubDate": "2026-12-20T16:13:00.000Z",
-      "source": "Business Insider",
-      "kind": "overseas"
-    },
-    {
-      "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWWVhUEY4NDdmYm1XNjJ0MFFHaC1LaUlBVEE5ODZMdTFUNERhVXJ6enM5RWY5aThidURCYlRmeGowUnhUcFZBZ1lIa2lnNWZDM0ZCYW9BR0txYm5EZ2ZhctIBeEFVX3lxTE1mbzlSd3RISmJJZGVack1GV19fM09NQjRsMlJJalJycGtydXB6T0RRekNReVlVb3VCbTEzZFVOY08xTjJ2Mnp4NGtTSkk2VGd6WUFhYkN0T3prU0VXakx4TlBPLWsxTHkwS0RuYVVnSU1JSTBLM3pTOA?oc=5",
-      "pubDate": "2026-12-20T15:00:00.000Z",
-      "source": "뉴시스",
-      "kind": "news"
-    },
-    {
-      "title": "This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
-      "pubDate": "2026-12-20T14:19:40.000Z",
-      "source": "Seeking Alpha",
-      "kind": "overseas"
-    },
-    {
-      "title": "Philadelphia Semiconductor Index Returns to Technical Bull Market as U.S. Stocks Stage Strongest Three-Day Rally of the Year - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2R3JjdGVpT3U5cUFpRzBwVzd0aFh0Z296V09LV3IxV1BGRldtSi1kZkZhUU1LTDVHdjJJVVF0bDFNelpHRlpHbnVwemJSTU1GUHE5bjlKR1Q3ZnNDWVlVcDJrTmlqdnNXVTR6RHp2MGhPbExmYXc?oc=5",
-      "pubDate": "2026-12-20T04:55:00.000Z",
-      "source": "BigGo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTBPWHZqREJKb3JRS1VLYmd3VjE3b29lT0x2YkZZeTRBallPU1hHSHpqZjF4dTN6RFF0V2hUZl93UjJIb0E3UWZvSVRaRDRLQnRXSi1NbHhOeWhXcnpKWTBrNE9HeHdiMERxa3BYREV2NnJkZ1NKbmt0LUUtUWdDcFhSUGF5NEhkclZoaUl3QVc?oc=5",
-      "pubDate": "2026-12-20T02:03:00.000Z",
-      "source": "Yahoo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajVtbDEzeFpHeHlSekZibW9ZUkFpeThOTXFqc2haTlVudW5VdGdYQlZjNUF4aVdtWmNTSlZtTGtzWGNuSlZLdGRDVFRwdWdZSnpFVFlnQ0ZscHZ0OWV5Vmp0OFJ1UzliWHNWLWpFZmFpaDJMbDFTTHU3a05DYndyTkgwaERJWVZiVnpCd25Wd0tGQVNYZ0xPdTgwRHVqWVhjMklHMHJIMGoxcGxoZk5SbnlCSmtDS3lEZzhHMTZWYnFJX1dVSDlaSFl6WlhFUXFmcUNJZXpYMDdDLVczcm5SYkgwTVUwaWh0LWdUWERNY2R6b2ls?oc=5",
-      "pubDate": "2026-12-19T23:30:01.000Z",
-      "source": "The Motley Fool",
-      "kind": "overseas"
-    },
-    {
-      "title": "올해 신규 ETF 키워드 '국내·반도체'→'미국·채권혼합' - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMXd1TFRRNFI2YmJfeFJFLWZvZHAydEVWTldCQ1hxeWxBcnlnYUU2TkJsRXpwN2Y5dkVYRzR0YUdqVk9ndmNPTEh5eEs4aFUxMlpQVGgtY3BZNlHSAWBBVV95cUxOd25qM2VVTVZ5b3hPbE1uaTVZWmdicUhaaWlJeUQyNzFFNWhhMUxWOUFqYVE2X2xWTDdDcXA0bFpqLXlhSzlTM0d2RXVHVGZtcFJMSGhGYjlhUFlUNzJPeW0?oc=5",
-      "pubDate": "2026-12-19T21:20:01.000Z",
-      "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWJIY1JmcTNtSUxBdF90WHZwZ3FfNzByT3hwa3JEMktmNEhLbEN3MjB2ZzVlRUlIdHEtamMxUlAwTDl6WjVVeFQ0NEVnT0ZqR1BFUWVfdlNaVU1fbm5LemozRWNMcVlLUlJOSUYxYlF6YWE0ZDVDZmdYYnBubTBoUXlhS3plUS1JX3VLMnVpclBmclRi?oc=5",
-      "pubDate": "2026-12-19T16:09:52.000Z",
-      "source": "Yahoo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "[비즈토크] 李 \"한국 주식 지금이 가장 쌀 때\" 발언 무색…코스피 5000선 붕괴 - 경제 | 기사 - 더팩트",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnV2lKM05VSTVUN2kyZTVzQXdRR2NoV2MyRUR4WENDYXByVFJLY0pBMFNKR0JhcWV2TTdpS0NoaTR2bndJbTNiZWplYlV2UFhDbVUycGdyMmp4Zw?oc=5",
-      "pubDate": "2026-12-19T15:00:03.000Z",
-      "source": "더팩트",
-      "kind": "news"
-    },
-    {
-      "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
-      "pubDate": "2026-12-19T13:00:29.000Z",
-      "source": "Seeking Alpha",
-      "kind": "overseas"
-    },
-    {
-      "title": "US stocks close higher for third day but Micron weighs on chip rally - The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWEtdlpGclBkSmJ0Uk84ZFhsVXhUbjBIdXFaS25OQnpseVlEMnRodDBOSnlaZGFpN0I0WXFLYm4wUHNWTkwtUjduTVhUQXhUX3RZTGtQZk5vOElNenJ3eEhLWHl5dGtiLWotSERsdmNLRmJZNzNfTUtWYzBUWk1Fci01RkZjN2lCWHlZUTBOb0N6SmpmMXg3TXU4VjRuYTQxQnFLa1cxRHh2dDNjODZHZktzU3pzVEtPLWNqejFoOEx3TWlCVVYtTmlhWVlWYTVx?oc=5",
-      "pubDate": "2026-12-19T00:19:00.000Z",
-      "source": "The Business Times",
-      "kind": "overseas"
-    },
-    {
-      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-      "pubDate": "2026-12-18T21:49:00.000Z",
-      "source": "WSJ",
-      "kind": "overseas"
-    },
-    {
-      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ESjBlRGpDQXhyQTFJSTNwY08zMnRrcVpJNTJlUkJpU0twRFF0M0FDT2sxempYcW96azJ0VUEtNkxXUjVOX2pGZ0ZHcnkwak13?oc=5",
-      "pubDate": "2026-12-18T21:00:02.000Z",
-      "source": "Yahoo! Finance Canada",
-      "kind": "overseas"
-    },
-    {
-      "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off? - investingLive",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3FJT1VDMFl5YmowWkUwdksxaG5QSjVjTjdacC1paGdiRi0yT1R0b2lBbHZLV09fRXNLYkc2OEN1dGxsTXBsOElqYnlRd0gzQnk4MHRyajZtOEpFcW9aOWFrcmJRaENhTG9NWFU2S2dFcXZVdHc5aUJyZUJQT0Q2dWxIZVQzRkZWaFBQXzlmUmtULWRicVotaGxLMHBrSnZTUFlKRF8tb3FldVNHTWVGdlVB?oc=5",
-      "pubDate": "2026-12-18T14:14:51.000Z",
-      "source": "investingLive",
       "kind": "overseas"
     }
   ],
@@ -867,7 +867,7 @@
     {
       "name": "미국 시장",
       "ok": true,
-      "n": 104
+      "n": 102
     }
   ]
 }
