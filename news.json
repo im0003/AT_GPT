@@ -1,12 +1,355 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:40:30.734Z",
+  "updatedAt": "2026-12-25T03:13:58.250Z",
   "items": [
     {
-      "title": "국민연금, 국내주식 한도 낮춘다 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
-      "pubDate": "2026-12-24T13:36:54.000Z",
+      "title": "오산시의회·삼성전자, 하수처리수 재이용 점검…오산천 수질·수온 영향 집중 논의 - 경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YV0lJbjdNblY3OGtjWDBhTTl3SFo2NmNDNlNiVk90TGpaTUY0WXJEaGdKLWdrbV95dWxPdkhQbzR2SU5SN1NHTGNCSkhPR0RSX3puWDhQV2Qwa1E3SEVCTnVn?oc=5",
+      "pubDate": "2026-12-25T02:34:10.000Z",
+      "source": "경기신문",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입 - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIem1VckpPdFllY29HRy1yQktISGVnZXdaMDlQVHNqU2VSU0RhcHBTUGpSdFJNUFpwVklNSmFWa2NFcGZjY1VpeGFsZDZzamUz?oc=5",
+      "pubDate": "2026-12-25T02:12:38.000Z",
+      "source": "문화일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 서남아총괄 박종범 인도 당국에 소환, OLED TV 부품 '관세 탈루' 의혹 관련 - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4eHVZOGJVUXVGM2p1eEFXNDk1U0swY3VZQ2dnSmtoeXZiZGtGNU5pSEVQVll5UEhBUzJzdG5OX1RyVmptUjhqV3k0UnhGZzhjS0tLTmZ1d1NfXzh5MWl0d3l6Zk1NMm5sSjR2REpILUVDeGc?oc=5",
+      "pubDate": "2026-12-25T01:53:03.000Z",
+      "source": "비즈니스포스트",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스 지금 1000만원씩 사면…내년에 받을 배당금 얼마나 될까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZlEtQU9JdWg5bDVnQmxlakozUW1DeG05SmN3czJSaFZWdnF1UVMwUXItMXBya0V3QkNGMmxhV1dSUFVaNjkwUXh3QUZ3T2d0YnZxaWs2Qk81MTROV2t4MFJOdk1BM09sbkpYNUZ3?oc=5",
+      "pubDate": "2026-12-25T01:30:00.000Z",
+      "source": "데일리25",
+      "kind": "news"
+    },
+    {
+      "title": "비에이치, 2027년 로봇 사업 본격화…삼성전자·북미 휴머노이드 고객 확보 기대 - 로봇신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHY1dTVFVSbTh2ZE16Q3Boa1hESXdtUTBoZ19Qa1k0aUplUGpRRDBqV0tkU2VTU0hJc3M4d2hkeE45VldJWnpiblRIeHpvMUZ1RjIyU3VtTzd2Y09JRWM2ZkRNNmNxZm9FUURzRA?oc=5",
+      "pubDate": "2026-12-25T01:19:19.000Z",
+      "source": "로봇신문",
+      "kind": "news"
+    },
+    {
+      "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw?oc=5",
+      "pubDate": "2026-12-25T01:16:13.000Z",
+      "source": "핀포인트뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스 외국인 1.1조 팔 때 기관 2.3조 샀다…반등 신호일까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
+      "pubDate": "2026-12-25T01:00:00.000Z",
+      "source": "데일리25",
+      "kind": "news"
+    },
+    {
+      "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽는 반도체 공급망 전략 - 청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSGdGQnhiZUcxZFQyVFlKcDEwTmlvSlhFa0hwLW8tNVpEWm5uTGJSRWpCSkNxTk9OQ2tHTVRCR2xzRV9hLTBhTEJoRmI4MUIwLURjT2x6UEhfV1Y1UXBFWk45X1RVR0U?oc=5",
+      "pubDate": "2026-12-25T01:00:00.000Z",
+      "source": "청년일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 印 정부와 잇단 세금 마찰⋯인도 당국, 현지 고위 임원 소환 조사 - 엠투데이",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JTERDaGJwWGRXWmJFRWpsdEFuWlhtUDRPWS12TlNTbkIwemdGZUM2SVZnWjN3ZmkyWUdwQVJIQVUwZkpWYlZrNUJoOFFROF8tNTdGTjZTNW9nU0lBY0dXMmI1dVVpY1c2eUdGa2Z0NA?oc=5",
+      "pubDate": "2026-12-25T00:49:01.000Z",
+      "source": "엠투데이",
+      "kind": "news"
+    },
+    {
+      "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥' - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wZlFwcDFkdFQ5UXplRGJyQUw1WnlQTnM4N29DanNIMWx4NTdHZmxWYUdBZ0R1SXgtVm51bE1OZnA2eUlURG9neThFd1NzaTdsM185dkF3SnBCWE9zLUZwUmZTNmE0dUpqRmtjQ2xuNUM4Q1U?oc=5",
+      "pubDate": "2026-12-25T00:46:42.000Z",
+      "source": "마켓인",
+      "kind": "news"
+    },
+    {
+      "title": "삼성·SK하이닉스 성과급 60조…환율 움직일 진짜 달러는 얼마 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMng4QWstclBrZ1RfdFhPVVA5bDVKazdxUDhOUFRQYkhIRVRTY1BuYjFqbkZCZVl1djZSN014LXBzd1pvLXZIZTVuQXpBZEdHdl9zTlZjR2FqVzk2NURhUDJYdG1HaDhaaUE?oc=5",
+      "pubDate": "2026-12-25T00:38:35.000Z",
+      "source": "OBC 뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+      "pubDate": "2026-12-25T00:04:02.000Z",
       "source": "한국경제",
+      "kind": "news"
+    },
+    {
+      "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdFRCOHRZN0ZWdlVWNzVPcG81c04yX1kzWFJ0Zmd4WlRMb2JuZUtad1cxdGhhOTNEbDlHNFhUT085ZzFJV2Q1NjliRGZRT0NIcnR0UmxFbnMtVEUzZnBNOVRic2o?oc=5",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "source": "디지털데일리",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·브로드컴부터 삼성전기·LG이노텍까지…AI 칩 병목, 후공정에 By FinancialPost - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PWkZHOHJ3cVVzRXRuYWNwNEdhdFBYd3FrODFobFItR3ZsYzNpem8xcTZ0aFZ2VVZCcjNxUmg2c1NvaHpVTzF5T2t4MmlLNnJITGhLYjBXSmhwZGpUZ0oyZ2hHNGdJU0JEbmRjLXNQMEM?oc=5",
+      "pubDate": "2026-12-24T23:58:00.000Z",
+      "source": "Investing.com 한국어",
+      "kind": "news"
+    },
+    {
+      "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMk5SUzNyd25YaXZNLXVEX2tUZFcwR3ZwZUxOSnRJTXJXbkpVS0FFeHpjVHV5ZGg1bXhMV21SdllJUVMyR0FISVRhd0ZVN1MwZV9EOWs2SGh4TTJ0WHlMYTNsT2hueU02c3NtdGp0WjF0SkY2U01JUEhnZ21WM1NWWXo1SE90eU8zVkFWbGhUSmF0VGxoMkRrcm81Wk9pUdIBowFBVV95cUxOR0s5NkpCWWFkb1hDUFM1dHVHdWpaLWlUN1FrakZCVjNydm9CQjU3OWliaFNHU0wxRTY5NmprM2xRLXdwTmxNQVBJNm1uaHozSFhlVU9lSEpHbEhPNTh4U2NvRnZJTVNWSlpxd3ZEUktEZVJiTXNqbnNJWU9uX2t2dE1iYkJ4Y01ySnVydE9uQ2hhaUYwYlE3ZmxUczFuUzlnekRR?oc=5",
+      "pubDate": "2026-12-24T23:41:00.000Z",
+      "source": "The Hill",
+      "kind": "overseas"
+    },
+    {
+      "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락 - 제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+      "pubDate": "2026-12-24T23:39:55.000Z",
+      "source": "제민일보",
+      "kind": "news"
+    },
+    {
+      "title": "‘SK하이닉스만 잘나가는 줄 알았더니’…소재 계열사도 ‘훈풍’, 내년 매입액 5000억원 육박[비즈360] - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RWTQ5WUZmb2xNel9zRFA4THd5R2E4blZua0xTUVpaaGRCa1loX3k1YnpmaUdiN1AwYzhQSWMxTG16NjRhMFg2X3RiNUhzc2V5U2VSdlhn?oc=5",
+      "pubDate": "2026-12-24T23:30:00.000Z",
+      "source": "헤럴드경제",
+      "kind": "news"
+    },
+    {
+      "title": "[2026 증시 실록] 9월호 국내편 | 오픈AI 훈풍에 7,000선…추석 지나 금리 충격 - https://www.theconnectmoney.com/",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWWZPbXZOV0lRRGE0RDVzMEVCWHBzeFVYUTBXSmF4Vkc5ZTBYSG1fS1dZdzNwRTgxTDB1eEVnVXoyWlFZbHJ3eXE1ZFRFam5OeFVtTk1pRkNKNGd3emtpYg?oc=5",
+      "pubDate": "2026-12-24T23:16:00.000Z",
+      "source": "https://www.theconnectmoney.com/",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 가전, 중국 본토 이어 홍콩서도 밀리나…고급·중저가 시장 동시 압박 - ABC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzNm1ZY1lnbnd4TFIyZTY3Q2Eya0lfSUZTcnJEU1A5a3RuMFBNbzNKSjJvMVB3WGR2UjhOanBibkxaeVRXejRTMWNJLUU5aHo3c3ZpdkpUV3BGQmVfMFo4TjZJMNIBZ0FVX3lxTE0xUTY0WVpkWUV0SE1jMUE1d25MUW02STFJLVk5VmRSS0NXNGtObVJRVVc1MEJtTkU5SlJOTkNHSC1lZkwwNGdSOEk3bVhJblhoNVE3ZEJiM2prNjNRV0wwbXpyNXJuZDg?oc=5",
+      "pubDate": "2026-12-24T23:09:47.000Z",
+      "source": "ABC뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+      "pubDate": "2026-12-24T23:01:02.000Z",
+      "source": "더구루",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자·SK하이닉스에 유탄 튀나.. 트럼프, 반도체 수출통제법 강행 > 뉴스 - 지데일리",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsckJUekw1MkFsaEdrU3VyZTNieGlCYm9pOTNjN0RUbkQzNThMOERmb05BNjZaV18zUWprNTlPb0Y5WGppMnZtYmlTNUNBYnlLWmg5MmlKYk1JaEhDVmZLQnVRM1lteTBLb05Vaw?oc=5",
+      "pubDate": "2026-12-24T22:55:00.000Z",
+      "source": "지데일리",
+      "kind": "news"
+    },
+    {
+      "title": "국민연금 내년 국내주식 비중 상한 24.8%…한시적 환헤지 1년 연장 - 공감신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GX2xxdjVWZ1c0T2NLcmhYZ2ZTM0hoeHYwai0tUXRCUTdvQ2NfMXpNdnJ5MEE3SVlSckJxdTNteUM5bEpuN190WnZtTE1zUldpY05OenhmVE1oTThvRE53SXoyanc2dTFq?oc=5",
+      "pubDate": "2026-12-24T22:53:16.000Z",
+      "source": "공감신문",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTVCVDhfemdCS1VwdEJtTHZfT3F2NjV1ODZTSUVRWTNRSXFNTU4zNV8wYThHQ2RXSm5VWlhLeHE4SU9aeF9ka21hbGprLU5naWpMbnRVUGg0WWZpN0RfUURUMEVlSXRUd2NNQzRORW53LXFBT2tHc2tDanFSblR2UExR?oc=5",
+      "pubDate": "2026-12-24T22:39:51.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정 - ISSUE ON (이슈온)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZlJWcHBNQ2xVLXJxOEpCZk5hZzlFN0ZuVjNheWpqT3BvbXBwczJka2pVWDRXRG5nMkZlX1h5MVBXSlBBRXluVFFtQkpUbDViN0tFOUtidGNXMGZsajRkYnZQVm8tN2hhWGxF?oc=5",
+      "pubDate": "2026-12-24T22:38:47.000Z",
+      "source": "ISSUE ON (이슈온)",
+      "kind": "news"
+    },
+    {
+      "title": "[기자수첩] ‘HBM 왕좌’ 흔들리는 SK하이닉스 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3VKMXloYXdIR3hHdWExam9GVEZUdDBvdkV2MDB1SUQzMmY2OUtiUDROTlZvTW1DbC1GYm1aQlpubjNHOTdlR2QxWE1fMnJtTU1xcnlycnBYVmR0NTdyMXY4M2YwdFpCQ3c5Z0pPcHNob1RkWGY5aHFNeDd2SXlSTkM0MVJ5T1nSAZsBQVVfeXFMUHVOUFNMWEQwOGxoSlZUYzVrR3luckhiWXRHXzdROVVMRlRYNUJOa0VYdHhtSmdaYkhtWDNObVNxaVVIMUY4S3kyTWU1eENlS1Jvc19IWG1OU0JqdkVwaHpCVElYcmtiVk1xY0FmemJRdVAzRU5XeklrcnNNY09MUmtUR1ZuZWJrR25taXpOUldDRDhPUE9LdWRXY0E?oc=5",
+      "pubDate": "2026-12-24T22:00:00.000Z",
+      "source": "Chosunbiz",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUVBSNnIzeGVpRHFmT05nZXdGbjdPYTk4MHcyRlZvNkJvV3FpaVB4b3NjWS1yRlFhdGVPcmtFMFJLeVN4UmdaY1d3NUZ3N2ZJZ0VlLWwySW1ERk1PcFA3cFNWc0NlVzU4dVJIOdIBckFVX3lxTFA3Wm5kV1RPd1pnVmY2d3B2eHBLUEgweG1qZVFrWVZJWmlsZXFObF8xSS11NlVWT3ZiS3QxY19kT0Z4Ylk0X2ZpOElKUkdjUU1lcEJ4SVhIR2U3eXdZQVVlN0hSZHBNaVpmczg0dHU4MjgtUQ?oc=5",
+      "pubDate": "2026-12-24T21:51:36.000Z",
+      "source": "머니투데이",
+      "kind": "news"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "pubDate": "2026-12-24T21:39:47.000Z",
+      "source": "Reuters",
+      "kind": "overseas"
+    },
+    {
+      "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 - 서울신문",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMTNDN2dPRU12UFpSM2hwX1NKTkpkdzFzbkFxNTFIV1NWbm1oRUxaU3pzU3hRT1VpVWNDSFF4RUIzdWN4cUR0bzBCVENPU0d3VGphVkZUU2U0WWRRWHdycnJvUGRMcWZBdTlzdHJYWnFNeDNpcXlTb2ZFUQ?oc=5",
+      "pubDate": "2026-12-24T21:33:33.000Z",
+      "source": "서울신문",
+      "kind": "news"
+    },
+    {
+      "title": "[코스피·코스닥 전 거래일(24일) 주요공시] - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NVTJZcndsS1ZUMFU5MGhrVVp3OXhSRXlBTHNXTW1RUTlsTXR2Z0IxOE83d1BNRWMtWDB5TlQ4Yi1Rb2hvNVAwRk0xZXBPNXU5QWd1Tk9DLUVjbm9SZ2ZuWtIBYEFVX3lxTE1NVTJZcndsS1ZUMFU5MGhrVVp3OXhSRXlBTHNXTW1RUTlsTXR2Z0IxOE83d1BNRWMtWDB5TlQ4Yi1Rb2hvNVAwRk0xZXBPNXU5QWd1Tk9DLUVjbm9SZ2ZuWg?oc=5",
+      "pubDate": "2026-12-24T21:05:00.000Z",
+      "source": "연합뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Z2ktWkZFeE10ckFaU1dvUjRDYWNjN01QUzYxdnBQaWVsdXN1dTNiRW9DV3N3X0c3Z3ZXT19MNjBISWdOZXdTcmlvNlpKSndoeEHSAVNBVV95cUxQVG9BYXNabmpjNTF2TjdDZlNNcE9rT3dqTTJqeGRwRk1YM0FfbTFXSmE1bkY1UGU2OHBYQkpMQk15bzlJaTd0MC1yRDA4ZnBqeFNOZw?oc=5",
+      "pubDate": "2026-12-24T21:02:02.000Z",
+      "source": "서울경제",
+      "kind": "news"
+    },
+    {
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
+      "pubDate": "2026-12-24T21:00:02.000Z",
+      "source": "The Motley Fool",
+      "kind": "overseas"
+    },
+    {
+      "title": "[1225주요일정] 국내·홍콩·대만·영국·프랑스·독일·미국 증시 휴장 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55R29WV1FlZnlqVzdwbEtrcFJ2VUtHcmt0TmpidGJvQkpfNnlRcndGY21yV1ZCeVJ6NjF6NzlQWU1RYWlTRVViM0tfMmtCUTBGVnFFTE5RNVNacllNeEFKQXIwSU5hT21sWkpDQ1Q3aEo2V1ktLXc?oc=5",
+      "pubDate": "2026-12-24T21:00:00.000Z",
+      "source": "인포스탁데일리",
+      "kind": "news"
+    },
+    {
+      "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’ - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xc0hIWDRpNEFwX3RqZk5yZEp4VTVhdkpLdWQyQUstNUR0QWNCUGZQeGJsVGdDSVc4cVNrMDRfU2xTX0tuTWpLZmRvaVJfX2tNem9iYmgya0I2amM?oc=5",
+      "pubDate": "2026-12-24T21:00:00.000Z",
+      "source": "에너지경제신문",
+      "kind": "news"
+    },
+    {
+      "title": "Stock Market News, Dec. 24, 2026: Dow ends up 430 points, S&P 500 and Nasdaq finish higher as ‘Santa Claus rally’ period begins; China trade-truce extension lifts sentiment - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1NVaFE0eVNmYXJGTFFGMXdxTGRrMTlyTnhZSE90a0RxWVpWcHdBZEFnODlOQ0lfWjR4dzljbHFnY010Tk1kbTh6M2Nwak01YnlSaTFyNjNYVXQ1ek9jLVI5aFlreExMM2lPeDFwSVl5ajQ4NDQzZVg0QWtHWkwxbzcyRFd4RTdBRnMxTHFqUkRhelBEUXVjMlNMZVFHdXhObDhjUlhfM1laYWRqcklLNERHZWtlNW84amlz?oc=5",
+      "pubDate": "2026-12-24T20:48:00.000Z",
+      "source": "MarketWatch",
+      "kind": "overseas"
+    },
+    {
+      "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+      "pubDate": "2026-12-24T20:07:57.000Z",
+      "source": "Coinpaper",
+      "kind": "overseas"
+    },
+    {
+      "title": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐 - KPI뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
+      "pubDate": "2026-12-24T20:02:13.000Z",
+      "source": "KPI뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
+      "pubDate": "2026-12-24T20:00:00.000Z",
+      "source": "세계일보",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 인도산 가전 수출 확대 검토…관건은 운송비 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2hXUHVtQVdBekhkRnNha18xS1VLUTdZalZVTVRySEZlcXFKRld4VWFOdXo4aHpOeFllQzRXVmJ0MWFVaTJJaUl0ZExIMmdfXzdGMVJtTU5mZEhHbzJjUmJidDBWVjNyZWFWWDZyVlNINGQzTi16MGQ2eVNoNWk0c1J3?oc=5",
+      "pubDate": "2026-12-24T19:00:00.000Z",
+      "source": "글로벌이코노믹",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다 - 위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5naVVVU0Mxb291NVFhQi1uRHlNdEFDM3J2MmdWRHJMSkRvX2xDLW1iR05WM1VDNFpjM0pnVzFiRC0xWXBoSS02NnZ5S2p0aXIyOG9HWjN3?oc=5",
+      "pubDate": "2026-12-24T18:35:00.000Z",
+      "source": "위키트리",
+      "kind": "news"
+    },
+    {
+      "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+      "pubDate": "2026-12-24T18:34:45.000Z",
+      "source": "CNBC",
+      "kind": "overseas"
+    },
+    {
+      "title": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
+      "pubDate": "2026-12-24T18:33:42.000Z",
+      "source": "Yahoo Finance",
+      "kind": "overseas"
+    },
+    {
+      "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
+      "pubDate": "2026-12-24T15:53:42.000Z",
+      "source": "OBC 뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "[증시 PICK] SK하이닉스 배당금 14조원 풀린다…코스닥에 먼저 들어온 뭉칫돈 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNnI4ZFp6SjhSejdLMlZGeTlSOVpPN0twS0tKYnI2VFlKbVFSTXZGRUJySXJCYW9ZazJKY2NFald0RnlYTFhEVTZIN3I3TlJrOUxCUl9oSkNwS2ZEeUN4MWR5YjBsYU1CT1FNc3Jn?oc=5",
+      "pubDate": "2026-12-24T15:15:00.000Z",
+      "source": "데일리25",
+      "kind": "news"
+    },
+    {
+      "title": "삼성전자, 반도체로 번 돈 굴려 이자만 7조원?…신한·국민은행 세전이익도 넘어섰다 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KV1VSV3h3VXBZejZ0Zzg3TndDanRES05RaTBHVnhVQmdZM1pzUVlCdTdta3FlellpU0RQSDhnZTh5ZFk0M01fdXVZRjJYYVg0Wm9wTk1teWhLSjNKZV9HcS1uM254NmdhalhIYjV3?oc=5",
+      "pubDate": "2026-12-24T15:10:00.000Z",
+      "source": "데일리25",
+      "kind": "news"
+    },
+    {
+      "title": "[경제 헤드라인] 국민연금 국내주식 보유 폭 줄인다…코스피 다시 오르면 매물 쏟아질까 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uY3lwS3VNRzVRTmxyZDU4RE9ia18wZk41WjVpYkJKOW4tcDNBcWpvVjVrdnJoVFJlQm5BT3ZoeExzWmFzSThRWUZqWm1YTFptQlBUMWZDV2FCcUZFRDVrRXMzeEhNNzFFQkNoNmlB?oc=5",
+      "pubDate": "2026-12-24T15:05:00.000Z",
+      "source": "데일리25",
+      "kind": "news"
+    },
+    {
+      "title": "[美특징주]SK하이닉스, AI 펀드 100억달러 투자 계획에 약보합 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXNPeHhQWHVwQmtOSzhsREtoYkhvRmFybUV3dm9yelZMOFRHRFppSzI2TGFRNlFCUDNrQ005bFpkN3p4UU1DeTBsTnNqWXA1dUloLThId2swN2x0UXVwbk1teTRpSUJpWFdDZS1EUHpKWU4tSUlhYTN5ZnljaG1CcA?oc=5",
+      "pubDate": "2026-12-24T15:00:35.000Z",
+      "source": "이데일리",
+      "kind": "news"
+    },
+    {
+      "title": "국민연금, 국내주식 비중 ‘24.8%’로 빗장 다시 채운다…외환스와프는 1년 더 - 글로벌에픽",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhcEV4aF9ud0FFYmUwN3hIbVFkcklIRFBDVFpWUmZBRk01c1l2aU13aVl2UWlPMjBVUFNHMDlHVkdWUjhqS1VnaEdJSGpWX3FqRzB3RC1mN1Ywak5BdEY1N1hDdkR4a0VEM1NMT2g4ZVNXMjA0Y25VWnFrRjk?oc=5",
+      "pubDate": "2026-12-24T14:40:21.000Z",
+      "source": "글로벌에픽",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스 100억달러 AI 펀드 출자…종목은 운용사가 고른다 - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsSTZsa0NuQVBWeGRFSE9BdjJlZTREWXN4anZQM1VnVktaUE9PWjdQa0l6VDRkUW1oN01hY3VEVzBta2R0OUxaWjI2MktRekdlVWo4YnZ0V3pGQjZod2xSbXVSSWhBOHdnZ0E?oc=5",
+      "pubDate": "2026-12-24T14:34:04.000Z",
+      "source": "OBC 뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "SK하이닉스, AI·반도체 펀드에 13조4,000억원 현금 출자…2027년 1년간 분기 분할 납입 - https://www.newscenterkorea.com/",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xbWZ3X05hTHhGOElJOXNRRVU2eUtLOHRpZ0tsUXk3QTNiVV9CT21tdk1hWldfZEdMOGdJYmxxdENfbW04NmdJdUdMeXE5SHJjUlVJUndDcGlOUHRTM0NVWnRVR1QtOFVRN2JQbU5YTzgwZw?oc=5",
+      "pubDate": "2026-12-24T14:10:50.000Z",
+      "source": "https://www.newscenterkorea.com/",
+      "kind": "news"
+    },
+    {
+      "title": "국민연금, 국내주식 한도 낮춘다 - 블루밍비트",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zMDc4LUVybFBDb1NjN2hWSy1IakRCRUpPcWhTSVVHYVhwNDJ5ckVOQUJMTWRWckoyNnBRQjYyWldmRW9sbGh0SDNBemVGWVVC?oc=5",
+      "pubDate": "2026-12-24T14:03:41.000Z",
+      "source": "블루밍비트",
       "kind": "news"
     },
     {
@@ -17,17 +360,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스 100억달러 펀드, 삼성은 계열사에 맡기는데 하이닉스는 왜 외부운용사에 - 더 이코노미",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81bTlXYW96TVFMUnRWQ25RdHQ1VnhQVGJSMHdnOUJPb1FrT1JTamFiYUhrY0VRekFLbU1kdl9ENVJQdmpYaXJ6NnYta0QxWk9xMERaNkFleGxtSDhZSktQQ25GRjBFeGtlSGtzVFZkWdIBc0FVX3lxTE5INDdScjFwMmRROUFrc0lmMkkzSWNXSDZVNjY5REduTjJxbjRHUk5nR1E5SnJCUmhhVERlWDM1bkpqalJuZ0hENHViUTVJUDVzZk1NM1MwdUE4WTlaN3RhS1dSb1o2ZVNMVWFrY1BqeVpQbTA?oc=5",
-      "pubDate": "2026-12-24T12:54:02.000Z",
-      "source": "더 이코노미",
-      "kind": "news"
-    },
-    {
-      "title": "국민연금, 내년 국내주식 운용 재량 축소…최대 26.8%까지 보유 가능 - 조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwS0VaY3dWWlBnLXgwanRoR1MzU1lNU205ekU2TGZpbjNrR0RueExOUGM1OGgzMURrSk9SOTFuSWFxMm5EMURmMklIUWNIcEV0SXRSa1Nnb2I3aWRLSk00?oc=5",
-      "pubDate": "2026-12-24T12:50:06.000Z",
-      "source": "조세일보",
+      "title": "국민연금, 내년 국내주식 허용범위 축소…상한 24.8% - 대전일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCM05pWDQ1S2hwTVBjak5rUk5qMzlMWGRvZEhMTGFPY05qRXJUVGJ1TEZmX1JjVGVCY2hTX193cGdhWlYxbDdBc1NKVmwwT2dpOGQtS2UxVW5XbHZESTJ0MkRNR3MtbEZ0QXExZFR6b9IBc0FVX3lxTFAxbTUyWDA1eHhuS3dYZGxndGMtbVRDSnYweTg2aVIwdzFqOThEX3BRd25MbV85OVV1WHViTnRkdS1hRXdzUUtPbnV6Qk1TVEhFdmlXbHF4VzJKSlVFSTFFelhXUWVmclhWcEo3eDUzcmdTaEU?oc=5",
+      "pubDate": "2026-12-24T13:06:12.000Z",
+      "source": "대전일보",
       "kind": "news"
     },
     {
@@ -38,10 +374,10 @@
       "kind": "news"
     },
     {
-      "title": "국민연금, 국내주식 투자비중 확대 종료…내년 상한 24.8% - 헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZWJaNlJfNmt3cWRHbXQ5WkEwS1N4dEQtaXlUMGE2djNndktOZ1VycV8ydlZHdk0tb2RjTmo2ZGlBc1pXUnJqV21oWTVmV0RJVkRZbEJn?oc=5",
-      "pubDate": "2026-12-24T12:39:31.000Z",
-      "source": "헤럴드경제",
+      "title": "주가 급락에 국내주식 비중 한시 확대 종료…국민연금 내년 최대 보유 한도 26.8% [시그널] - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EZ1FDVl8xcFpkaE5ZTjZlMlRscExURThpZ25IWUJ0UnRIVWstUVVoYy1DNjFOQ2N4bnNNX3p3N2xpbFRxYjI0cWxoZmxFVm5qTmfSAVNBVV95cUxNaWRLdVV3MThMYlhwV05lSldJeGlvakRNWEpqbXFqQ3k0YUFVYlJpNUZ1QTlETzNuSjUxejJTYnFHTTctSTE5N20zY0xoNUk5bTdxTQ?oc=5",
+      "pubDate": "2026-12-24T12:30:59.000Z",
+      "source": "서울경제",
       "kind": "news"
     },
     {
@@ -66,13 +402,6 @@
       "kind": "news"
     },
     {
-      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-      "pubDate": "2026-12-24T12:24:15.000Z",
-      "source": "Bloomberg.com",
-      "kind": "overseas"
-    },
-    {
       "title": "국민연금, 국내주식 투자 비중 다시 줄인다 - 파이낸셜뉴스",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxdTlGUVp0azRhUW9GUXhqSjloN1owWnAxZ2R3Umhwd3dfcndNUnBHb29RcWJtRkV1NzFOaTRzbjE4a0FxajZKV19JTGZGZmJBXy1xSlBXOVdEZw?oc=5",
       "pubDate": "2026-12-24T12:17:41.000Z",
@@ -80,17 +409,10 @@
       "kind": "news"
     },
     {
-      "title": "US stock futures rise as US-China trade truce lifts sentiment - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "pubDate": "2026-12-24T12:17:02.000Z",
-      "source": "Reuters",
-      "kind": "overseas"
-    },
-    {
-      "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44UHBtM0d6Sm1ZVUpwVmRORGpMUHNYR1g3RmJuallia2M1SXVWVHYwcEFfYUdpNHlJSWRZb1VPS3FhVUNVb05WLXJoVWU1SDV6U25UMQ?oc=5",
+      "title": "국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BMi1JdVlxQ1h4WHUzZHBzS2dpRmJVczMyc2VhaGRzX3V5WHpTbjVvUmx3WkE1TmliaWVXVFd3NlZqQnVseGFjY0xSYVpqZ1U1enc?oc=5",
       "pubDate": "2026-12-24T12:13:55.000Z",
-      "source": "매일경제",
+      "source": "매일경제 마켓",
       "kind": "news"
     },
     {
@@ -101,32 +423,11 @@
       "kind": "news"
     },
     {
-      "title": "국민연금, 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSF9fSTRJbXRPelJFbC14ZHd0ODY4el9kcTJRbGRVb21ScTZLTDVKbFVWNlpnR3VCdmFmZ3A3czJRbWNWNXF2SzQtdGRQR2VEQ0hYMUthcWsteWM3U1prQnJnc0xoRUFSbzIteU9sX29pZThVc0tUTGtrekxIMnFZQmpLNUFINDA1?oc=5",
-      "pubDate": "2026-12-24T12:08:00.000Z",
-      "source": "Chosunbiz",
+      "title": "국민연금, 국내주식 투자비중 허용범위 축소…내년 1월부터 - 아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTRkxpUWFvNHB6Y1VUUUp3dXBrNkhvX3VjakhINGtfNEt3SkFHam5UMXJLandYZ0VoazZmMW5fUjQxMXg3T1I5eXBJWQ?oc=5",
+      "pubDate": "2026-12-24T12:06:31.000Z",
+      "source": "아이뉴스24",
       "kind": "news"
-    },
-    {
-      "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
-      "pubDate": "2026-12-24T12:00:02.000Z",
-      "source": "The Motley Fool",
-      "kind": "overseas"
-    },
-    {
-      "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3dGV2M3SE9XV25LVU9iUWFuYTkyVXFRMk5uVEtRM3pJQU1lek42LUZqSkV1S3lvaERLZXNXZWFvZzExSUUzTEY4NmtLYUVJX2wxaGFacDVjOUc4X2V6UkROa0sxeHlvT0FuSjZnSE1pUFZqdUZWRTJEbVphNDdJeXh2T21YU0R4ZzN1Szc4ek5JVGZ3REl2cXN3UQ?oc=5",
-      "pubDate": "2026-12-24T12:00:00.000Z",
-      "source": "Yahoo Finance",
-      "kind": "overseas"
-    },
-    {
-      "title": "Semiconductor and hardware companies dominate foreign technology stock rankings (IXN) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYm00bkpTTXlUUllWS1E5end1YTlWN1ZxYWNBRnBOM3p0UEhzRXoxTUVsNTk4RWFkbzNtaWRpWEJkTTJ4LWs3V1RoejNBaUtNRjhBVEFFMlFodGRQRnhwNnAtTWx6NHh1d293X0dQN3NjaWhBQlhEWWZnQzkxbklHcHVXQkJsMEtTQ3pSMXoyOGtBS2x4Ukc3LW8tV2VfM2JWaXRPb25vQl9XSi1HLWlHQnF4M2N2VHNS?oc=5",
-      "pubDate": "2026-12-24T11:59:14.000Z",
-      "source": "Seeking Alpha",
-      "kind": "overseas"
     },
     {
       "title": "국민연금, 내년 국내주식 허용범위 ±4.0%p로 축소…환헤지는 1년 더 - www.ebn.co.kr",
@@ -143,7 +444,7 @@
       "kind": "news"
     },
     {
-      "title": "국민연금, 국내주식 '빗장' 다시 조인다 … 내년부터 ±4%p로 조정 - 뉴데일리 경제",
+      "title": "국민연금, 국내주식 투자 허용 폭 축소 … 내년부터 ±4%p로 조정 - 뉴데일리 경제",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeXU2RnpZUjRaR2JZUzhnc1FHd3VPR2NMajctYTRkTkJpd1VGU242ZlllTnU0QzlydzZiZnBORU0zNmJDRlR2c1ZWcEczOWpOM3JkcTBTc0RUTW90VHBpdDBKdmd5Zk81VmlaS1dDNjhtYTkyVnA1S3NWc9IBgAFBVV95cUxNN0tNdkhYM1pJSV9FOUJPejVidlV1NWlCRzROVFZmZ0p1d213RldsTzIzNU94VklmdzZHcVVxb1JxclExN0pYQkk1RDFwd2ZETHN4Y2dERW1DVWFYRHZoRU8yR3pCang2UkExazUyLWdwUzZvOGE0Zy1ZcUJad0dGdw?oc=5",
       "pubDate": "2026-12-24T11:40:37.000Z",
       "source": "뉴데일리 경제",
@@ -154,6 +455,27 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UODFPLXhvTll2YXlYVWZJczJ3U1RNU3pYaTZKYmRzWjloRGFTcDluQmxON1NDS3VXc1ZZdlZFekZGMGRHbmN4bkdPNGZHZ3g5N2c?oc=5",
       "pubDate": "2026-12-24T11:36:58.000Z",
       "source": "매일경제 마켓",
+      "kind": "news"
+    },
+    {
+      "title": "Can the US-China Trade Truce Rescue Wall Street’s Confidence Amid AI Market Uncertainty? - Modern Diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEpzWXM4QWFzX3o2Ukh3OVp1eVpIRUlhdE1ySFVIbDR6RzJINzlQQm9WVGUxZmdXX0VSMFVJSEx0TFRSRk9RVmg3V19sQWJjNmcwYklkUnBtU3lMa3FnQ3Rwa043dkJiZ2YtU3BzR2dnZjB0TjkxYlV4aGlzVWJ6OXE0MktuZExYQ0lESjVtUG1IQmY2Z1M3MDZ2UV9DQXRtaWFGV2E2RmkxQWlxOGNsOUg2MEhfRFZWczdFUm5hUks1MkE?oc=5",
+      "pubDate": "2026-12-24T11:33:07.000Z",
+      "source": "Modern Diplomacy",
+      "kind": "overseas"
+    },
+    {
+      "title": "급등장에 늘린 국민연금 국내주식 한도, 내년부터 다시 줄인다 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zdkxVUFVGeVBGWmJSQnByTWZmSmJSLVdJZllJanFiQVQtdVdSRjVxb0ZhNXlmc0lVTWV5WkFvX3M3Nkx3NmJ6NF9vUllPMjc0aU9XN25kQlZ6d9IBX0FVX3lxTE11Qkh1cmVDcDdxdmtlQlo0WWpDeTRKYzZoVWQ0bXdnNWo1R1duOXJCOWRGX2dkYWxpNi1tNDVmOHowS0hTaEt4ZFl3VU9iSU1ma3BMY2ZHZUlFNDBZc1Mw?oc=5",
+      "pubDate": "2026-12-24T11:27:00.000Z",
+      "source": "경향신문",
+      "kind": "news"
+    },
+    {
+      "title": "국민연금, 국내주식 ±4%p까지 목표비중 초과 허용 - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkUzB1SVE5STVSYmJWV3lnSWlBQUgwTTFJNlB1RUlVdm5PZjNUQ1ZGZ1FGdlR0MllaVEV0ZUZnUnhna2ZLbXZCcnk5ZnRBYkdTZXNV0gFYQVVfeXFMT2FqRlNvQzJEQXRaNkE0c0xWWHE1aUYyOXYwRUFXNmtOX0U3aWZ2aDV5X1BFUk5yRUk3djU4QlNDbF9Nbml6M2lVcUo4amRrR2hGOUp5T1haSg?oc=5",
+      "pubDate": "2026-12-24T11:21:00.000Z",
+      "source": "SBS Biz",
       "kind": "news"
     },
     {
@@ -178,13 +500,6 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, 강남 호텔 부지 샀다 - 블루밍비트",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWR085a1RrT3VSS2U3cVBILTJzalUxVklBc1F1U0UwU3UzQUlMb2lkV3I2VU9mTTVGV216LWY5SHpXWkRET0lNUHRZYWR2d0Ri?oc=5",
-      "pubDate": "2026-12-24T10:01:59.000Z",
-      "source": "블루밍비트",
-      "kind": "news"
-    },
-    {
       "title": "삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나 - 경북매일",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT1JzdUZUZ25aNEJ1NTdpTG9aN0MxREVtNkEzMGp2OHotdTJuclZMYjlZNEFnaWdJTG83WXB5dXNUdlYwdzFOQVZxa1gyZk1QY2NNYTBONk1vZw?oc=5",
       "pubDate": "2026-12-24T09:48:00.000Z",
@@ -192,44 +507,16 @@
       "kind": "news"
     },
     {
-      "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
-      "pubDate": "2026-12-24T09:31:34.000Z",
-      "source": "CNBC",
-      "kind": "overseas"
-    },
-    {
-      "title": "[기업] SK하이닉스 서울 강남 부지 매입...\"신사옥 추진\" - YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISkZuRnJFelJrdlY3Wm5Wd1RENXZIZkkxWU0tS2Vka3RiM2JhZVZ2RGpEQ1otRmExX2hSaGdQSDBoVUdYd29Dd1pJc0JoSzZ2QmRyMzJyOWM4QWxWM2c?oc=5",
-      "pubDate": "2026-12-24T09:21:00.000Z",
-      "source": "YTN",
-      "kind": "news"
-    },
-    {
-      "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 학과 지원 타진 - 한양경제",
+      "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 계약학과 추진 - 한양경제",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5",
       "pubDate": "2026-12-24T09:08:45.000Z",
       "source": "한양경제",
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…‘제2 키옥시아’ 키운다 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11UDlvV1BIOEdsRWl6MFhhQmdOWEUzc2hTeHhGQkE5WW1QRHZXTVRJOXllUUtWQk55QlRJbmY4d0FySWxYNF95cGwzemZxV3I0bVHSAVNBVV95cUxNRktRbjQ0bEV2ZmF4eG9rSFJrZThGOThpZVZ1R01fWVoyY3Z2M2FRdklITmpxVnpnVWN1cGJ2UVVJQk9oWnR3LXowa0RIVWE4RElaQQ?oc=5",
-      "pubDate": "2026-12-24T08:47:01.000Z",
-      "source": "서울경제",
-      "kind": "news"
-    },
-    {
       "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체 - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZVNQV0VzdjJKX1pSVkFRZXU2STJVVFpiRVBQY1VQY0VrdVdVNTQ1ZlhWNnctdGgtVkhfZFY4dTVkaGtvQkZKZkw0UlhnM0JXNGhubm9SM3Rmdw?oc=5",
       "pubDate": "2026-12-24T08:36:49.000Z",
-      "source": "한국경제",
-      "kind": "news"
-    },
-    {
-      "title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\" - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtbzZXUGpxTHpGRzg5T2VkcVg5RVNfd3NBSFN0WDIxcEhYN1UxWFZWTkNlT2ljbnhDenFNSU1EWUI5S0F2YXd0OU9GX3JzR0lqRlZsWXNIT0VIdw?oc=5",
-      "pubDate": "2026-12-24T08:33:58.000Z",
       "source": "한국경제",
       "kind": "news"
     },
@@ -248,38 +535,10 @@
       "kind": "news"
     },
     {
-      "title": "메모리로 번 돈 다시 AI에 베팅…SK하이닉스, 13조4000억 펀드 출자 - 미주중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wcXVUbko2Y2Z3a3Q5Q1VsMUw2M1hPZGQ1TVc0QWdQYk4wOEJhWExvX2o2cVBKSXhUZ01ESjVjWGxKT2Q1am51TFdFUVVsR1F4aFJVZ0hlNUlWREw5dkFGSTB3?oc=5",
-      "pubDate": "2026-12-24T08:31:00.000Z",
-      "source": "미주중앙일보",
-      "kind": "news"
-    },
-    {
-      "title": "삼성물산도 2.3조…삼성전자 평택 P5 마감공사만 5조 넘었다 [공시pick] - 조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93NjJqNXBJOHVDRE54aVhxcFRuM1drWkRjSWdDYmhUMGc3QXdUeGJrTURma045NzZ5UWdHMlc0cy1Nd1NOcjltZkRSN09hdmkzbDJ6bnNRUnVIVFdzdXNn?oc=5",
-      "pubDate": "2026-12-24T08:12:37.000Z",
-      "source": "조세일보",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조 출자 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zaEdYU0xtUjVsWTZjTW5UN0hRdWhtdnc0bGNkam9lVkNqcmdILXlqZEl4NlNZYlhHdmlMRGw0TmduWXVsbV8xUzFrblhWQWtDbWc?oc=5",
-      "pubDate": "2026-12-24T08:10:06.000Z",
-      "source": "매일경제 마켓",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스 강남 신사옥, 개발계획 조정 여부 주목 - 매일일보",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bzF6TVJDeVR2SHFvb1dQa19WWTdBdE5vVF93NWQzU0w2UXFJWHk2VzVPU2ZUOFcxMm1BQmxxdFZZaFZnRFBHRlowUFBvWHRuV1hETVB6Tms2cnRUX3h4T29PVXo?oc=5",
       "pubDate": "2026-12-24T08:07:47.000Z",
       "source": "매일일보",
-      "kind": "news"
-    },
-    {
-      "title": "'40조 매물' 쏟아지나…국민연금, 국내주식 전략적 허용범위 논의 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JNzkwZHVnZEJaeUZpQzVfN0prODZJWkVXTUFGRXhGa1dTSlpsaXVRRG9uU0szWnE1TnU4N1p4aDk1ZUtjMkctcTltWERUbVZqbzFOWHZNTThyUEJKTDRzONIBeEFVX3lxTFBPUmFnS1BuUE9KOWQ0RTJlbUx6WW51RVBaVW5yTnVYMWJ5ZTFyNDA3WUNNQXJVcWh3SWU1QjE3SVBWcklWcU9SNkpSVDFxLWlwbnlUVWhzX1dlVkppOHBWOXdnT2QxMEloLXZYNllQeVlEVTdRenl4VA?oc=5",
-      "pubDate": "2026-12-24T07:49:33.000Z",
-      "source": "뉴시스",
       "kind": "news"
     },
     {
@@ -315,13 +574,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtSEE3VkpyQzNIVzJ3MTQzNEQ0Q255cmcxdGZlNzFaYzJsdkpIeVZQcmRMOHhMZzN6Y0V5MF8xdTdycUlMdDE4R3p2YVI0dk80Njg3SWZoU0JHVnpqeU52OGpsejRGbmpmV3JFNV9R?oc=5",
       "pubDate": "2026-12-24T07:19:36.000Z",
       "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 118만 2,000원 마감…미국 반도체 훈풍에 사흘 만에 반등 - 제민일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54VFN0LVc5TlZqYU9sOXluZGJ6RVRvUXlBRzlVMVRCM3BuOFdOeE9aRDE4Z1lMZG5qQU83VEIxY1RObjdNZzFfM1BGTGkyNkI3SkFCMm9zSEphY29PME1zR09MU2x5V0U?oc=5",
-      "pubDate": "2026-12-24T07:17:59.000Z",
-      "source": "제민일보",
       "kind": "news"
     },
     {
@@ -374,20 +626,6 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
-      "pubDate": "2026-12-24T06:47:00.000Z",
-      "source": "Chosunbiz",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조 출자 - 매일경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00R2FRMnhlZlBITG5YOUxZT09xczBGdWZhNHFJeVVFMEVqU1VJcm9lT2NhYWUwNWNMcHJURE9fT3Z5TnRIcVJWNEVtZXUzWDNTNXIyTENqZi1YcDRsN0FFdTdTazVpUEpu?oc=5",
-      "pubDate": "2026-12-24T06:47:00.000Z",
-      "source": "매일경제TV",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다 - 연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUb3JyZ1dmU043ZUZsWWZOazlFdUhibFZ2Z2dlV2xuZ19PYUQ2SlFxTzZwYUpNYnBQOFJwNFU5T2tLb3ZKZkZKZUpoQkpSNjJ5b0NNWHIzT2VaMlFkcFZWbWswb21IMDBsbGNzdTMxdVk?oc=5",
       "pubDate": "2026-12-24T06:37:15.000Z",
@@ -409,31 +647,10 @@
       "kind": "news"
     },
     {
-      "title": "수도권 업무 거점 확보 … SK하이닉스, 강남에 신사옥 건립 - 뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wZVViQzRhM1ZCTGhudnJMZFotYzFoVVgzUzFpWF9aTkdmMFBNNkFza2Y0YVlLZ2VLNW9CRUtibERpR3F4TE9EemlqUWxrUjcxeDRKemQzS2ZINUgwZFhXaTlDQkZLbUpWcW9wU05YV3RTejZBaVJiVV9Na9IBgAFBVV95cUxOVTBEQ1R1X2haX2E0UkpMX0lTMjh6RldrbDhOWldQRE56MXdLLVNfR005X19RZXdvNXEzY1R4UjJlME9kcE9KUG8wVEpYVnFJNk5qM1V4NGI3cTNJZDJNX09XUTBKblJ2TnA3elFjbFdDcWsxd2hPMVVUSVY2S3RPbA?oc=5",
-      "pubDate": "2026-12-24T06:09:23.000Z",
-      "source": "뉴데일리 경제",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HazlZQXF5NEt3RkZITF94S0xRRG0wS2liWERORF94LWpsRkRZdUZDRG12SmNXdlJJWDNaUXhsZ3oyZFh0YS1BSjZHY2RzWVBkeEHSAVNBVV95cUxPVWJ3RFJ6VThfVDRMbFlYRlhLcFZOSlNialk0c3liLTFSbGJtc3BucVJWbVdhcFRyNWs1VFlRU1VmZnQ0LVNjZFdpeUx2dWFLd2oyYw?oc=5",
-      "pubDate": "2026-12-24T06:06:40.000Z",
-      "source": "서울경제",
-      "kind": "news"
-    },
-    {
       "title": "반도체로 벌고 투자로 불린다⋯SK하이닉스, AI에 13.4조 베팅 - 아이뉴스24",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PeEM1TXppWEExcG1xMlBMMjVxMkRGbmg4WGgwSmRid2pKOUY1Ung0NDZJVFNIM1hwWkJHOG96RkR6VEM2c2xSTXdNSQ?oc=5",
       "pubDate": "2026-12-24T06:01:49.000Z",
       "source": "아이뉴스24",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQmtDMzY5YkxlZ0t0R19JcFlGemJSMlM0TUxaZVE4U2pwYXVrZi1JU3BDYl9EWkJzZmFnaWhMdms4akNLLUtqTVYtaGhpalN1MmtadFpR?oc=5",
-      "pubDate": "2026-12-24T05:54:04.000Z",
-      "source": "매일경제",
       "kind": "news"
     },
     {
@@ -444,24 +661,10 @@
       "kind": "news"
     },
     {
-      "title": "대만 증시 장중 2% 상승…게이트 대만 주식 국내 이용 제한 - 토큰포스트",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sLXYtS0dQZXBzRURXdGxkRHRjZ2NoNFo0OWtsSHc2ZERjVHVXUnE2SlNrZXFXUFdsSlZjTE5LdFQzSkNzbE9ZRDEyMUdCd2hOQ0xRMGpn0gFbQVVfeXFMUHFOdVlzYW9fck1vbW9uVFNMS2pKdnBIeHJoVzU0QThKT2dJZlJxM3RRTTRoYWp0U3BVOC1qTFNpak02aUYtbnBwTF9MY3YxLUJITGhGWC04b2YtZw?oc=5",
-      "pubDate": "2026-12-24T05:45:08.000Z",
-      "source": "토큰포스트",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, 옛 르메르디앙호텔 부지 인수…강남 신사옥 짓는다 - 이데일리",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmhQRkJMSnpya25LcjR6Uy1ONGs5RzN3U3g0VmdPa2h2LTNldUdvaURrX1gwZnlIRG82dExkN1lhN0xRYkp2ME5ndDJCb0NQdWk1Ui1yVllXaU9ZejFKMGlDcnNNT0ZfaXk3VHg2SF90QVF6NDIxcThXeEV0Slo3OQ?oc=5",
       "pubDate": "2026-12-24T05:44:45.000Z",
       "source": "이데일리",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지에 신사옥 건립 추진 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObXJlam03TlhvSmIzbHltYUNLdzNRYlEtaXJRWi1iYmNGc0MyeTZZRk9QMVZ2bWV2NEpuZllsNmlTRWVYQnBZbnBESnJXTWY3MGdKWTM5N04wblpWTm5DZlFaeFI1c09NOG1aZF94d0pKSkEwcFFaNnc5a2lIRHh1eVo5MDc?oc=5",
-      "pubDate": "2026-12-24T05:44:31.000Z",
-      "source": "글로벌이코노믹",
       "kind": "news"
     },
     {
@@ -475,13 +678,6 @@
       "title": "삼성전자·SK하이닉스, 연말 장비 발주 속도…내년 메모리 증설 본격화 - 녹색경제신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSHpFbEtTbzM1dmNVN2Q5d1FQekJaYjRDb2NZOS1KQlpLWkFWVnpjeUJIcFJfNDlWMVgzN29UTTF2NjRKM1ZPSFZicG8zbUc0czJSTU5NdS11Z3p2TWVjMFZOQXJWUVND?oc=5",
       "pubDate": "2026-12-24T05:30:14.000Z",
-      "source": "녹색경제신문",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조원 출자…현금 운용 전략 다각화 - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92a2RDT3pjLXVWUGNkZlg1M2gtalB4Y3VyUFVmSFE4c2tRaHBINXJIZGtmR3VxWU4zSHVsMnY0R05jUEhqV2F3YlQyeEhDcFFZSTF3cmhVREJBR2tsSDQ0R3FjM2duWHZ1?oc=5",
-      "pubDate": "2026-12-24T05:29:11.000Z",
       "source": "녹색경제신문",
       "kind": "news"
     },
@@ -507,24 +703,10 @@
       "kind": "news"
     },
     {
-      "title": "[증시 PICK] 삼성전자 주식 팔고 배당금도 받고 싶은데…언제 팔아야 받을 수 있을까 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ITmVPWnVVRnB1R0xIQXZPOXQ5VGs0bm0xNWl6OExxcEttSzV5b3FuWjJyN1FKQzgwS3pIV0traVFGZXdzUUhZLTZYemlTYVpfMkxCX1BFSE02aHNyYWdGbEkyemlGUUZLT1pETjdn?oc=5",
-      "pubDate": "2026-12-24T05:12:26.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, 옛 르메르디앙호텔 부지 매입…강남 신사옥 추진 - 연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxamgzdzk4TEE5SGQyY1lPZUdDdURqeF8zdHFlSTctaVVsUlRVd05aek9DM1VxaDZyMWpQbWR6Mm9yc3dLVkVndDFZUGl5V2x4d0Y5T01zZ2NkLTTSAWBBVV95cUxPTzNYWWZJTkdCME9KVXdtX3VuanpYQ3JBUEhYbDBWR21pWm4zOHdITWJBOHlrd1lCcnhTVE1jS1MxUG0ycHlETTJVRWxjd19OdVFueU1EUENxLVZwRF8zR3I?oc=5",
       "pubDate": "2026-12-24T05:04:52.000Z",
       "source": "연합뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자… 자금 운용 다각화 - 천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCbDNSNFRseHRyNnNmRjVkSlRjeEU3ZkFGamlPbW1memxZdy0tX09jN1VzTjNkZ0RYUUpUYU42TDlrd1NQQ1BoQnI0YTFFbjlzaW1lc1VFbS00bDN3eng5Z0hTcXhzR2tUNWc?oc=5",
-      "pubDate": "2026-12-24T05:00:00.000Z",
-      "source": "천지일보",
       "kind": "news"
     },
     {
@@ -556,13 +738,6 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자 - 부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUGhqRmhXOU50ckU3aEpHbDdOSFZ0NWcyQ1BoazYwTFVYUGZpcUxJTEljeWhIX3h2eFMzOWhtdFVTazRObGs1VVFiaS0zVG5WeG52cXhSOE4wVDQ2T2VtaUtRRjliX0hpaDBQdHg0c0hzT1pz?oc=5",
-      "pubDate": "2026-12-24T03:58:22.000Z",
-      "source": "부산일보",
-      "kind": "news"
-    },
-    {
       "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅 - 주간조선",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13OTRkX0FwVjM5ZVlTMERzZTBVbHBKeVA4NHlFS2FPWkVCU2VPT2g1VGlvbG9BSW81ZncxWXlYaTA1QklhWkVVR1RsdGhxUlpLX0lMVVlISklJaVM0bWszTnk3NXM5VGpobnc4?oc=5",
       "pubDate": "2026-12-24T02:46:11.000Z",
@@ -577,52 +752,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자… 투자 영역 다변화 - 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQTdFYm0zcGdrRDhVZmRYTWl2Rjl2UkEyR3UyOHJhM19GcmFZY0lvQVdIdDVkWmlVcmdpN2lOcVJrcFBEem96LWNtRGxmNVQyZGsxT2F5My15Zw?oc=5",
-      "pubDate": "2026-12-24T02:15:00.000Z",
-      "source": "브릿지경제",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 베팅…자금운용 다각화 시동 - 인더스트리뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSWQ0MmdSTzRwTWg5cjlwWFdVU3hkcUVsVGdZcUNuRTY2RTdjam9kQ1RGSE5GMkJpRUxxdjRCbWpnNjFwOEJnMGNfZ0pxNk16enVITzBGc19BaUo3TlRvalo5aDhPSTVQcVFhcEZ0UkVQQQ?oc=5",
-      "pubDate": "2026-12-24T02:10:37.000Z",
-      "source": "인더스트리뉴스",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, AI·반도체 펀드에 100억달러 출자…AI 생태계 확대 나선다 - 조선일보",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEphX1V6NlB4WGVsSmJrRFR3Mm4td2l6TWtlS3RsNEdSUWU0WDFPUEJDeDJSQVJsaGloSnZaLTNZS2tBcDVXeTJHdzRuemJ2ZDY2dzczZXFqVWljejR4TzVqREFHWEQyMU1QTUdGWlBxclB3dkRBY2FpUDktR1kzNkM5cw?oc=5",
       "pubDate": "2026-12-24T02:03:00.000Z",
       "source": "조선일보",
-      "kind": "news"
-    },
-    {
-      "title": "[Biz 포커스] 13.4조 곳간 채운 SK하이닉스, ‘AI·반도체 펀드’ 승부수 - 뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tRUg5eHN5WWZFQU5CbmpfZmN1bmZES0ZBX2NtdU1oSTlObmpGYlJrcTlqeElQR0pTT1NScllPeE9fU3dnMW5Yek5mcFlOU0c4SGwzMnUzaVhEOVdJb3BzcVRrdTZxODlfT21XZA?oc=5",
-      "pubDate": "2026-12-24T01:46:43.000Z",
-      "source": "뉴시안",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI 펀드에 13.4조 출자…잉여 현금으로 중장기 투자(종합) - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXlhV0dsbDRpbDBtX3d4dk5ZZExOeFg2OS1VSjZ5WVplWXdxMUVENW9oVWJvNGVudXd1WUxIeURTbEJuNVA5bVR0T3VEVXo2WUNyNkFMdGFLMEpKcWRlYjhQQnRPSE9tLXFkQ013WV83c0g4QWJhVXhTbUhTV05QT2k3YzM?oc=5",
-      "pubDate": "2026-12-24T01:45:09.000Z",
-      "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "“삼성전자 35만원 간다”…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지 - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiV3d5cjJZSmZEQkdlN3lSMjVlcC16NXhiczM3bWE3NWl0b3lRa1hwU0s4Z0tEMmg1N1M3R29WZzE4akhZbHloWkpzcmxYa200WTBUaUR5amxLY1d3RUstM3RDZ0Y?oc=5",
-      "pubDate": "2026-12-24T01:43:06.000Z",
-      "source": "디지털데일리",
-      "kind": "news"
-    },
-    {
-      "title": "서울대도 반도체 계약학과 추진⋯삼성전자·SK하이닉스 채용 연계 - 아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xSHVhV09OdDd6ZGZoRW4tVUtWdXJrU2g1cGlCbGFyb0NmZ2tCc0gwYUZ2N21xdDBMVS1UbkFuVy1RdDNPRmdaTmhzOA?oc=5",
-      "pubDate": "2026-12-24T01:40:46.000Z",
-      "source": "아이뉴스24",
       "kind": "news"
     },
     {
@@ -633,101 +766,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…반도체 호황에 투자 영역 확대 - 더트래커",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hd2ZCM2tSRGZfVnZ4MmMweE5UQ0toblNGMF8tcGs3STFjOHM4TC1NamRYN1RsSHV3TnVwVHE1Y3BjcWcxbDgtT0Q3b3F1allSRkxkS3ZaMm0?oc=5",
-      "pubDate": "2026-12-24T01:31:47.000Z",
-      "source": "더트래커",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 여유자금 13조 AI 주식에 투자한다 - 비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Tl91aGxEdWxYWnRuV0lmNG9pbG44a2d6U0RQMWlBbktJYTdGcDlqWTBFblZHUFduNFNFNzZTb2M5NWFWRjRkY21MSHBKMnNmUTAtMmtHY1BKOWhLV1lVdlhEWndNYmxGU0pLVA?oc=5",
-      "pubDate": "2026-12-24T01:30:17.000Z",
-      "source": "비즈워치",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체펀드에 100억 달러 출자 - 금융소비자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NUdteE1TRmkxX1ZTVWlNU3lmYWh4b2FiVzNjaktvV05uOURpc1FPRlBCU2tVaF8yX3RxSUpET3lzVXNjekxKX0pTa3N3NHk1dkNTV2d5M3dYWEVRYXM2Sjc5c2JmRzF4amc?oc=5",
-      "pubDate": "2026-12-24T01:30:00.000Z",
-      "source": "금융소비자뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스 AI 펀드에 100억달러…투자처는 외부 선정 - 자본시장뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JTEdqZTlZcVBlV0ROZUpDV0F3VUgwR2E2bUM0ejVLTG5kQ0RxZDFJeVlBQU8wUzNrdFJya3lMMmpKV3pnMWtzTkY4MDBLNldzbXVpZmVlalVIUFJMczVwaFRNSHNHZU9f?oc=5",
-      "pubDate": "2026-12-24T01:23:48.000Z",
-      "source": "자본시장뉴스",
-      "kind": "news"
-    },
-    {
-      "title": "엔비디아 하루 만에 4.36% 급반등…삼성전자·SK하이닉스 오늘 다시 날아오를까 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsdnI5VmJLajJzT2pYRHc4bzFyU3hzSFBidjV4dmhMNjBYZWFoNldSSW1Zck8tR1BiRng4RDl2WjlHWjZnSEwwREdYWkFHMlVVcFZYR3hxT0RoNm9GTDRQMHRWZG1ISFdYSDJvMVVR?oc=5",
-      "pubDate": "2026-12-24T01:12:45.000Z",
-      "source": "데일리25",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조 베팅…내 배당금 줄어들까? - 조세일보",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QndPUUducVNPdHI1YmNNVDl4SHU1RE9Xb3VmbTQ5dV9NRVRaQkYwNVVwQUtfWU1FMEJEWm5HN3JkNGF5TGtxR09FcWtLOWpmaVlZdWpzLVVVNTlqVEVj?oc=5",
-      "pubDate": "2026-12-24T01:05:54.000Z",
-      "source": "조세일보",
-      "kind": "news"
-    },
-    {
       "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 반등에 '강세' - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazE5UC05aGFkTnJXMkNmMnZXQlFKZFhlSndFcE9PMXFRYmJTcHBORHVmRlJteE5CUXNKclJKcVM5QXpHcXc4WG51aHJ0TERyUm5oUnk5cEU5ckN4VmQ4b2o3ZnJIYWtwd1k0LTk2dG96eEdBY0MzRzZjVUp5a055bnI0TQ?oc=5",
       "pubDate": "2026-12-24T01:02:56.000Z",
       "source": "글로벌이코노믹",
-      "kind": "news"
-    },
-    {
-      "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
-      "pubDate": "2026-12-24T01:02:52.000Z",
-      "source": "머니투데이",
-      "kind": "news"
-    },
-    {
-      "title": "[종합] SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 성장 겨냥 - 아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PbUZWaU9JWEZOR0FkQlFZeERHRjNKNjM2QkNpMXJPVmJGVzZsNTZ1cDV1NzFpMkZrcGhWbEx6WEI3OGlSRl95Y2g5clE2YlNaVzYtZFVJSDlnSERpOWl4NGVISWJpWGFtcnNPYm9R?oc=5",
-      "pubDate": "2026-12-24T01:01:01.000Z",
-      "source": "아시아투데이",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 여윳돈 은행 대신 반도체펀드 13.4조 - 뉴스톱",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaYjdVR2ZKUkNNS1hCMUNhR01EZEdVaWxJdXBwbjAxMjFaWTR5QTZnamdfNTk4RElnSFlNZERYeUs5Q1hHb21PakpvUk1Rbk5jeENaQkp0aGlfdENqbEE?oc=5",
-      "pubDate": "2026-12-24T00:59:28.000Z",
-      "source": "뉴스톱",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체펀드에 13.4조 출자…자금운용 다각화 - 지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZcnZtRl9pVl93LW9lYm91Ty1nQVVaM25BU0hsTk5xemRidXo4T0MtdTFwTGxEeFA1T3YtcUMzTUZPN1hnaHltUEJiaC1DRzFpX0hCbTFR?oc=5",
-      "pubDate": "2026-12-24T00:46:13.000Z",
-      "source": "지디넷코리아",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 13조4000억 현금 투자…AI산업 장기성장·투자수익 제고 - 신아일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GOFp2dmNIejRQVGZ6eS1COUs4cS16UDlDU3FsQmY4VXMyRm5TRWFnSFdTVmtkSEVMbDNmaVhPUUdfdzRmMWluNFJQWnM3Wlg3Y3B2cm9Bb0trdEtncjRRSmRTNE1hZ0tzaE9lV1o0R1g?oc=5",
-      "pubDate": "2026-12-24T00:40:57.000Z",
-      "source": "신아일보",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, '13.4조원' 투자 승부수...AI·반도체 역량 키워 - 이코노미스트",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BOGYyMWxCam5xbC1Uc1dKYkVTelVmQlU3RzJib21OeWVrZ0g0OTJ3UTRYS2hfY3ZDQnFyQ19ndHRaNVdlQThQeFZaSG5vQVNfT3JsX1dQR0ctRGZ1S2UxandR?oc=5",
-      "pubDate": "2026-12-24T00:36:00.000Z",
-      "source": "이코노미스트",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 - 뉴스토마토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNWZqY2xTd2NYeW9HRERtekVST3V4dldkemo0eFQ0S184TXhET0xDb0N3Ym45LWl1Zlh5SDVIOU5wZmozbThHZUEwYkRUSm5ZaTlGaVlGeTRwY2o0RlVQdQ?oc=5",
-      "pubDate": "2026-12-24T00:28:54.000Z",
-      "source": "뉴스토마토",
       "kind": "news"
     },
     {
@@ -738,38 +780,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 현금 100억 달러 출자 결정 - 한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR04tQjBtTEVXdXNkLTRwdVl5V0wzQWNhRzJpV2NHX1N6dk8tZU8tcG1jU080ZmRGcmZuRXNNMDdnMGZMd2ZJZHdHOG9mSjF2V2JGRGVOTUxmRkJzU2pOYVhOYWt5ajFwTjh0UlFR0gFzQVVfeXFMTjAteWhZNWlZVmZKeXdndDFHWmliZEFhTTJTMFpFLUFCemIxRzdSTF9Ycjk3NUlPaVBqWnRQbVZmbUxubHBiZFFVcmRvMmRFekt3cko2eDNuOWFsTEdBcjQySUhBbHIxZFdobzVBU0lwaHpwSQ?oc=5",
-      "pubDate": "2026-12-24T00:11:00.000Z",
-      "source": "한국일보",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자…중장기 투자 '잰걸음' - 뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fRmNOaFFvTTdhZGwtZk5LSTJUeUhfZzAtdmdva2FpN0dseGRHd0RTeFFnalVEQTZuckhXYnB1eE40Z0pWYUQ4Yk8yZkVnOXVjRW1DX0pZdkt6QXNIeGh1QS1NZGVUNUFiaHRTemhMRdIBc0FVX3lxTE5mS1c0WkRxS0tYRTgtUUhram5YMmtLRjE1MzAtOUUxMTJEY0NTQkxGNzBHNTJYRlZremozcDhaVkpxSGxnbzY4NjQzVzAyX0VGclNTeDIyUE93SkVJU2EyY0F3bzZvWDB1RGpGNVhSalpMb0E?oc=5",
-      "pubDate": "2026-12-24T00:10:35.000Z",
-      "source": "뉴스웍스",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자 - IT조선",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zNFc2amdDTzRreEU4eU1iVFppNk9yOG94ZTV3VHR4a29hZVh0UUt6X2pDVnFaYzlwOGl0SmdsZ3lHakVJVnBSRWVBYnpFa3d3NlRtVWhOcVBWRlNmbE1CWUQ1LUJRWkxEZTBzSm4xU1PSAXRBVV95cUxQTmFhWi1OcU52QU1pTEZaaWpybkR1MUFBcUZPeXp2OEpoT1dybnIxTzRzdEV0TUFrNVZQR1FISHBPMTFfY25LYkU4eE56Z3VTbUZFSzdCU2hiZWJDLXNJcDNHemtwMzJRdk5hUW15VG1GUGMwcw?oc=5",
-      "pubDate": "2026-12-24T00:05:23.000Z",
-      "source": "IT조선",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 - 뉴스핌",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4TWsyLUszUTFaN3ozY2lTOG9URDVWVVNlaDRkdGFGNGJkMXpTQXFzcHNUczZCRC1EUW5RaU0tVzNTVDFRZFZhZkV4Y3BoZ0htVk9WMHhIdDRMc3N6?oc=5",
       "pubDate": "2026-12-24T00:02:00.000Z",
       "source": "뉴스핌",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI로 번 돈 AI에 재투자…내년 최대 13.4조 출자(종합) - 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1BwZ3FmX3JsSi1va1EzZmR1VXJ4SU1lSmVMUm9zb1FJTFMyOVpmT2hSeXliendLWG1fOFJPajNXZjVkUDJqQlMzTVZoVG1jZzFrR1l5LWRmQ21odFc0QWlHT1o3UXY4dHhUZmt3bXdQbk1KUFpETG9YYURxdkVPXw?oc=5",
-      "pubDate": "2026-12-24T00:01:26.000Z",
-      "source": "이데일리",
       "kind": "news"
     },
     {
@@ -780,38 +794,10 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, 여윳돈 13조원 AI·반도체에 굴린다(종합) - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeDQ0Z2FvV2JicFFuWDQzWFRQSmRibTdCLVZVb2dENlIyU3JDSUhycGVJZS13MDJQbnFISDJzek1pNlAwQkxxaTZ5WTR6ek1UaDhndS10S2VTR2pnX2NjMkV4Q3dJcVUtcDJHR19yZXA?oc=5",
-      "pubDate": "2026-12-23T23:46:50.000Z",
-      "source": "연합인포맥스",
-      "kind": "news"
-    },
-    {
-      "title": "유안타證 “23조원 자사주 매입·소각도 부족”…삼성전자 주주환원에 쓴소리 - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanJncDRFa2J0RExLR2pxX1Z3SXMydEV4UTZVMkt3Yml5UnRwN3U5cFM1MjlmSVZEOXRVXzJGbGo5bWx3aWttUm5KRUdBVlRHbTZ2WmFpeXBGRXBPODBVdno5cVlrZHh5czdRNkNIUDI3bGlQM1FlU3ljWjZqRjV6b0tFdDFhR0pH0gGcAUFVX3lxTE42RFM3dTBISDhhYVdJRFZVcGFLbERXTWhsMG1PZHd2TFFPZlgtemNYaWNOQ1pFcGV2a3p1Q2VtYTdxQVBVb3hLNGR5WkxjODlyWHlaQWpHR183WjFJODNyeWFBNE84Y3MzNjF3LVRxN1pWMlViT3hkUFBpYmwxQjgzbzc0eTJRV1M5dnpzSTlGX09CdGtZc3AyR1hEeQ?oc=5",
-      "pubDate": "2026-12-23T23:42:00.000Z",
-      "source": "Chosunbiz",
-      "kind": "news"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…유망기업 투자 - 이투데이",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NUN5V0taZlFOeEF2ZThLQkJnNVdUSnZVQ2NqZmtZb3FVeUk4Y2h2cjR2cWNBWTlCdUtVM0hJV0pfS2IwWXFTeGdyb252ZFNDcUNfOA?oc=5",
-      "pubDate": "2026-12-23T23:29:00.000Z",
-      "source": "이투데이",
-      "kind": "news"
-    },
-    {
       "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화 - 전자신문",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81cjZXT2hXeER1Skc2T2FJWnhVM3JvZ2N4Q1lPbGRWYTRQNkJpTGx6UXEtWTBvWGZXUUUwV3VsQTZ6WlpheTRqOXpkUzJSUQ?oc=5",
       "pubDate": "2026-12-23T23:28:38.000Z",
       "source": "전자신문",
-      "kind": "news"
-    },
-    {
-      "title": "[개장 전 주요 공시] SK하이닉스·중앙일보·두산에너빌리티·에스텍 등 - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlabC1kN1dzd1pGdHN2YlA1U0FuM29yWEVFVUFGNWp5aTc5QUVIU2czd2V2bGxfNHpobkpuUTBmU2JXVGpvSkNGT1JuSThwQ1B4THIwOGF4T3I0REhpaXZVeU90ZFFrcHhhSkNEa0p3dnFreU12ZzJUZXNWUVdBc1NoekI?oc=5",
-      "pubDate": "2026-12-23T23:26:08.000Z",
-      "source": "글로벌이코노믹",
       "kind": "news"
     },
     {
@@ -823,7 +809,7 @@
     },
     {
       "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Wa1pqSndZRnNudTN4REhrVzBSMFBDamhmX1d4TVdHZ0w3dUdTcHlQSUpTNVpiSnQ5aTFWT2Q1OXZaeDVoWTU4WmRhMzhWNktNajZxTllOSXlmYk1Da0thUtIBYEFVX3lxTE5Wa1pqSndZRnNudTN4REhrVzBSMFBDamhmX1d4TVdHZ0w3dUdTcHlQSUpTNVpiSnQ5aTFWT2Q1OXZaeDVoWTU4WmRhMzhWNktNajZxTllOSXlmYk1Da0thUg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFVjRzcmdwWTJiU3doTUNfczVPRkRxeXRmR0M4LTFtbFdnd2w1b21yR3VlRjJLaWRwWE1oYTFmSkxEWTBPY1JYcTRyOXg4Nmp0eWJMOHVubVZydkHSAWBBVV95cUxOVmtaakp3WUZzbnUzeERIa1cwUjBQQ2poZl9XeE1XR2dMN3VHU3B5UElKUzVaYkp0OWkxVk9kNTl2Wng1aFk1OFpkYTM4VjZLTWo2cU5ZTkl5ZmJNQ2tLYVI?oc=5",
       "pubDate": "2026-12-23T23:16:25.000Z",
       "source": "연합뉴스",
       "kind": "news"
@@ -836,17 +822,31 @@
       "kind": "news"
     },
     {
-      "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 결정 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAySkxLZ0s2azhOcXNMTWY2QUxQczQtaDNEeWN6eDlrVDdLQk1GckdPQTJJcF9oVDB0NGEzdGM1eXpxdG80dXk1RmU2OFZlSmhNRkljYzAza3lvd2VZQVZwaEdqcU8?oc=5",
-      "pubDate": "2026-12-23T23:13:09.000Z",
-      "source": "매일일보",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VDdtanBXSm9WYWRzRU41WnJOS2V5b0s1Uk1yVmp5bmhIYzFNVFhXdkpFQ0lramV3cy1rd3BMVmhXZ3RmMUlqUWNORDJtZHJ5SlJ2ZXo4SUl4Q2fSAWBBVV95cUxQY1g2LUQzak9YTnlIcnFyTHNENFdaT21jczd5ZjhQNGNRcktxUHVsSTFZMFo1VGhqNDgxRjdPdWlJZXFRSlRjXzhyT21DVU9Bak83Unpyekk0R3o1dlNxM2I?oc=5",
+      "pubDate": "2026-12-23T22:44:46.000Z",
+      "source": "연합뉴스",
+      "kind": "news"
+    },
+    {
+      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+      "pubDate": "2026-12-23T22:23:07.000Z",
+      "source": "Bloomberg.com",
+      "kind": "overseas"
+    },
+    {
+      "title": "코스피·코스닥 전 거래일(23일) 주요공시는...씨메스로보틱스, 50억원 제3자배정 유상증자 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9waVdocElyQ1NXSjNiV2FMQXQ1TzhCRVVldDhjUWVqWkJkeHdYc1ZDbFJDbVA3aFpaYlU1dk9SaWxvc1o4QVgwS2RNM0lMcU83UUFjYWJYenk4TW5DUndkLUdNZk1vUWRQV3haVXNvVklnaGPSAXdBVV95cUxQOHFuSTMyQzh3Q2tGeUI3NVRWY1R6eGI3Tl9jTm15Mnc2YzFxaHB1NENmdG0zMy1YYUJRY2lEWHdmQTJpRG1pcmMweWszdUNYdTBuMG40a2tpV3R6RzNnV2xseG9zMzVwVTFScmw0QjZrQkt2Q3EzMA?oc=5",
+      "pubDate": "2026-12-23T21:40:26.000Z",
+      "source": "핀포인트뉴스",
       "kind": "news"
     }
   ],
   "counts": {
-    "news": 113,
+    "news": 110,
     "dart": 0,
-    "overseas": 7
+    "overseas": 10
   },
   "feeds": [
     {
