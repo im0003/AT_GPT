@@ -1,48 +1,48 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:58:46.716Z",
+  "updatedAt": "2026-12-28T16:17:59.168Z",
   "indices": [
     {
       "sym": "SPY",
       "name": "State Street SPDR S&P 500 ETF T",
-      "price": 740.23,
-      "chg": 0.79
+      "price": 736.23,
+      "chg": -0.54
     },
     {
       "sym": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": 680.84,
-      "chg": 0.53
+      "price": 674.466,
+      "chg": -0.94
     },
     {
       "sym": "DIA",
       "name": "State Street SPDR Dow Jones Ind",
-      "price": 504.53,
-      "chg": 0.87
+      "price": 503.825,
+      "chg": -0.14
     },
     {
       "sym": "IWM",
       "name": "iShares Russell 2000 Index Fund",
-      "price": 268.07,
-      "chg": 0.49
+      "price": 267.1,
+      "chg": -0.36
     },
     {
       "sym": "^GSPC",
       "name": "S&P 500",
-      "price": 7430.93,
-      "chg": 0.71
+      "price": 7394.2,
+      "chg": -0.49
     },
     {
       "sym": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 25187.15,
-      "chg": 0.63
+      "price": 24957.734,
+      "chg": -0.91
     },
     {
       "sym": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 50539.148,
-      "chg": 0.86
+      "price": 50461.211,
+      "chg": -0.15
     }
   ],
   "themes": [
@@ -64,49 +64,49 @@
         "TSM",
         "ASML"
       ],
-      "avg": -0.97,
+      "avg": -1.1,
       "members": [
         {
           "sym": "NVDA",
           "name": "NVIDIA Corporation",
-          "price": 141.83,
-          "chg": 0.72
+          "price": 139.975,
+          "chg": -1.31
         },
         {
           "sym": "AMD",
           "name": "Advanced Micro Devices, Inc.",
-          "price": 481.1,
-          "chg": -1.34
+          "price": 470.455,
+          "chg": -2.21
         },
         {
           "sym": "AVGO",
           "name": "Broadcom Inc.",
-          "price": 398.38,
-          "chg": -0.32
+          "price": 396.495,
+          "chg": -0.47
         },
         {
           "sym": "MRVL",
           "name": "Marvell Technology, Inc.",
-          "price": 160.61,
-          "chg": -2.41
+          "price": 158.06,
+          "chg": -1.59
         },
         {
           "sym": "MU",
           "name": "Micron Technology, Inc.",
-          "price": 760.19,
-          "chg": -1.41
+          "price": 735.465,
+          "chg": -3.25
         },
         {
           "sym": "TSM",
           "name": "Taiwan Semiconductor Manufactur",
-          "price": 348.11,
-          "chg": -0.5
+          "price": 343.16,
+          "chg": -1.42
         },
         {
           "sym": "ASML",
           "name": "ASML Holding N.V. - New York Re",
-          "price": 1344.54,
-          "chg": -1.5
+          "price": 1378.8,
+          "chg": 2.55
         }
       ]
     },
@@ -127,49 +127,49 @@
         "PWR",
         "HUBB"
       ],
-      "avg": 0,
+      "avg": -0.71,
       "members": [
         {
           "sym": "VRT",
           "name": "Vertiv Holdings, LLC",
-          "price": 185.55,
-          "chg": -0.76
+          "price": 184.88,
+          "chg": -0.36
         },
         {
           "sym": "ETN",
           "name": "Eaton Corporation, PLC",
-          "price": 335.28,
-          "chg": -0.18
+          "price": 335.32,
+          "chg": 0.01
         },
         {
           "sym": "GEV",
           "name": "GE Vernova Inc.",
-          "price": 813.74,
-          "chg": -0.13
+          "price": 806.27,
+          "chg": -0.92
         },
         {
           "sym": "CEG",
           "name": "Constellation Energy Corporatio",
-          "price": 280.655,
-          "chg": -0.36
+          "price": 273.69,
+          "chg": -2.48
         },
         {
           "sym": "VST",
           "name": "Vistra Corp.",
-          "price": 148.74,
-          "chg": 0.55
+          "price": 146.335,
+          "chg": -1.62
         },
         {
           "sym": "PWR",
           "name": "Quanta Services, Inc.",
-          "price": 667.85,
-          "chg": 0.45
+          "price": 666.607,
+          "chg": -0.19
         },
         {
           "sym": "HUBB",
           "name": "Hubbell Inc",
-          "price": 444.82,
-          "chg": 0.4
+          "price": 447.58,
+          "chg": 0.62
         }
       ]
     },
@@ -187,31 +187,31 @@
         "ROK",
         "ABB"
       ],
-      "avg": -0.11,
+      "avg": -0.22,
       "members": [
         {
           "sym": "ISRG",
           "name": "Intuitive Surgical, Inc.",
-          "price": 438.28,
-          "chg": 0.52
+          "price": 437.7,
+          "chg": -0.13
         },
         {
           "sym": "TER",
           "name": "Teradyne, Inc.",
-          "price": 220.35,
-          "chg": -2.67
+          "price": 223.13,
+          "chg": 1.26
         },
         {
           "sym": "SYM",
           "name": "Symbotic Inc.",
-          "price": 34.07,
-          "chg": 1.34
+          "price": 33.39,
+          "chg": -2
         },
         {
           "sym": "ROK",
           "name": "Rockwell Automation, Inc.",
-          "price": 404.33,
-          "chg": 0.36
+          "price": 404.345,
+          "chg": 0
         }
       ]
     },
@@ -229,37 +229,37 @@
         "ASTS",
         "NOC"
       ],
-      "avg": -0.39,
+      "avg": -2.28,
       "members": [
         {
           "sym": "LMT",
           "name": "Lockheed Martin Corporation",
-          "price": 624.79,
-          "chg": 0.68
+          "price": 626.07,
+          "chg": 0.2
         },
         {
           "sym": "RTX",
           "name": "RTX Corporation",
-          "price": 211.38,
-          "chg": 0.95
+          "price": 210.82,
+          "chg": -0.26
         },
         {
           "sym": "RKLB",
           "name": "Rocket Lab Corporation",
-          "price": 56.44,
-          "chg": -1.66
+          "price": 53.74,
+          "chg": -4.78
         },
         {
           "sym": "ASTS",
           "name": "AST SpaceMobile, Inc.",
-          "price": 27.83,
-          "chg": -2.56
+          "price": 25.975,
+          "chg": -6.67
         },
         {
           "sym": "NOC",
           "name": "Northrop Grumman Corporation",
-          "price": 582.24,
-          "chg": 0.63
+          "price": 582.78,
+          "chg": 0.09
         }
       ]
     },
@@ -277,37 +277,37 @@
         "CRM",
         "ORCL"
       ],
-      "avg": 1.72,
+      "avg": -1.42,
       "members": [
         {
           "sym": "PLTR",
           "name": "Palantir Technologies Inc.",
-          "price": 208.16,
-          "chg": 0.16
+          "price": 205.584,
+          "chg": -1.24
         },
         {
           "sym": "NOW",
           "name": "ServiceNow, Inc.",
-          "price": 80.26,
-          "chg": 2.79
+          "price": 79.51,
+          "chg": -0.93
         },
         {
           "sym": "SNOW",
           "name": "Snowflake Inc.",
-          "price": 298.45,
-          "chg": 1.88
+          "price": 298.085,
+          "chg": -0.12
         },
         {
           "sym": "CRM",
           "name": "Salesforce, Inc.",
-          "price": 156.67,
-          "chg": 1.87
+          "price": 154.75,
+          "chg": -1.23
         },
         {
           "sym": "ORCL",
           "name": "Oracle Corporation",
-          "price": 120.04,
-          "chg": 1.88
+          "price": 115.76,
+          "chg": -3.57
         }
       ]
     },
@@ -325,37 +325,37 @@
         "QS",
         "ON"
       ],
-      "avg": 0.03,
+      "avg": -2.72,
       "members": [
         {
           "sym": "TSLA",
           "name": "Tesla, Inc.",
-          "price": 393.52,
-          "chg": -0.13
+          "price": 382.38,
+          "chg": -2.83
         },
         {
           "sym": "RIVN",
           "name": "Rivian Automotive, Inc.",
-          "price": 13.15,
-          "chg": 0.54
+          "price": 12.481,
+          "chg": -5.09
         },
         {
           "sym": "ALB",
           "name": "Albemarle Corporation",
-          "price": 82.71,
-          "chg": 0.21
+          "price": 81.619,
+          "chg": -1.32
         },
         {
           "sym": "QS",
           "name": "QuantumScape Corporation",
-          "price": 2.58,
-          "chg": 0
+          "price": 2.51,
+          "chg": -2.71
         },
         {
           "sym": "ON",
           "name": "ON Semiconductor Corporation",
-          "price": 68.99,
-          "chg": -0.48
+          "price": 67.84,
+          "chg": -1.67
         }
       ]
     },
@@ -373,37 +373,37 @@
         "REGN",
         "AMGN"
       ],
-      "avg": 0.55,
+      "avg": -1.46,
       "members": [
         {
           "sym": "LLY",
           "name": "Eli Lilly and Company",
-          "price": 1349.81,
-          "chg": 1.55
+          "price": 1350.939,
+          "chg": 0.08
         },
         {
           "sym": "VRTX",
           "name": "Vertex Pharmaceuticals Incorpor",
-          "price": 525.41,
-          "chg": 0.59
+          "price": 524.045,
+          "chg": -0.26
         },
         {
           "sym": "MRNA",
           "name": "Moderna, Inc.",
-          "price": 250.86,
-          "chg": -0.5
+          "price": 232.25,
+          "chg": -7.42
         },
         {
           "sym": "REGN",
           "name": "Regeneron Pharmaceuticals, Inc.",
-          "price": 1049.51,
-          "chg": 0.59
+          "price": 1049.66,
+          "chg": 0.01
         },
         {
           "sym": "AMGN",
           "name": "Amgen Inc.",
-          "price": 476.44,
-          "chg": 0.54
+          "price": 477.81,
+          "chg": 0.29
         }
       ]
     }
@@ -1393,14 +1393,6 @@
         5230.47998046875,
         5246.43017578125,
         166500
-      ],
-      [
-        "20261228",
-        5173.2001953125,
-        5234.5498046875,
-        5125.490234375,
-        5142.43017578125,
-        142981
       ]
     ],
     "KOSDAQ": [
@@ -2387,14 +2379,6 @@
         733.9099731445312,
         737.22998046875,
         537500
-      ],
-      [
-        "20261228",
-        730.4099731445312,
-        745.3200073242188,
-        725.4600219726562,
-        735.989990234375,
-        391608
       ]
     ]
   },
