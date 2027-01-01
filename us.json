@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T03:51:11.515Z",
+  "updatedAt": "2027-01-01T06:33:18.471Z",
   "indices": [
     {
       "sym": "SPY",
@@ -35,7 +35,7 @@
     {
       "sym": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 24493.168,
+      "price": 24493.17,
       "chg": -0.96
     },
     {
